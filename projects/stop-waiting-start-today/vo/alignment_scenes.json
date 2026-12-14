@@ -1,0 +1,637 @@
+{
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "voiceName": "Sarah - Intense Angry Tough-Love (Female)",
+  "modelId": "eleven_v4",
+  "language_code": "en",
+  "scenes": [
+    {
+      "id": 1,
+      "file": "scene_01.mp3",
+      "text": "Stop lying to yourself! You're not waiting for the right time… you're just scared to look stupid trying!",
+      "tag": "[angry, intense, commanding]",
+      "speechEnd": 6.48,
+      "words": [
+        {
+          "word": "Stop",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "word": "lying",
+          "start": 0.72,
+          "end": 1.04
+        },
+        {
+          "word": "to",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "word": "yourself!",
+          "start": 1.32,
+          "end": 1.96
+        },
+        {
+          "word": "You're",
+          "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "word": "not",
+          "start": 2.44,
+          "end": 2.56
+        },
+        {
+          "word": "waiting",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "word": "for",
+          "start": 2.96,
+          "end": 3.04
+        },
+        {
+          "word": "the",
+          "start": 3.12,
+          "end": 3.2
+        },
+        {
+          "word": "right",
+          "start": 3.28,
+          "end": 3.52
+        },
+        {
+          "word": "time…",
+          "start": 3.72,
+          "end": 4.16
+        },
+        {
+          "word": "you're",
+          "start": 4.4,
+          "end": 4.48
+        },
+        {
+          "word": "just",
+          "start": 4.56,
+          "end": 4.72
+        },
+        {
+          "word": "scared",
+          "start": 4.8,
+          "end": 5.04
+        },
+        {
+          "word": "to",
+          "start": 5.08,
+          "end": 5.12
+        },
+        {
+          "word": "look",
+          "start": 5.24,
+          "end": 5.36
+        },
+        {
+          "word": "stupid",
+          "start": 5.44,
+          "end": 5.84
+        },
+        {
+          "word": "trying!",
+          "start": 5.92,
+          "end": 6.48
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "file": "scene_02.mp3",
+      "text": "You spend hours planning in your head, rehearsing every failure, and building a cage out of excuses!",
+      "tag": "[frustrated, fierce, urgent]",
+      "speechEnd": 6.56,
+      "words": [
+        {
+          "word": "You",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "word": "spend",
+          "start": 0.28,
+          "end": 0.64
+        },
+        {
+          "word": "hours",
+          "start": 0.72,
+          "end": 1.12
+        },
+        {
+          "word": "planning",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "word": "in",
+          "start": 1.56,
+          "end": 1.6
+        },
+        {
+          "word": "your",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "word": "head,",
+          "start": 1.96,
+          "end": 2.4
+        },
+        {
+          "word": "rehearsing",
+          "start": 2.48,
+          "end": 3.04
+        },
+        {
+          "word": "every",
+          "start": 3.12,
+          "end": 3.44
+        },
+        {
+          "word": "failure,",
+          "start": 3.52,
+          "end": 3.96
+        },
+        {
+          "word": "and",
+          "start": 4,
+          "end": 4.16
+        },
+        {
+          "word": "building",
+          "start": 4.32,
+          "end": 4.48
+        },
+        {
+          "word": "a",
+          "start": 4.64,
+          "end": 4.68
+        },
+        {
+          "word": "cage",
+          "start": 4.72,
+          "end": 5.04
+        },
+        {
+          "word": "out",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "word": "of",
+          "start": 5.24,
+          "end": 5.28
+        },
+        {
+          "word": "excuses!",
+          "start": 5.44,
+          "end": 6.56
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "file": "scene_03.mp3",
+      "text": "Listen to me! Nobody is coming to save you! Nobody is going to hand you the life you keep daydreaming about!",
+      "tag": "[angry, shouting slightly, tough love]",
+      "speechEnd": 6.88,
+      "words": [
+        {
+          "word": "Listen",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "word": "to",
+          "start": 0.56,
+          "end": 0.64
+        },
+        {
+          "word": "me!",
+          "start": 0.76,
+          "end": 1.08
+        },
+        {
+          "word": "Nobody",
+          "start": 1.28,
+          "end": 1.68
+        },
+        {
+          "word": "is",
+          "start": 1.76,
+          "end": 1.92
+        },
+        {
+          "word": "coming",
+          "start": 2.04,
+          "end": 2.16
+        },
+        {
+          "word": "to",
+          "start": 2.24,
+          "end": 2.32
+        },
+        {
+          "word": "save",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "word": "you!",
+          "start": 2.72,
+          "end": 3.2
+        },
+        {
+          "word": "Nobody",
+          "start": 3.28,
+          "end": 3.76
+        },
+        {
+          "word": "is",
+          "start": 3.84,
+          "end": 3.92
+        },
+        {
+          "word": "going",
+          "start": 4,
+          "end": 4.08
+        },
+        {
+          "word": "to",
+          "start": 4.16,
+          "end": 4.24
+        },
+        {
+          "word": "hand",
+          "start": 4.32,
+          "end": 4.56
+        },
+        {
+          "word": "you",
+          "start": 4.6,
+          "end": 4.64
+        },
+        {
+          "word": "the",
+          "start": 4.72,
+          "end": 4.8
+        },
+        {
+          "word": "life",
+          "start": 4.92,
+          "end": 5.04
+        },
+        {
+          "word": "you",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "word": "keep",
+          "start": 5.32,
+          "end": 5.44
+        },
+        {
+          "word": "daydreaming",
+          "start": 5.52,
+          "end": 6.08
+        },
+        {
+          "word": "about!",
+          "start": 6.16,
+          "end": 6.88
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "file": "scene_04.mp3",
+      "text": "Confidence doesn't show up before you start! Confidence is built the second you do it terrified!",
+      "tag": "[intense, firm, passionate]",
+      "speechEnd": 6.32,
+      "words": [
+        {
+          "word": "Confidence",
+          "start": 0.293,
+          "end": 0.56
+        },
+        {
+          "word": "doesn't",
+          "start": 0.8,
+          "end": 1.12
+        },
+        {
+          "word": "show",
+          "start": 1.2,
+          "end": 1.28
+        },
+        {
+          "word": "up",
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "word": "before",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "word": "you",
+          "start": 1.96,
+          "end": 2.08
+        },
+        {
+          "word": "start!",
+          "start": 2.28,
+          "end": 2.96
+        },
+        {
+          "word": "Confidence",
+          "start": 3.04,
+          "end": 3.52
+        },
+        {
+          "word": "is",
+          "start": 3.64,
+          "end": 3.76
+        },
+        {
+          "word": "built",
+          "start": 3.84,
+          "end": 3.92
+        },
+        {
+          "word": "the",
+          "start": 4,
+          "end": 4.24
+        },
+        {
+          "word": "second",
+          "start": 4.44,
+          "end": 4.64
+        },
+        {
+          "word": "you",
+          "start": 4.72,
+          "end": 4.8
+        },
+        {
+          "word": "do",
+          "start": 4.84,
+          "end": 4.88
+        },
+        {
+          "word": "it",
+          "start": 4.96,
+          "end": 5.12
+        },
+        {
+          "word": "terrified!",
+          "start": 5.28,
+          "end": 6.32
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "file": "scene_05.mp3",
+      "text": "Stop waiting for motivation! Stop caring what broke minds think! Start messy, stay consistent, and let the results shut them up!",
+      "tag": "[fierce, shouting slightly, commanding]",
+      "speechEnd": 9.36,
+      "words": [
+        {
+          "word": "Stop",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "word": "waiting",
+          "start": 0.72,
+          "end": 1.04
+        },
+        {
+          "word": "for",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "word": "motivation!",
+          "start": 1.28,
+          "end": 2.32
+        },
+        {
+          "word": "Stop",
+          "start": 2.48,
+          "end": 2.64
+        },
+        {
+          "word": "caring",
+          "start": 2.72,
+          "end": 3.12
+        },
+        {
+          "word": "what",
+          "start": 3.24,
+          "end": 3.36
+        },
+        {
+          "word": "broke",
+          "start": 3.4,
+          "end": 3.68
+        },
+        {
+          "word": "minds",
+          "start": 3.76,
+          "end": 4.16
+        },
+        {
+          "word": "think!",
+          "start": 4.24,
+          "end": 4.96
+        },
+        {
+          "word": "Start",
+          "start": 5.04,
+          "end": 5.36
+        },
+        {
+          "word": "messy,",
+          "start": 5.44,
+          "end": 6.04
+        },
+        {
+          "word": "stay",
+          "start": 6.08,
+          "end": 6.32
+        },
+        {
+          "word": "consistent,",
+          "start": 6.4,
+          "end": 7.16
+        },
+        {
+          "word": "and",
+          "start": 7.2,
+          "end": 7.36
+        },
+        {
+          "word": "let",
+          "start": 7.44,
+          "end": 7.52
+        },
+        {
+          "word": "the",
+          "start": 7.56,
+          "end": 7.6
+        },
+        {
+          "word": "results",
+          "start": 7.92,
+          "end": 8.24
+        },
+        {
+          "word": "shut",
+          "start": 8.28,
+          "end": 8.48
+        },
+        {
+          "word": "them",
+          "start": 8.56,
+          "end": 8.64
+        },
+        {
+          "word": "up!",
+          "start": 8.72,
+          "end": 9.36
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "file": "scene_06.mp3",
+      "text": "Because one year from today, you'll either have the life you fought for… or the exact same excuses! Stop waiting! Start today!",
+      "tag": "[intense, raw, powerful]",
+      "speechEnd": 8.72,
+      "words": [
+        {
+          "word": "Because",
+          "start": 0.08,
+          "end": 0.4
+        },
+        {
+          "word": "one",
+          "start": 0.56,
+          "end": 0.72
+        },
+        {
+          "word": "year",
+          "start": 0.8,
+          "end": 0.96
+        },
+        {
+          "word": "from",
+          "start": 1.04,
+          "end": 1.2
+        },
+        {
+          "word": "today,",
+          "start": 1.4,
+          "end": 1.8
+        },
+        {
+          "word": "you'll",
+          "start": 2,
+          "end": 2.16
+        },
+        {
+          "word": "either",
+          "start": 2.24,
+          "end": 2.48
+        },
+        {
+          "word": "have",
+          "start": 2.56,
+          "end": 2.72
+        },
+        {
+          "word": "the",
+          "start": 2.8,
+          "end": 2.88
+        },
+        {
+          "word": "life",
+          "start": 3,
+          "end": 3.12
+        },
+        {
+          "word": "you",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "word": "fought",
+          "start": 3.4,
+          "end": 3.6
+        },
+        {
+          "word": "for…",
+          "start": 3.68,
+          "end": 4.267
+        },
+        {
+          "word": "or",
+          "start": 4.293,
+          "end": 4.32
+        },
+        {
+          "word": "the",
+          "start": 4.4,
+          "end": 4.48
+        },
+        {
+          "word": "exact",
+          "start": 4.64,
+          "end": 5.04
+        },
+        {
+          "word": "same",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "word": "excuses!",
+          "start": 5.28,
+          "end": 6.48
+        },
+        {
+          "word": "Stop",
+          "start": 6.68,
+          "end": 6.88
+        },
+        {
+          "word": "waiting!",
+          "start": 6.96,
+          "end": 7.68
+        },
+        {
+          "word": "Start",
+          "start": 7.76,
+          "end": 8
+        },
+        {
+          "word": "today!",
+          "start": 8.24,
+          "end": 8.72
+        }
+      ]
+    }
+  ]
+}

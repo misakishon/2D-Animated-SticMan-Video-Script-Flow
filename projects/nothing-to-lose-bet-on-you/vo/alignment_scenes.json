@@ -1,0 +1,1062 @@
+{
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "voiceName": "Sarah - Intense Angry Tough-Love (Female)",
+  "modelId": "eleven_v4",
+  "language_code": "en",
+  "scenes": [
+    {
+      "id": 1,
+      "file": "scene_01.mp3",
+      "text": "Wake up! You literally have nothing to lose! Think about it — why are you walking on eggshells like one bad try is going to end your entire life?! Playing it safe hasn't saved you! It's just kept you invisible!",
+      "tag": "[fierce, intense, commanding wake-up call]",
+      "speechEnd": 14.32,
+      "words": [
+        {
+          "word": "Wake",
+          "start": 0.311,
+          "end": 0.32
+        },
+        {
+          "word": "up!",
+          "start": 0.48,
+          "end": 0.92
+        },
+        {
+          "word": "You",
+          "start": 1.12,
+          "end": 1.28
+        },
+        {
+          "word": "literally",
+          "start": 1.44,
+          "end": 1.92
+        },
+        {
+          "word": "have",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "word": "nothing",
+          "start": 2.4,
+          "end": 2.56
+        },
+        {
+          "word": "to",
+          "start": 2.64,
+          "end": 2.72
+        },
+        {
+          "word": "lose!",
+          "start": 2.8,
+          "end": 3.52
+        },
+        {
+          "word": "Think",
+          "start": 3.76,
+          "end": 3.92
+        },
+        {
+          "word": "about",
+          "start": 4,
+          "end": 4.24
+        },
+        {
+          "word": "it",
+          "start": 4.28,
+          "end": 4.32
+        },
+        {
+          "word": "why",
+          "start": 4.907,
+          "end": 4.96
+        },
+        {
+          "word": "are",
+          "start": 5.04,
+          "end": 5.12
+        },
+        {
+          "word": "you",
+          "start": 5.2,
+          "end": 5.36
+        },
+        {
+          "word": "walking",
+          "start": 5.44,
+          "end": 5.68
+        },
+        {
+          "word": "on",
+          "start": 5.8,
+          "end": 5.92
+        },
+        {
+          "word": "eggshells",
+          "start": 6,
+          "end": 6.4
+        },
+        {
+          "word": "like",
+          "start": 6.48,
+          "end": 6.72
+        },
+        {
+          "word": "one",
+          "start": 6.8,
+          "end": 6.96
+        },
+        {
+          "word": "bad",
+          "start": 7.04,
+          "end": 7.28
+        },
+        {
+          "word": "try",
+          "start": 7.44,
+          "end": 7.6
+        },
+        {
+          "word": "is",
+          "start": 7.68,
+          "end": 7.76
+        },
+        {
+          "word": "going",
+          "start": 7.84,
+          "end": 7.92
+        },
+        {
+          "word": "to",
+          "start": 8,
+          "end": 8.08
+        },
+        {
+          "word": "end",
+          "start": 8.16,
+          "end": 8.32
+        },
+        {
+          "word": "your",
+          "start": 8.36,
+          "end": 8.4
+        },
+        {
+          "word": "entire",
+          "start": 8.48,
+          "end": 9.04
+        },
+        {
+          "word": "life?!",
+          "start": 9.12,
+          "end": 10.08
+        },
+        {
+          "word": "Playing",
+          "start": 10.2,
+          "end": 10.32
+        },
+        {
+          "word": "it",
+          "start": 10.44,
+          "end": 10.56
+        },
+        {
+          "word": "safe",
+          "start": 10.72,
+          "end": 10.88
+        },
+        {
+          "word": "hasn't",
+          "start": 10.96,
+          "end": 11.28
+        },
+        {
+          "word": "saved",
+          "start": 11.36,
+          "end": 11.68
+        },
+        {
+          "word": "you!",
+          "start": 11.76,
+          "end": 12.267
+        },
+        {
+          "word": "It's",
+          "start": 12.293,
+          "end": 12.48
+        },
+        {
+          "word": "just",
+          "start": 12.56,
+          "end": 12.72
+        },
+        {
+          "word": "kept",
+          "start": 12.8,
+          "end": 12.88
+        },
+        {
+          "word": "you",
+          "start": 12.96,
+          "end": 13.04
+        },
+        {
+          "word": "invisible!",
+          "start": 13.64,
+          "end": 14.32
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "file": "scene_02.mp3",
+      "text": "You're locking away brilliant ideas because you're terrified of strangers laughing! You hold back your real talent waiting to feel ready! You stare at open doors and talk yourself out of walking through them!",
+      "tag": "[frustrated, intense, tough love]",
+      "speechEnd": 12.48,
+      "words": [
+        {
+          "word": "You're",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "word": "locking",
+          "start": 0.32,
+          "end": 0.64
+        },
+        {
+          "word": "away",
+          "start": 0.8,
+          "end": 0.96
+        },
+        {
+          "word": "brilliant",
+          "start": 1.04,
+          "end": 1.52
+        },
+        {
+          "word": "ideas",
+          "start": 1.68,
+          "end": 2.08
+        },
+        {
+          "word": "because",
+          "start": 2.16,
+          "end": 2.4
+        },
+        {
+          "word": "you're",
+          "start": 2.453,
+          "end": 2.56
+        },
+        {
+          "word": "terrified",
+          "start": 2.64,
+          "end": 3.2
+        },
+        {
+          "word": "of",
+          "start": 3.28,
+          "end": 3.36
+        },
+        {
+          "word": "strangers",
+          "start": 3.44,
+          "end": 3.92
+        },
+        {
+          "word": "laughing!",
+          "start": 4.08,
+          "end": 4.84
+        },
+        {
+          "word": "You",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "word": "hold",
+          "start": 5.28,
+          "end": 5.52
+        },
+        {
+          "word": "back",
+          "start": 5.6,
+          "end": 5.68
+        },
+        {
+          "word": "your",
+          "start": 5.76,
+          "end": 6
+        },
+        {
+          "word": "real",
+          "start": 6.12,
+          "end": 6.24
+        },
+        {
+          "word": "talent",
+          "start": 6.32,
+          "end": 6.72
+        },
+        {
+          "word": "waiting",
+          "start": 6.8,
+          "end": 7.12
+        },
+        {
+          "word": "to",
+          "start": 7.2,
+          "end": 7.28
+        },
+        {
+          "word": "feel",
+          "start": 7.44,
+          "end": 7.6
+        },
+        {
+          "word": "ready!",
+          "start": 7.68,
+          "end": 8.56
+        },
+        {
+          "word": "You",
+          "start": 8.64,
+          "end": 8.72
+        },
+        {
+          "word": "stare",
+          "start": 8.8,
+          "end": 9.04
+        },
+        {
+          "word": "at",
+          "start": 9.12,
+          "end": 9.2
+        },
+        {
+          "word": "open",
+          "start": 9.28,
+          "end": 9.52
+        },
+        {
+          "word": "doors",
+          "start": 9.68,
+          "end": 9.84
+        },
+        {
+          "word": "and",
+          "start": 9.92,
+          "end": 10
+        },
+        {
+          "word": "talk",
+          "start": 10.08,
+          "end": 10.32
+        },
+        {
+          "word": "yourself",
+          "start": 10.4,
+          "end": 10.72
+        },
+        {
+          "word": "out",
+          "start": 10.76,
+          "end": 10.8
+        },
+        {
+          "word": "of",
+          "start": 10.92,
+          "end": 11.04
+        },
+        {
+          "word": "walking",
+          "start": 11.24,
+          "end": 11.44
+        },
+        {
+          "word": "through",
+          "start": 11.56,
+          "end": 11.68
+        },
+        {
+          "word": "them!",
+          "start": 11.76,
+          "end": 12.48
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "file": "scene_03.mp3",
+      "text": "Seriously, who are you waiting on to save you?! Hit publish on that first project! Step into that room! Chase the chance you've been dodging all year! You don't need a single person's permission to begin!",
+      "tag": "[angry, shouting slightly, urgent commanding]",
+      "speechEnd": 12.965,
+      "words": [
+        {
+          "word": "Seriously,",
+          "start": 0.165,
+          "end": 0.965
+        },
+        {
+          "word": "who",
+          "start": 1.125,
+          "end": 1.285
+        },
+        {
+          "word": "are",
+          "start": 1.365,
+          "end": 1.445
+        },
+        {
+          "word": "you",
+          "start": 1.525,
+          "end": 1.685
+        },
+        {
+          "word": "waiting",
+          "start": 1.845,
+          "end": 2.005
+        },
+        {
+          "word": "on",
+          "start": 2.085,
+          "end": 2.165
+        },
+        {
+          "word": "to",
+          "start": 2.285,
+          "end": 2.405
+        },
+        {
+          "word": "save",
+          "start": 2.565,
+          "end": 2.725
+        },
+        {
+          "word": "you?!",
+          "start": 2.805,
+          "end": 3.365
+        },
+        {
+          "word": "Hit",
+          "start": 3.485,
+          "end": 3.605
+        },
+        {
+          "word": "publish",
+          "start": 3.685,
+          "end": 4.085
+        },
+        {
+          "word": "on",
+          "start": 4.165,
+          "end": 4.245
+        },
+        {
+          "word": "that",
+          "start": 4.325,
+          "end": 4.405
+        },
+        {
+          "word": "first",
+          "start": 4.525,
+          "end": 4.645
+        },
+        {
+          "word": "project!",
+          "start": 4.725,
+          "end": 5.405
+        },
+        {
+          "word": "Step",
+          "start": 5.605,
+          "end": 5.845
+        },
+        {
+          "word": "into",
+          "start": 5.925,
+          "end": 6.165
+        },
+        {
+          "word": "that",
+          "start": 6.285,
+          "end": 6.405
+        },
+        {
+          "word": "room!",
+          "start": 6.565,
+          "end": 7.125
+        },
+        {
+          "word": "Chase",
+          "start": 7.205,
+          "end": 7.445
+        },
+        {
+          "word": "the",
+          "start": 7.525,
+          "end": 7.685
+        },
+        {
+          "word": "chance",
+          "start": 7.725,
+          "end": 7.925
+        },
+        {
+          "word": "you've",
+          "start": 8.005,
+          "end": 8.085
+        },
+        {
+          "word": "been",
+          "start": 8.205,
+          "end": 8.325
+        },
+        {
+          "word": "dodging",
+          "start": 8.365,
+          "end": 8.805
+        },
+        {
+          "word": "all",
+          "start": 8.885,
+          "end": 9.125
+        },
+        {
+          "word": "year!",
+          "start": 9.205,
+          "end": 9.925
+        },
+        {
+          "word": "You",
+          "start": 10.005,
+          "end": 10.045
+        },
+        {
+          "word": "don't",
+          "start": 10.085,
+          "end": 10.245
+        },
+        {
+          "word": "need",
+          "start": 10.325,
+          "end": 10.405
+        },
+        {
+          "word": "a",
+          "start": 10.565,
+          "end": 10.605
+        },
+        {
+          "word": "single",
+          "start": 10.645,
+          "end": 10.965
+        },
+        {
+          "word": "person's",
+          "start": 11.125,
+          "end": 11.365
+        },
+        {
+          "word": "permission",
+          "start": 11.605,
+          "end": 11.845
+        },
+        {
+          "word": "to",
+          "start": 11.885,
+          "end": 11.925
+        },
+        {
+          "word": "begin!",
+          "start": 12.405,
+          "end": 12.965
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "file": "scene_04.mp3",
+      "text": "Hear me loud and clear — your first try probably won't blow up! You will stumble! Doors will slam in your face! Some weeks will feel completely dead silent! Good! That's the exact price of leveling up!",
+      "tag": "[firm, raw, gritty honest intensity]",
+      "speechEnd": 14.401,
+      "words": [
+        {
+          "word": "Hear",
+          "start": 0.081,
+          "end": 0.241
+        },
+        {
+          "word": "me",
+          "start": 0.321,
+          "end": 0.481
+        },
+        {
+          "word": "loud",
+          "start": 0.641,
+          "end": 0.881
+        },
+        {
+          "word": "and",
+          "start": 0.961,
+          "end": 1.041
+        },
+        {
+          "word": "clear",
+          "start": 1.121,
+          "end": 1.441
+        },
+        {
+          "word": "your",
+          "start": 2.001,
+          "end": 2.081
+        },
+        {
+          "word": "first",
+          "start": 2.161,
+          "end": 2.401
+        },
+        {
+          "word": "try",
+          "start": 2.481,
+          "end": 2.801
+        },
+        {
+          "word": "probably",
+          "start": 2.881,
+          "end": 3.441
+        },
+        {
+          "word": "won't",
+          "start": 3.521,
+          "end": 3.681
+        },
+        {
+          "word": "blow",
+          "start": 3.761,
+          "end": 3.921
+        },
+        {
+          "word": "up!",
+          "start": 4.081,
+          "end": 4.641
+        },
+        {
+          "word": "You",
+          "start": 4.761,
+          "end": 4.881
+        },
+        {
+          "word": "will",
+          "start": 4.961,
+          "end": 5.201
+        },
+        {
+          "word": "stumble!",
+          "start": 5.281,
+          "end": 6.081
+        },
+        {
+          "word": "Doors",
+          "start": 6.161,
+          "end": 6.481
+        },
+        {
+          "word": "will",
+          "start": 6.561,
+          "end": 6.721
+        },
+        {
+          "word": "slam",
+          "start": 6.801,
+          "end": 7.041
+        },
+        {
+          "word": "in",
+          "start": 7.121,
+          "end": 7.201
+        },
+        {
+          "word": "your",
+          "start": 7.321,
+          "end": 7.441
+        },
+        {
+          "word": "face!",
+          "start": 7.801,
+          "end": 8.241
+        },
+        {
+          "word": "Some",
+          "start": 8.321,
+          "end": 8.481
+        },
+        {
+          "word": "weeks",
+          "start": 8.561,
+          "end": 8.721
+        },
+        {
+          "word": "will",
+          "start": 8.801,
+          "end": 8.961
+        },
+        {
+          "word": "feel",
+          "start": 9.041,
+          "end": 9.121
+        },
+        {
+          "word": "completely",
+          "start": 9.201,
+          "end": 10.001
+        },
+        {
+          "word": "dead",
+          "start": 10.121,
+          "end": 10.241
+        },
+        {
+          "word": "silent!",
+          "start": 10.321,
+          "end": 11.121
+        },
+        {
+          "word": "Good!",
+          "start": 11.201,
+          "end": 11.881
+        },
+        {
+          "word": "That's",
+          "start": 11.921,
+          "end": 12.081
+        },
+        {
+          "word": "the",
+          "start": 12.161,
+          "end": 12.241
+        },
+        {
+          "word": "exact",
+          "start": 12.321,
+          "end": 12.801
+        },
+        {
+          "word": "price",
+          "start": 12.881,
+          "end": 13.121
+        },
+        {
+          "word": "of",
+          "start": 13.201,
+          "end": 13.281
+        },
+        {
+          "word": "leveling",
+          "start": 13.361,
+          "end": 13.681
+        },
+        {
+          "word": "up!",
+          "start": 13.761,
+          "end": 14.401
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "file": "scene_05.mp3",
+      "text": "Never confuse slow results with failure! Keep swinging! Keep sharpening your craft! Keep showing up in the dark long before the crowd ever starts clapping!",
+      "tag": "[passionate, resolute, building power]",
+      "speechEnd": 10.24,
+      "words": [
+        {
+          "word": "Never",
+          "start": 0.24,
+          "end": 0.48
+        },
+        {
+          "word": "confuse",
+          "start": 0.56,
+          "end": 1.12
+        },
+        {
+          "word": "slow",
+          "start": 1.2,
+          "end": 1.44
+        },
+        {
+          "word": "results",
+          "start": 1.52,
+          "end": 2
+        },
+        {
+          "word": "with",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "word": "failure!",
+          "start": 2.4,
+          "end": 3.08
+        },
+        {
+          "word": "Keep",
+          "start": 3.28,
+          "end": 3.44
+        },
+        {
+          "word": "swinging!",
+          "start": 3.6,
+          "end": 4.28
+        },
+        {
+          "word": "Keep",
+          "start": 4.48,
+          "end": 4.64
+        },
+        {
+          "word": "sharpening",
+          "start": 4.8,
+          "end": 5.28
+        },
+        {
+          "word": "your",
+          "start": 5.36,
+          "end": 5.44
+        },
+        {
+          "word": "craft!",
+          "start": 5.52,
+          "end": 6.12
+        },
+        {
+          "word": "Keep",
+          "start": 6.32,
+          "end": 6.48
+        },
+        {
+          "word": "showing",
+          "start": 6.64,
+          "end": 6.88
+        },
+        {
+          "word": "up",
+          "start": 6.96,
+          "end": 7.04
+        },
+        {
+          "word": "in",
+          "start": 7.12,
+          "end": 7.16
+        },
+        {
+          "word": "the",
+          "start": 7.2,
+          "end": 7.28
+        },
+        {
+          "word": "dark",
+          "start": 7.36,
+          "end": 7.6
+        },
+        {
+          "word": "long",
+          "start": 7.84,
+          "end": 8.08
+        },
+        {
+          "word": "before",
+          "start": 8.24,
+          "end": 8.4
+        },
+        {
+          "word": "the",
+          "start": 8.44,
+          "end": 8.48
+        },
+        {
+          "word": "crowd",
+          "start": 8.56,
+          "end": 8.96
+        },
+        {
+          "word": "ever",
+          "start": 9.04,
+          "end": 9.28
+        },
+        {
+          "word": "starts",
+          "start": 9.36,
+          "end": 9.6
+        },
+        {
+          "word": "clapping!",
+          "start": 9.68,
+          "end": 10.24
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "file": "scene_06.mp3",
+      "text": "Stop handing the steering wheel of your future to fear! Take the risk! Bet everything on yourself — and keep swinging until the whole world has no choice but to watch!",
+      "tag": "[fierce, roaring intensity, unstoppable]",
+      "speechEnd": 10.96,
+      "words": [
+        {
+          "word": "Stop",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "word": "handing",
+          "start": 0.64,
+          "end": 0.88
+        },
+        {
+          "word": "the",
+          "start": 0.96,
+          "end": 1.12
+        },
+        {
+          "word": "steering",
+          "start": 1.2,
+          "end": 1.52
+        },
+        {
+          "word": "wheel",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "word": "of",
+          "start": 1.84,
+          "end": 1.92
+        },
+        {
+          "word": "your",
+          "start": 2.04,
+          "end": 2.16
+        },
+        {
+          "word": "future",
+          "start": 2.36,
+          "end": 2.56
+        },
+        {
+          "word": "to",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "word": "fear!",
+          "start": 2.92,
+          "end": 3.72
+        },
+        {
+          "word": "Take",
+          "start": 3.76,
+          "end": 3.92
+        },
+        {
+          "word": "the",
+          "start": 4,
+          "end": 4.16
+        },
+        {
+          "word": "risk!",
+          "start": 4.52,
+          "end": 4.92
+        },
+        {
+          "word": "Bet",
+          "start": 4.96,
+          "end": 5.2
+        },
+        {
+          "word": "everything",
+          "start": 5.28,
+          "end": 5.76
+        },
+        {
+          "word": "on",
+          "start": 5.84,
+          "end": 5.92
+        },
+        {
+          "word": "yourself",
+          "start": 6.04,
+          "end": 6.72
+        },
+        {
+          "word": "and",
+          "start": 6.9,
+          "end": 6.96
+        },
+        {
+          "word": "keep",
+          "start": 7.04,
+          "end": 7.28
+        },
+        {
+          "word": "swinging",
+          "start": 7.36,
+          "end": 7.68
+        },
+        {
+          "word": "until",
+          "start": 7.84,
+          "end": 8
+        },
+        {
+          "word": "the",
+          "start": 8.08,
+          "end": 8.16
+        },
+        {
+          "word": "whole",
+          "start": 8.24,
+          "end": 8.48
+        },
+        {
+          "word": "world",
+          "start": 8.64,
+          "end": 8.8
+        },
+        {
+          "word": "has",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "word": "no",
+          "start": 9.2,
+          "end": 9.44
+        },
+        {
+          "word": "choice",
+          "start": 9.64,
+          "end": 9.84
+        },
+        {
+          "word": "but",
+          "start": 9.92,
+          "end": 10
+        },
+        {
+          "word": "to",
+          "start": 10.08,
+          "end": 10.24
+        },
+        {
+          "word": "watch!",
+          "start": 10.48,
+          "end": 10.96
+        }
+      ]
+    }
+  ]
+}

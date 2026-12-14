@@ -1,0 +1,732 @@
+{
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "voiceName": "Sarah - Intense Angry Tough-Love (Female)",
+  "modelId": "eleven_v4",
+  "language_code": "en",
+  "scenes": [
+    {
+      "id": 1,
+      "file": "scene_01.mp3",
+      "text": "Don't you ever give up! Don't you ever give up on you! Don't you ever give up on your dreams! Because no matter what, if it is meant for you, it will not miss you! So you must believe in yourself!",
+      "tag": "[fierce, passionate, commanding]",
+      "speechEnd": 12.321,
+      "words": [
+        {
+          "word": "Don't",
+          "start": 0.154,
+          "end": 0.321
+        },
+        {
+          "word": "you",
+          "start": 0.401,
+          "end": 0.641
+        },
+        {
+          "word": "ever",
+          "start": 0.801,
+          "end": 1.041
+        },
+        {
+          "word": "give",
+          "start": 1.121,
+          "end": 1.201
+        },
+        {
+          "word": "up!",
+          "start": 1.281,
+          "end": 1.641
+        },
+        {
+          "word": "Don't",
+          "start": 1.841,
+          "end": 2.001
+        },
+        {
+          "word": "you",
+          "start": 2.081,
+          "end": 2.321
+        },
+        {
+          "word": "ever",
+          "start": 2.401,
+          "end": 2.641
+        },
+        {
+          "word": "give",
+          "start": 2.721,
+          "end": 2.801
+        },
+        {
+          "word": "up",
+          "start": 2.881,
+          "end": 2.961
+        },
+        {
+          "word": "on",
+          "start": 3.041,
+          "end": 3.201
+        },
+        {
+          "word": "you!",
+          "start": 3.281,
+          "end": 3.641
+        },
+        {
+          "word": "Don't",
+          "start": 3.841,
+          "end": 4.001
+        },
+        {
+          "word": "you",
+          "start": 4.081,
+          "end": 4.321
+        },
+        {
+          "word": "ever",
+          "start": 4.401,
+          "end": 4.641
+        },
+        {
+          "word": "give",
+          "start": 4.721,
+          "end": 4.801
+        },
+        {
+          "word": "up",
+          "start": 4.881,
+          "end": 4.961
+        },
+        {
+          "word": "on",
+          "start": 5.041,
+          "end": 5.121
+        },
+        {
+          "word": "your",
+          "start": 5.201,
+          "end": 5.281
+        },
+        {
+          "word": "dreams!",
+          "start": 5.521,
+          "end": 6.188
+        },
+        {
+          "word": "Because",
+          "start": 6.294,
+          "end": 6.401
+        },
+        {
+          "word": "no",
+          "start": 6.481,
+          "end": 6.641
+        },
+        {
+          "word": "matter",
+          "start": 6.721,
+          "end": 6.961
+        },
+        {
+          "word": "what,",
+          "start": 7.161,
+          "end": 7.401
+        },
+        {
+          "word": "if",
+          "start": 7.441,
+          "end": 7.601
+        },
+        {
+          "word": "it",
+          "start": 7.681,
+          "end": 7.761
+        },
+        {
+          "word": "is",
+          "start": 7.881,
+          "end": 8.001
+        },
+        {
+          "word": "meant",
+          "start": 8.041,
+          "end": 8.241
+        },
+        {
+          "word": "for",
+          "start": 8.321,
+          "end": 8.401
+        },
+        {
+          "word": "you,",
+          "start": 8.521,
+          "end": 8.721
+        },
+        {
+          "word": "it",
+          "start": 8.801,
+          "end": 8.881
+        },
+        {
+          "word": "will",
+          "start": 8.961,
+          "end": 9.201
+        },
+        {
+          "word": "not",
+          "start": 9.281,
+          "end": 9.521
+        },
+        {
+          "word": "miss",
+          "start": 9.601,
+          "end": 9.841
+        },
+        {
+          "word": "you!",
+          "start": 10.081,
+          "end": 10.361
+        },
+        {
+          "word": "So",
+          "start": 10.401,
+          "end": 10.481
+        },
+        {
+          "word": "you",
+          "start": 10.601,
+          "end": 10.721
+        },
+        {
+          "word": "must",
+          "start": 10.801,
+          "end": 11.041
+        },
+        {
+          "word": "believe",
+          "start": 11.121,
+          "end": 11.361
+        },
+        {
+          "word": "in",
+          "start": 11.401,
+          "end": 11.441
+        },
+        {
+          "word": "yourself!",
+          "start": 11.521,
+          "end": 12.321
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "file": "scene_02.mp3",
+      "text": "Believe in yourself! There's nothing wrong with having confidence! There's nothing wrong with being delusional! There's nothing wrong with seeing things that people don't see!",
+      "tag": "[intense, confident, resolute]",
+      "speechEnd": 10.24,
+      "words": [
+        {
+          "word": "Believe",
+          "start": 0.08,
+          "end": 0.56
+        },
+        {
+          "word": "in",
+          "start": 0.6,
+          "end": 0.64
+        },
+        {
+          "word": "yourself!",
+          "start": 0.72,
+          "end": 1.44
+        },
+        {
+          "word": "There's",
+          "start": 1.6,
+          "end": 1.92
+        },
+        {
+          "word": "nothing",
+          "start": 2,
+          "end": 2.32
+        },
+        {
+          "word": "wrong",
+          "start": 2.48,
+          "end": 2.64
+        },
+        {
+          "word": "with",
+          "start": 2.72,
+          "end": 2.8
+        },
+        {
+          "word": "having",
+          "start": 2.88,
+          "end": 3.12
+        },
+        {
+          "word": "confidence!",
+          "start": 3.64,
+          "end": 4.187
+        },
+        {
+          "word": "There's",
+          "start": 4.213,
+          "end": 4.48
+        },
+        {
+          "word": "nothing",
+          "start": 4.56,
+          "end": 4.8
+        },
+        {
+          "word": "wrong",
+          "start": 4.88,
+          "end": 5.12
+        },
+        {
+          "word": "with",
+          "start": 5.2,
+          "end": 5.28
+        },
+        {
+          "word": "being",
+          "start": 5.36,
+          "end": 5.6
+        },
+        {
+          "word": "delusional!",
+          "start": 5.76,
+          "end": 6.747
+        },
+        {
+          "word": "There's",
+          "start": 6.773,
+          "end": 7.04
+        },
+        {
+          "word": "nothing",
+          "start": 7.12,
+          "end": 7.36
+        },
+        {
+          "word": "wrong",
+          "start": 7.44,
+          "end": 7.68
+        },
+        {
+          "word": "with",
+          "start": 7.8,
+          "end": 7.92
+        },
+        {
+          "word": "seeing",
+          "start": 8,
+          "end": 8.24
+        },
+        {
+          "word": "things",
+          "start": 8.32,
+          "end": 8.56
+        },
+        {
+          "word": "that",
+          "start": 8.64,
+          "end": 8.72
+        },
+        {
+          "word": "people",
+          "start": 8.88,
+          "end": 9.04
+        },
+        {
+          "word": "don't",
+          "start": 9.08,
+          "end": 9.36
+        },
+        {
+          "word": "see!",
+          "start": 9.44,
+          "end": 10.24
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "file": "scene_03.mp3",
+      "text": "You must really get up off of the sidelines of your own life — and get in there and fight for you!",
+      "tag": "[angry, shouting slightly, urgent tough love]",
+      "speechEnd": 6.166,
+      "words": [
+        {
+          "word": "You",
+          "start": 0.086,
+          "end": 0.166
+        },
+        {
+          "word": "must",
+          "start": 0.246,
+          "end": 0.486
+        },
+        {
+          "word": "really",
+          "start": 0.726,
+          "end": 1.046
+        },
+        {
+          "word": "get",
+          "start": 1.126,
+          "end": 1.206
+        },
+        {
+          "word": "up",
+          "start": 1.286,
+          "end": 1.366
+        },
+        {
+          "word": "off",
+          "start": 1.446,
+          "end": 1.526
+        },
+        {
+          "word": "of",
+          "start": 1.566,
+          "end": 1.606
+        },
+        {
+          "word": "the",
+          "start": 1.686,
+          "end": 1.846
+        },
+        {
+          "word": "sidelines",
+          "start": 1.926,
+          "end": 2.326
+        },
+        {
+          "word": "of",
+          "start": 2.406,
+          "end": 2.486
+        },
+        {
+          "word": "your",
+          "start": 2.606,
+          "end": 2.726
+        },
+        {
+          "word": "own",
+          "start": 2.806,
+          "end": 2.966
+        },
+        {
+          "word": "life",
+          "start": 3.046,
+          "end": 3.606
+        },
+        {
+          "word": "and",
+          "start": 3.786,
+          "end": 3.846
+        },
+        {
+          "word": "get",
+          "start": 3.926,
+          "end": 4.006
+        },
+        {
+          "word": "in",
+          "start": 4.086,
+          "end": 4.246
+        },
+        {
+          "word": "there",
+          "start": 4.366,
+          "end": 4.486
+        },
+        {
+          "word": "and",
+          "start": 4.606,
+          "end": 4.726
+        },
+        {
+          "word": "fight",
+          "start": 4.806,
+          "end": 5.046
+        },
+        {
+          "word": "for",
+          "start": 5.126,
+          "end": 5.366
+        },
+        {
+          "word": "you!",
+          "start": 5.446,
+          "end": 6.166
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "file": "scene_04.mp3",
+      "text": "Every champion has felt it! Every president has felt it! Every king has felt it! Every lion has felt it!",
+      "tag": "[intense, dramatic, building power]",
+      "speechEnd": 8.08,
+      "words": [
+        {
+          "word": "Every",
+          "start": 0.16,
+          "end": 0.48
+        },
+        {
+          "word": "champion",
+          "start": 0.56,
+          "end": 1.04
+        },
+        {
+          "word": "has",
+          "start": 1.16,
+          "end": 1.28
+        },
+        {
+          "word": "felt",
+          "start": 1.4,
+          "end": 1.52
+        },
+        {
+          "word": "it!",
+          "start": 1.6,
+          "end": 1.88
+        },
+        {
+          "word": "Every",
+          "start": 2.08,
+          "end": 2.48
+        },
+        {
+          "word": "president",
+          "start": 2.56,
+          "end": 3.12
+        },
+        {
+          "word": "has",
+          "start": 3.2,
+          "end": 3.36
+        },
+        {
+          "word": "felt",
+          "start": 3.48,
+          "end": 3.6
+        },
+        {
+          "word": "it!",
+          "start": 3.68,
+          "end": 4.12
+        },
+        {
+          "word": "Every",
+          "start": 4.16,
+          "end": 4.56
+        },
+        {
+          "word": "king",
+          "start": 4.64,
+          "end": 4.96
+        },
+        {
+          "word": "has",
+          "start": 5.04,
+          "end": 5.28
+        },
+        {
+          "word": "felt",
+          "start": 5.4,
+          "end": 5.52
+        },
+        {
+          "word": "it!",
+          "start": 5.6,
+          "end": 6.04
+        },
+        {
+          "word": "Every",
+          "start": 6.08,
+          "end": 6.48
+        },
+        {
+          "word": "lion",
+          "start": 6.56,
+          "end": 7.04
+        },
+        {
+          "word": "has",
+          "start": 7.16,
+          "end": 7.28
+        },
+        {
+          "word": "felt",
+          "start": 7.4,
+          "end": 7.52
+        },
+        {
+          "word": "it!",
+          "start": 7.6,
+          "end": 8.08
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "file": "scene_05.mp3",
+      "text": "Every winner has felt it! Every soldier has felt it! Every victorious person has felt it!",
+      "tag": "[fierce, roaring intensity, unstoppable]",
+      "speechEnd": 7.04,
+      "words": [
+        {
+          "word": "Every",
+          "start": 0.455,
+          "end": 0.48
+        },
+        {
+          "word": "winner",
+          "start": 0.64,
+          "end": 0.96
+        },
+        {
+          "word": "has",
+          "start": 1.04,
+          "end": 1.28
+        },
+        {
+          "word": "felt",
+          "start": 1.36,
+          "end": 1.6
+        },
+        {
+          "word": "it!",
+          "start": 1.68,
+          "end": 2.16
+        },
+        {
+          "word": "Every",
+          "start": 2.32,
+          "end": 2.64
+        },
+        {
+          "word": "soldier",
+          "start": 2.72,
+          "end": 3.2
+        },
+        {
+          "word": "has",
+          "start": 3.28,
+          "end": 3.44
+        },
+        {
+          "word": "felt",
+          "start": 3.52,
+          "end": 3.68
+        },
+        {
+          "word": "it!",
+          "start": 3.76,
+          "end": 4.28
+        },
+        {
+          "word": "Every",
+          "start": 4.32,
+          "end": 4.64
+        },
+        {
+          "word": "victorious",
+          "start": 4.747,
+          "end": 5.36
+        },
+        {
+          "word": "person",
+          "start": 5.44,
+          "end": 5.84
+        },
+        {
+          "word": "has",
+          "start": 5.92,
+          "end": 6.16
+        },
+        {
+          "word": "felt",
+          "start": 6.28,
+          "end": 6.4
+        },
+        {
+          "word": "it!",
+          "start": 6.48,
+          "end": 7.04
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "file": "scene_06.mp3",
+      "text": "The urge to quit! Don't you give up on your dream!",
+      "tag": "[dramatic, intense, then shouting powerfully]",
+      "speechEnd": 3.922,
+      "words": [
+        {
+          "word": "The",
+          "start": 0.082,
+          "end": 0.242
+        },
+        {
+          "word": "urge",
+          "start": 0.322,
+          "end": 0.642
+        },
+        {
+          "word": "to",
+          "start": 0.722,
+          "end": 0.802
+        },
+        {
+          "word": "quit!",
+          "start": 0.962,
+          "end": 1.642
+        },
+        {
+          "word": "Don't",
+          "start": 1.922,
+          "end": 2.162
+        },
+        {
+          "word": "you",
+          "start": 2.242,
+          "end": 2.402
+        },
+        {
+          "word": "give",
+          "start": 2.482,
+          "end": 2.562
+        },
+        {
+          "word": "up",
+          "start": 2.642,
+          "end": 2.722
+        },
+        {
+          "word": "on",
+          "start": 2.802,
+          "end": 2.882
+        },
+        {
+          "word": "your",
+          "start": 3.002,
+          "end": 3.122
+        },
+        {
+          "word": "dream!",
+          "start": 3.362,
+          "end": 3.922
+        }
+      ]
+    }
+  ]
+}

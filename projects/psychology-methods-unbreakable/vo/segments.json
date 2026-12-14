@@ -1,0 +1,2314 @@
+{
+  "title": "Story #2: Stop Waiting. Start Today.",
+  "voice": "Sarah - Intense Angry Tough-Love (Female) (eleven_v4, en)",
+  "duration": 57.5,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": 1,
+      "pill": "PSYCHOLOGY",
+      "title": "Break the Strings",
+      "clipStart": 0.42,
+      "clipEnd": 8.1,
+      "start": 0,
+      "end": 8.36,
+      "duration": 8.36,
+      "text": "Stop letting people control your mood! Master these three psychology methods… and nobody will ever manipulate you again!",
+      "wordStartIdx": 0,
+      "wordEndIdx": 17
+    },
+    {
+      "id": 2,
+      "pill": "METHOD #1 · SILENCE",
+      "title": "3 Seconds of Silence",
+      "clipStart": 8.58,
+      "clipEnd": 18.18,
+      "start": 8.36,
+      "end": 18.44,
+      "duration": 10.08,
+      "text": "Method one: weaponize three seconds of silence! When someone tries to provoke you, say nothing! Watch how fast they expose themselves!",
+      "wordStartIdx": 18,
+      "wordEndIdx": 38
+    },
+    {
+      "id": 3,
+      "pill": "METHOD #2 · MIRROR",
+      "title": "Reflect Their Power",
+      "clipStart": 18.66,
+      "clipEnd": 27.78,
+      "start": 18.44,
+      "end": 28.04,
+      "duration": 9.6,
+      "text": "Method two: repeat their disrespect back as a calm question! When you stay ice cold, you strip away every ounce of their power!",
+      "wordStartIdx": 39,
+      "wordEndIdx": 61
+    },
+    {
+      "id": 4,
+      "pill": "METHOD #3 · CALM",
+      "title": "Own the Entire Room",
+      "clipStart": 28.26,
+      "clipEnd": 38.26,
+      "start": 28.04,
+      "end": 38.52,
+      "duration": 10.48,
+      "text": "Method three: hold steady eye contact and lower your voice! Loud people beg for dominance… calm people own the entire room!",
+      "wordStartIdx": 62,
+      "wordEndIdx": 82
+    },
+    {
+      "id": 5,
+      "pill": "MIND CONTROL",
+      "title": "Kill Their Manipulation",
+      "clipStart": 38.74,
+      "clipEnd": 47.22,
+      "start": 38.52,
+      "end": 47.48,
+      "duration": 8.96,
+      "text": "Control your reaction! Control your pace! Because the moment you stop reacting emotionally, their manipulation dies instantly!",
+      "wordStartIdx": 83,
+      "wordEndIdx": 99
+    },
+    {
+      "id": 6,
+      "pill": "UNBREAKABLE",
+      "title": "Become Untouchable",
+      "clipStart": 47.7,
+      "clipEnd": 55.22,
+      "start": 47.48,
+      "end": 57.5,
+      "duration": 10.02,
+      "text": "Remember this: whoever triggers you, owns you! Master your mind… and become completely untouchable!",
+      "wordStartIdx": 100,
+      "wordEndIdx": 113
+    }
+  ],
+  "phrases": [
+    {
+      "sceneId": 1,
+      "text": "STOP LETTING PEOPLE CONTROL YOUR MOOD!",
+      "start": 0.58,
+      "end": 3.02,
+      "words": [
+        {
+          "idx": 0,
+          "sceneId": 1,
+          "word": "Stop",
+          "upper": "STOP",
+          "emphasis": true,
+          "start": 0.58,
+          "end": 0.9
+        },
+        {
+          "idx": 1,
+          "sceneId": 1,
+          "word": "letting",
+          "upper": "LETTING",
+          "emphasis": false,
+          "start": 0.98,
+          "end": 1.22
+        },
+        {
+          "idx": 2,
+          "sceneId": 1,
+          "word": "people",
+          "upper": "PEOPLE",
+          "emphasis": false,
+          "start": 1.3,
+          "end": 1.54
+        },
+        {
+          "idx": 3,
+          "sceneId": 1,
+          "word": "control",
+          "upper": "CONTROL",
+          "emphasis": true,
+          "start": 1.62,
+          "end": 2.02
+        },
+        {
+          "idx": 4,
+          "sceneId": 1,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 2.1,
+          "end": 2.34
+        },
+        {
+          "idx": 5,
+          "sceneId": 1,
+          "word": "mood!",
+          "upper": "MOOD!",
+          "emphasis": false,
+          "start": 2.473,
+          "end": 3.02
+        }
+      ],
+      "displayStart": 0.5,
+      "displayEnd": 3.25
+    },
+    {
+      "sceneId": 1,
+      "text": "MASTER THESE THREE PSYCHOLOGY METHODS…",
+      "start": 3.3,
+      "end": 5.5,
+      "words": [
+        {
+          "idx": 6,
+          "sceneId": 1,
+          "word": "Master",
+          "upper": "MASTER",
+          "emphasis": true,
+          "start": 3.3,
+          "end": 3.62
+        },
+        {
+          "idx": 7,
+          "sceneId": 1,
+          "word": "these",
+          "upper": "THESE",
+          "emphasis": false,
+          "start": 3.7,
+          "end": 3.94
+        },
+        {
+          "idx": 8,
+          "sceneId": 1,
+          "word": "three",
+          "upper": "THREE",
+          "emphasis": true,
+          "start": 4.06,
+          "end": 4.18
+        },
+        {
+          "idx": 9,
+          "sceneId": 1,
+          "word": "psychology",
+          "upper": "PSYCHOLOGY",
+          "emphasis": true,
+          "start": 4.26,
+          "end": 4.82
+        },
+        {
+          "idx": 10,
+          "sceneId": 1,
+          "word": "methods…",
+          "upper": "METHODS…",
+          "emphasis": false,
+          "start": 4.9,
+          "end": 5.5
+        }
+      ],
+      "displayStart": 3.22,
+      "displayEnd": 5.49
+    },
+    {
+      "sceneId": 1,
+      "text": "AND NOBODY WILL EVER MANIPULATE YOU AGAIN!",
+      "start": 5.54,
+      "end": 8.18,
+      "words": [
+        {
+          "idx": 11,
+          "sceneId": 1,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 5.54,
+          "end": 5.78
+        },
+        {
+          "idx": 12,
+          "sceneId": 1,
+          "word": "nobody",
+          "upper": "NOBODY",
+          "emphasis": false,
+          "start": 5.82,
+          "end": 6.18
+        },
+        {
+          "idx": 13,
+          "sceneId": 1,
+          "word": "will",
+          "upper": "WILL",
+          "emphasis": false,
+          "start": 6.26,
+          "end": 6.5
+        },
+        {
+          "idx": 14,
+          "sceneId": 1,
+          "word": "ever",
+          "upper": "EVER",
+          "emphasis": false,
+          "start": 6.58,
+          "end": 6.82
+        },
+        {
+          "idx": 15,
+          "sceneId": 1,
+          "word": "manipulate",
+          "upper": "MANIPULATE",
+          "emphasis": true,
+          "start": 6.9,
+          "end": 7.38
+        },
+        {
+          "idx": 16,
+          "sceneId": 1,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 7.46,
+          "end": 7.54
+        },
+        {
+          "idx": 17,
+          "sceneId": 1,
+          "word": "again!",
+          "upper": "AGAIN!",
+          "emphasis": true,
+          "start": 7.82,
+          "end": 8.18
+        }
+      ],
+      "displayStart": 5.46,
+      "displayEnd": 8.26
+    },
+    {
+      "sceneId": 2,
+      "text": "METHOD ONE: WEAPONIZE THREE SECONDS OF SILENCE!",
+      "start": 8.74,
+      "end": 12.42,
+      "words": [
+        {
+          "idx": 18,
+          "sceneId": 2,
+          "word": "Method",
+          "upper": "METHOD",
+          "emphasis": false,
+          "start": 8.74,
+          "end": 9.06
+        },
+        {
+          "idx": 19,
+          "sceneId": 2,
+          "word": "one:",
+          "upper": "ONE:",
+          "emphasis": false,
+          "start": 9.22,
+          "end": 9.86
+        },
+        {
+          "idx": 20,
+          "sceneId": 2,
+          "word": "weaponize",
+          "upper": "WEAPONIZE",
+          "emphasis": false,
+          "start": 9.94,
+          "end": 10.58
+        },
+        {
+          "idx": 21,
+          "sceneId": 2,
+          "word": "three",
+          "upper": "THREE",
+          "emphasis": true,
+          "start": 10.74,
+          "end": 10.9
+        },
+        {
+          "idx": 22,
+          "sceneId": 2,
+          "word": "seconds",
+          "upper": "SECONDS",
+          "emphasis": false,
+          "start": 10.98,
+          "end": 11.3
+        },
+        {
+          "idx": 23,
+          "sceneId": 2,
+          "word": "of",
+          "upper": "OF",
+          "emphasis": false,
+          "start": 11.38,
+          "end": 11.46
+        },
+        {
+          "idx": 24,
+          "sceneId": 2,
+          "word": "silence!",
+          "upper": "SILENCE!",
+          "emphasis": true,
+          "start": 11.54,
+          "end": 12.42
+        }
+      ],
+      "displayStart": 8.66,
+      "displayEnd": 12.45
+    },
+    {
+      "sceneId": 2,
+      "text": "WHEN SOMEONE TRIES TO PROVOKE YOU, SAY NOTHING!",
+      "start": 12.5,
+      "end": 15.46,
+      "words": [
+        {
+          "idx": 25,
+          "sceneId": 2,
+          "word": "When",
+          "upper": "WHEN",
+          "emphasis": false,
+          "start": 12.5,
+          "end": 12.66
+        },
+        {
+          "idx": 26,
+          "sceneId": 2,
+          "word": "someone",
+          "upper": "SOMEONE",
+          "emphasis": false,
+          "start": 12.82,
+          "end": 12.98
+        },
+        {
+          "idx": 27,
+          "sceneId": 2,
+          "word": "tries",
+          "upper": "TRIES",
+          "emphasis": false,
+          "start": 13.1,
+          "end": 13.22
+        },
+        {
+          "idx": 28,
+          "sceneId": 2,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 13.26,
+          "end": 13.3
+        },
+        {
+          "idx": 29,
+          "sceneId": 2,
+          "word": "provoke",
+          "upper": "PROVOKE",
+          "emphasis": true,
+          "start": 13.38,
+          "end": 13.7
+        },
+        {
+          "idx": 30,
+          "sceneId": 2,
+          "word": "you,",
+          "upper": "YOU,",
+          "emphasis": false,
+          "start": 13.78,
+          "end": 14.14
+        },
+        {
+          "idx": 31,
+          "sceneId": 2,
+          "word": "say",
+          "upper": "SAY",
+          "emphasis": false,
+          "start": 14.18,
+          "end": 14.5
+        },
+        {
+          "idx": 32,
+          "sceneId": 2,
+          "word": "nothing!",
+          "upper": "NOTHING!",
+          "emphasis": true,
+          "start": 14.94,
+          "end": 15.46
+        }
+      ],
+      "displayStart": 12.42,
+      "displayEnd": 15.49
+    },
+    {
+      "sceneId": 2,
+      "text": "WATCH HOW FAST THEY EXPOSE THEMSELVES!",
+      "start": 15.54,
+      "end": 18.18,
+      "words": [
+        {
+          "idx": 33,
+          "sceneId": 2,
+          "word": "Watch",
+          "upper": "WATCH",
+          "emphasis": false,
+          "start": 15.54,
+          "end": 15.62
+        },
+        {
+          "idx": 34,
+          "sceneId": 2,
+          "word": "how",
+          "upper": "HOW",
+          "emphasis": false,
+          "start": 15.7,
+          "end": 15.94
+        },
+        {
+          "idx": 35,
+          "sceneId": 2,
+          "word": "fast",
+          "upper": "FAST",
+          "emphasis": false,
+          "start": 16.1,
+          "end": 16.26
+        },
+        {
+          "idx": 36,
+          "sceneId": 2,
+          "word": "they",
+          "upper": "THEY",
+          "emphasis": false,
+          "start": 16.34,
+          "end": 16.42
+        },
+        {
+          "idx": 37,
+          "sceneId": 2,
+          "word": "expose",
+          "upper": "EXPOSE",
+          "emphasis": true,
+          "start": 16.54,
+          "end": 16.9
+        },
+        {
+          "idx": 38,
+          "sceneId": 2,
+          "word": "themselves!",
+          "upper": "THEMSELVES!",
+          "emphasis": false,
+          "start": 16.94,
+          "end": 18.18
+        }
+      ],
+      "displayStart": 15.46,
+      "displayEnd": 18.34
+    },
+    {
+      "sceneId": 3,
+      "text": "METHOD TWO: REPEAT THEIR DISRESPECT BACK AS A CALM QUESTION!",
+      "start": 18.742,
+      "end": 23.435,
+      "words": [
+        {
+          "idx": 39,
+          "sceneId": 3,
+          "word": "Method",
+          "upper": "METHOD",
+          "emphasis": false,
+          "start": 18.742,
+          "end": 19.142
+        },
+        {
+          "idx": 40,
+          "sceneId": 3,
+          "word": "two:",
+          "upper": "TWO:",
+          "emphasis": false,
+          "start": 19.222,
+          "end": 19.742
+        },
+        {
+          "idx": 41,
+          "sceneId": 3,
+          "word": "repeat",
+          "upper": "REPEAT",
+          "emphasis": true,
+          "start": 19.942,
+          "end": 20.342
+        },
+        {
+          "idx": 42,
+          "sceneId": 3,
+          "word": "their",
+          "upper": "THEIR",
+          "emphasis": false,
+          "start": 20.462,
+          "end": 20.582
+        },
+        {
+          "idx": 43,
+          "sceneId": 3,
+          "word": "disrespect",
+          "upper": "DISRESPECT",
+          "emphasis": true,
+          "start": 20.662,
+          "end": 21.222
+        },
+        {
+          "idx": 44,
+          "sceneId": 3,
+          "word": "back",
+          "upper": "BACK",
+          "emphasis": false,
+          "start": 21.382,
+          "end": 21.622
+        },
+        {
+          "idx": 45,
+          "sceneId": 3,
+          "word": "as",
+          "upper": "AS",
+          "emphasis": false,
+          "start": 21.702,
+          "end": 21.782
+        },
+        {
+          "idx": 46,
+          "sceneId": 3,
+          "word": "a",
+          "upper": "A",
+          "emphasis": false,
+          "start": 21.942,
+          "end": 21.982
+        },
+        {
+          "idx": 47,
+          "sceneId": 3,
+          "word": "calm",
+          "upper": "CALM",
+          "emphasis": true,
+          "start": 22.022,
+          "end": 22.342
+        },
+        {
+          "idx": 48,
+          "sceneId": 3,
+          "word": "question!",
+          "upper": "QUESTION!",
+          "emphasis": false,
+          "start": 22.422,
+          "end": 23.435
+        }
+      ],
+      "displayStart": 18.662,
+      "displayEnd": 23.439
+    },
+    {
+      "sceneId": 3,
+      "text": "WHEN YOU STAY ICE COLD, YOU STRIP AWAY EVERY OUNCE OF THEIR POWER!",
+      "start": 23.489,
+      "end": 27.782,
+      "words": [
+        {
+          "idx": 49,
+          "sceneId": 3,
+          "word": "When",
+          "upper": "WHEN",
+          "emphasis": false,
+          "start": 23.489,
+          "end": 23.542
+        },
+        {
+          "idx": 50,
+          "sceneId": 3,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 23.622,
+          "end": 23.702
+        },
+        {
+          "idx": 51,
+          "sceneId": 3,
+          "word": "stay",
+          "upper": "STAY",
+          "emphasis": false,
+          "start": 23.782,
+          "end": 24.022
+        },
+        {
+          "idx": 52,
+          "sceneId": 3,
+          "word": "ice",
+          "upper": "ICE",
+          "emphasis": true,
+          "start": 24.102,
+          "end": 24.342
+        },
+        {
+          "idx": 53,
+          "sceneId": 3,
+          "word": "cold,",
+          "upper": "COLD,",
+          "emphasis": true,
+          "start": 24.542,
+          "end": 24.822
+        },
+        {
+          "idx": 54,
+          "sceneId": 3,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 24.902,
+          "end": 25.062
+        },
+        {
+          "idx": 55,
+          "sceneId": 3,
+          "word": "strip",
+          "upper": "STRIP",
+          "emphasis": false,
+          "start": 25.142,
+          "end": 25.302
+        },
+        {
+          "idx": 56,
+          "sceneId": 3,
+          "word": "away",
+          "upper": "AWAY",
+          "emphasis": false,
+          "start": 25.382,
+          "end": 25.702
+        },
+        {
+          "idx": 57,
+          "sceneId": 3,
+          "word": "every",
+          "upper": "EVERY",
+          "emphasis": false,
+          "start": 25.782,
+          "end": 26.102
+        },
+        {
+          "idx": 58,
+          "sceneId": 3,
+          "word": "ounce",
+          "upper": "OUNCE",
+          "emphasis": false,
+          "start": 26.182,
+          "end": 26.422
+        },
+        {
+          "idx": 59,
+          "sceneId": 3,
+          "word": "of",
+          "upper": "OF",
+          "emphasis": false,
+          "start": 26.462,
+          "end": 26.502
+        },
+        {
+          "idx": 60,
+          "sceneId": 3,
+          "word": "their",
+          "upper": "THEIR",
+          "emphasis": false,
+          "start": 26.582,
+          "end": 26.742
+        },
+        {
+          "idx": 61,
+          "sceneId": 3,
+          "word": "power!",
+          "upper": "POWER!",
+          "emphasis": true,
+          "start": 26.942,
+          "end": 27.782
+        }
+      ],
+      "displayStart": 23.409,
+      "displayEnd": 27.94
+    },
+    {
+      "sceneId": 4,
+      "text": "METHOD THREE: HOLD STEADY EYE CONTACT AND LOWER YOUR VOICE!",
+      "start": 28.42,
+      "end": 32.98,
+      "words": [
+        {
+          "idx": 62,
+          "sceneId": 4,
+          "word": "Method",
+          "upper": "METHOD",
+          "emphasis": false,
+          "start": 28.42,
+          "end": 28.74
+        },
+        {
+          "idx": 63,
+          "sceneId": 4,
+          "word": "three:",
+          "upper": "THREE:",
+          "emphasis": false,
+          "start": 28.9,
+          "end": 29.7
+        },
+        {
+          "idx": 64,
+          "sceneId": 4,
+          "word": "hold",
+          "upper": "HOLD",
+          "emphasis": false,
+          "start": 29.86,
+          "end": 30.02
+        },
+        {
+          "idx": 65,
+          "sceneId": 4,
+          "word": "steady",
+          "upper": "STEADY",
+          "emphasis": false,
+          "start": 30.18,
+          "end": 30.5
+        },
+        {
+          "idx": 66,
+          "sceneId": 4,
+          "word": "eye",
+          "upper": "EYE",
+          "emphasis": true,
+          "start": 30.58,
+          "end": 30.74
+        },
+        {
+          "idx": 67,
+          "sceneId": 4,
+          "word": "contact",
+          "upper": "CONTACT",
+          "emphasis": true,
+          "start": 30.82,
+          "end": 31.3
+        },
+        {
+          "idx": 68,
+          "sceneId": 4,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 31.38,
+          "end": 31.54
+        },
+        {
+          "idx": 69,
+          "sceneId": 4,
+          "word": "lower",
+          "upper": "LOWER",
+          "emphasis": true,
+          "start": 31.7,
+          "end": 32.02
+        },
+        {
+          "idx": 70,
+          "sceneId": 4,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 32.1,
+          "end": 32.26
+        },
+        {
+          "idx": 71,
+          "sceneId": 4,
+          "word": "voice!",
+          "upper": "VOICE!",
+          "emphasis": false,
+          "start": 32.5,
+          "end": 32.98
+        }
+      ],
+      "displayStart": 28.34,
+      "displayEnd": 33.17
+    },
+    {
+      "sceneId": 4,
+      "text": "LOUD PEOPLE BEG FOR DOMINANCE…",
+      "start": 33.22,
+      "end": 35.46,
+      "words": [
+        {
+          "idx": 72,
+          "sceneId": 4,
+          "word": "Loud",
+          "upper": "LOUD",
+          "emphasis": false,
+          "start": 33.22,
+          "end": 33.46
+        },
+        {
+          "idx": 73,
+          "sceneId": 4,
+          "word": "people",
+          "upper": "PEOPLE",
+          "emphasis": false,
+          "start": 33.54,
+          "end": 33.94
+        },
+        {
+          "idx": 74,
+          "sceneId": 4,
+          "word": "beg",
+          "upper": "BEG",
+          "emphasis": false,
+          "start": 34.02,
+          "end": 34.26
+        },
+        {
+          "idx": 75,
+          "sceneId": 4,
+          "word": "for",
+          "upper": "FOR",
+          "emphasis": false,
+          "start": 34.34,
+          "end": 34.42
+        },
+        {
+          "idx": 76,
+          "sceneId": 4,
+          "word": "dominance…",
+          "upper": "DOMINANCE…",
+          "emphasis": false,
+          "start": 34.5,
+          "end": 35.46
+        }
+      ],
+      "displayStart": 33.14,
+      "displayEnd": 35.49
+    },
+    {
+      "sceneId": 4,
+      "text": "CALM PEOPLE OWN THE ENTIRE ROOM!",
+      "start": 35.54,
+      "end": 38.26,
+      "words": [
+        {
+          "idx": 77,
+          "sceneId": 4,
+          "word": "calm",
+          "upper": "CALM",
+          "emphasis": true,
+          "start": 35.54,
+          "end": 35.78
+        },
+        {
+          "idx": 78,
+          "sceneId": 4,
+          "word": "people",
+          "upper": "PEOPLE",
+          "emphasis": false,
+          "start": 35.86,
+          "end": 36.34
+        },
+        {
+          "idx": 79,
+          "sceneId": 4,
+          "word": "own",
+          "upper": "OWN",
+          "emphasis": true,
+          "start": 36.42,
+          "end": 36.58
+        },
+        {
+          "idx": 80,
+          "sceneId": 4,
+          "word": "the",
+          "upper": "THE",
+          "emphasis": false,
+          "start": 36.66,
+          "end": 36.74
+        },
+        {
+          "idx": 81,
+          "sceneId": 4,
+          "word": "entire",
+          "upper": "ENTIRE",
+          "emphasis": false,
+          "start": 36.94,
+          "end": 37.38
+        },
+        {
+          "idx": 82,
+          "sceneId": 4,
+          "word": "room!",
+          "upper": "ROOM!",
+          "emphasis": true,
+          "start": 37.46,
+          "end": 38.26
+        }
+      ],
+      "displayStart": 35.46,
+      "displayEnd": 38.42
+    },
+    {
+      "sceneId": 5,
+      "text": "CONTROL YOUR REACTION!",
+      "start": 39.19,
+      "end": 40.18,
+      "words": [
+        {
+          "idx": 83,
+          "sceneId": 5,
+          "word": "Control",
+          "upper": "CONTROL",
+          "emphasis": true,
+          "start": 39.19,
+          "end": 39.22
+        },
+        {
+          "idx": 84,
+          "sceneId": 5,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 39.3,
+          "end": 39.38
+        },
+        {
+          "idx": 85,
+          "sceneId": 5,
+          "word": "reaction!",
+          "upper": "REACTION!",
+          "emphasis": true,
+          "start": 39.46,
+          "end": 40.18
+        }
+      ],
+      "displayStart": 39.11,
+      "displayEnd": 40.29
+    },
+    {
+      "sceneId": 5,
+      "text": "CONTROL YOUR PACE!",
+      "start": 40.34,
+      "end": 41.74,
+      "words": [
+        {
+          "idx": 86,
+          "sceneId": 5,
+          "word": "Control",
+          "upper": "CONTROL",
+          "emphasis": true,
+          "start": 40.34,
+          "end": 40.82
+        },
+        {
+          "idx": 87,
+          "sceneId": 5,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 40.9,
+          "end": 41.06
+        },
+        {
+          "idx": 88,
+          "sceneId": 5,
+          "word": "pace!",
+          "upper": "PACE!",
+          "emphasis": true,
+          "start": 41.3,
+          "end": 41.74
+        }
+      ],
+      "displayStart": 40.26,
+      "displayEnd": 41.89
+    },
+    {
+      "sceneId": 5,
+      "text": "BECAUSE THE MOMENT YOU STOP REACTING EMOTIONALLY, THEIR MANIPULATION DIES INSTANTLY!",
+      "start": 41.94,
+      "end": 47.22,
+      "words": [
+        {
+          "idx": 89,
+          "sceneId": 5,
+          "word": "Because",
+          "upper": "BECAUSE",
+          "emphasis": false,
+          "start": 41.94,
+          "end": 42.18
+        },
+        {
+          "idx": 90,
+          "sceneId": 5,
+          "word": "the",
+          "upper": "THE",
+          "emphasis": false,
+          "start": 42.26,
+          "end": 42.34
+        },
+        {
+          "idx": 91,
+          "sceneId": 5,
+          "word": "moment",
+          "upper": "MOMENT",
+          "emphasis": false,
+          "start": 42.42,
+          "end": 42.74
+        },
+        {
+          "idx": 92,
+          "sceneId": 5,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 42.82,
+          "end": 42.9
+        },
+        {
+          "idx": 93,
+          "sceneId": 5,
+          "word": "stop",
+          "upper": "STOP",
+          "emphasis": true,
+          "start": 42.98,
+          "end": 43.14
+        },
+        {
+          "idx": 94,
+          "sceneId": 5,
+          "word": "reacting",
+          "upper": "REACTING",
+          "emphasis": false,
+          "start": 43.22,
+          "end": 43.62
+        },
+        {
+          "idx": 95,
+          "sceneId": 5,
+          "word": "emotionally,",
+          "upper": "EMOTIONALLY,",
+          "emphasis": false,
+          "start": 43.86,
+          "end": 44.66
+        },
+        {
+          "idx": 96,
+          "sceneId": 5,
+          "word": "their",
+          "upper": "THEIR",
+          "emphasis": false,
+          "start": 44.74,
+          "end": 44.9
+        },
+        {
+          "idx": 97,
+          "sceneId": 5,
+          "word": "manipulation",
+          "upper": "MANIPULATION",
+          "emphasis": true,
+          "start": 44.98,
+          "end": 45.7
+        },
+        {
+          "idx": 98,
+          "sceneId": 5,
+          "word": "dies",
+          "upper": "DIES",
+          "emphasis": true,
+          "start": 45.86,
+          "end": 46.34
+        },
+        {
+          "idx": 99,
+          "sceneId": 5,
+          "word": "instantly!",
+          "upper": "INSTANTLY!",
+          "emphasis": true,
+          "start": 46.5,
+          "end": 47.22
+        }
+      ],
+      "displayStart": 41.86,
+      "displayEnd": 47.38
+    },
+    {
+      "sceneId": 6,
+      "text": "REMEMBER THIS: WHOEVER TRIGGERS YOU, OWNS YOU!",
+      "start": 47.78,
+      "end": 51.34,
+      "words": [
+        {
+          "idx": 100,
+          "sceneId": 6,
+          "word": "Remember",
+          "upper": "REMEMBER",
+          "emphasis": false,
+          "start": 47.78,
+          "end": 48.18
+        },
+        {
+          "idx": 101,
+          "sceneId": 6,
+          "word": "this:",
+          "upper": "THIS:",
+          "emphasis": false,
+          "start": 48.26,
+          "end": 48.78
+        },
+        {
+          "idx": 102,
+          "sceneId": 6,
+          "word": "whoever",
+          "upper": "WHOEVER",
+          "emphasis": false,
+          "start": 48.98,
+          "end": 49.3
+        },
+        {
+          "idx": 103,
+          "sceneId": 6,
+          "word": "triggers",
+          "upper": "TRIGGERS",
+          "emphasis": true,
+          "start": 49.46,
+          "end": 49.86
+        },
+        {
+          "idx": 104,
+          "sceneId": 6,
+          "word": "you,",
+          "upper": "YOU,",
+          "emphasis": false,
+          "start": 49.94,
+          "end": 50.26
+        },
+        {
+          "idx": 105,
+          "sceneId": 6,
+          "word": "owns",
+          "upper": "OWNS",
+          "emphasis": true,
+          "start": 50.42,
+          "end": 50.74
+        },
+        {
+          "idx": 106,
+          "sceneId": 6,
+          "word": "you!",
+          "upper": "YOU!",
+          "emphasis": false,
+          "start": 50.82,
+          "end": 51.34
+        }
+      ],
+      "displayStart": 47.7,
+      "displayEnd": 51.57
+    },
+    {
+      "sceneId": 6,
+      "text": "MASTER YOUR MIND…",
+      "start": 51.62,
+      "end": 52.74,
+      "words": [
+        {
+          "idx": 107,
+          "sceneId": 6,
+          "word": "Master",
+          "upper": "MASTER",
+          "emphasis": true,
+          "start": 51.62,
+          "end": 51.94
+        },
+        {
+          "idx": 108,
+          "sceneId": 6,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 52.02,
+          "end": 52.18
+        },
+        {
+          "idx": 109,
+          "sceneId": 6,
+          "word": "mind…",
+          "upper": "MIND…",
+          "emphasis": true,
+          "start": 52.38,
+          "end": 52.74
+        }
+      ],
+      "displayStart": 51.54,
+      "displayEnd": 52.85
+    },
+    {
+      "sceneId": 6,
+      "text": "AND BECOME COMPLETELY UNTOUCHABLE!",
+      "start": 52.9,
+      "end": 55.3,
+      "words": [
+        {
+          "idx": 110,
+          "sceneId": 6,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 52.9,
+          "end": 52.98
+        },
+        {
+          "idx": 111,
+          "sceneId": 6,
+          "word": "become",
+          "upper": "BECOME",
+          "emphasis": false,
+          "start": 53.1,
+          "end": 53.38
+        },
+        {
+          "idx": 112,
+          "sceneId": 6,
+          "word": "completely",
+          "upper": "COMPLETELY",
+          "emphasis": false,
+          "start": 53.5,
+          "end": 54.26
+        },
+        {
+          "idx": 113,
+          "sceneId": 6,
+          "word": "untouchable!",
+          "upper": "UNTOUCHABLE!",
+          "emphasis": true,
+          "start": 54.34,
+          "end": 55.3
+        }
+      ],
+      "displayStart": 52.82,
+      "displayEnd": 57.08
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "sceneId": 1,
+      "word": "Stop",
+      "upper": "STOP",
+      "emphasis": true,
+      "start": 0.58,
+      "end": 0.9
+    },
+    {
+      "idx": 1,
+      "sceneId": 1,
+      "word": "letting",
+      "upper": "LETTING",
+      "emphasis": false,
+      "start": 0.98,
+      "end": 1.22
+    },
+    {
+      "idx": 2,
+      "sceneId": 1,
+      "word": "people",
+      "upper": "PEOPLE",
+      "emphasis": false,
+      "start": 1.3,
+      "end": 1.54
+    },
+    {
+      "idx": 3,
+      "sceneId": 1,
+      "word": "control",
+      "upper": "CONTROL",
+      "emphasis": true,
+      "start": 1.62,
+      "end": 2.02
+    },
+    {
+      "idx": 4,
+      "sceneId": 1,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 2.1,
+      "end": 2.34
+    },
+    {
+      "idx": 5,
+      "sceneId": 1,
+      "word": "mood!",
+      "upper": "MOOD!",
+      "emphasis": false,
+      "start": 2.473,
+      "end": 3.02
+    },
+    {
+      "idx": 6,
+      "sceneId": 1,
+      "word": "Master",
+      "upper": "MASTER",
+      "emphasis": true,
+      "start": 3.3,
+      "end": 3.62
+    },
+    {
+      "idx": 7,
+      "sceneId": 1,
+      "word": "these",
+      "upper": "THESE",
+      "emphasis": false,
+      "start": 3.7,
+      "end": 3.94
+    },
+    {
+      "idx": 8,
+      "sceneId": 1,
+      "word": "three",
+      "upper": "THREE",
+      "emphasis": true,
+      "start": 4.06,
+      "end": 4.18
+    },
+    {
+      "idx": 9,
+      "sceneId": 1,
+      "word": "psychology",
+      "upper": "PSYCHOLOGY",
+      "emphasis": true,
+      "start": 4.26,
+      "end": 4.82
+    },
+    {
+      "idx": 10,
+      "sceneId": 1,
+      "word": "methods…",
+      "upper": "METHODS…",
+      "emphasis": false,
+      "start": 4.9,
+      "end": 5.5
+    },
+    {
+      "idx": 11,
+      "sceneId": 1,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 5.54,
+      "end": 5.78
+    },
+    {
+      "idx": 12,
+      "sceneId": 1,
+      "word": "nobody",
+      "upper": "NOBODY",
+      "emphasis": false,
+      "start": 5.82,
+      "end": 6.18
+    },
+    {
+      "idx": 13,
+      "sceneId": 1,
+      "word": "will",
+      "upper": "WILL",
+      "emphasis": false,
+      "start": 6.26,
+      "end": 6.5
+    },
+    {
+      "idx": 14,
+      "sceneId": 1,
+      "word": "ever",
+      "upper": "EVER",
+      "emphasis": false,
+      "start": 6.58,
+      "end": 6.82
+    },
+    {
+      "idx": 15,
+      "sceneId": 1,
+      "word": "manipulate",
+      "upper": "MANIPULATE",
+      "emphasis": true,
+      "start": 6.9,
+      "end": 7.38
+    },
+    {
+      "idx": 16,
+      "sceneId": 1,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 7.46,
+      "end": 7.54
+    },
+    {
+      "idx": 17,
+      "sceneId": 1,
+      "word": "again!",
+      "upper": "AGAIN!",
+      "emphasis": true,
+      "start": 7.82,
+      "end": 8.18
+    },
+    {
+      "idx": 18,
+      "sceneId": 2,
+      "word": "Method",
+      "upper": "METHOD",
+      "emphasis": false,
+      "start": 8.74,
+      "end": 9.06
+    },
+    {
+      "idx": 19,
+      "sceneId": 2,
+      "word": "one:",
+      "upper": "ONE:",
+      "emphasis": false,
+      "start": 9.22,
+      "end": 9.86
+    },
+    {
+      "idx": 20,
+      "sceneId": 2,
+      "word": "weaponize",
+      "upper": "WEAPONIZE",
+      "emphasis": false,
+      "start": 9.94,
+      "end": 10.58
+    },
+    {
+      "idx": 21,
+      "sceneId": 2,
+      "word": "three",
+      "upper": "THREE",
+      "emphasis": true,
+      "start": 10.74,
+      "end": 10.9
+    },
+    {
+      "idx": 22,
+      "sceneId": 2,
+      "word": "seconds",
+      "upper": "SECONDS",
+      "emphasis": false,
+      "start": 10.98,
+      "end": 11.3
+    },
+    {
+      "idx": 23,
+      "sceneId": 2,
+      "word": "of",
+      "upper": "OF",
+      "emphasis": false,
+      "start": 11.38,
+      "end": 11.46
+    },
+    {
+      "idx": 24,
+      "sceneId": 2,
+      "word": "silence!",
+      "upper": "SILENCE!",
+      "emphasis": true,
+      "start": 11.54,
+      "end": 12.42
+    },
+    {
+      "idx": 25,
+      "sceneId": 2,
+      "word": "When",
+      "upper": "WHEN",
+      "emphasis": false,
+      "start": 12.5,
+      "end": 12.66
+    },
+    {
+      "idx": 26,
+      "sceneId": 2,
+      "word": "someone",
+      "upper": "SOMEONE",
+      "emphasis": false,
+      "start": 12.82,
+      "end": 12.98
+    },
+    {
+      "idx": 27,
+      "sceneId": 2,
+      "word": "tries",
+      "upper": "TRIES",
+      "emphasis": false,
+      "start": 13.1,
+      "end": 13.22
+    },
+    {
+      "idx": 28,
+      "sceneId": 2,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 13.26,
+      "end": 13.3
+    },
+    {
+      "idx": 29,
+      "sceneId": 2,
+      "word": "provoke",
+      "upper": "PROVOKE",
+      "emphasis": true,
+      "start": 13.38,
+      "end": 13.7
+    },
+    {
+      "idx": 30,
+      "sceneId": 2,
+      "word": "you,",
+      "upper": "YOU,",
+      "emphasis": false,
+      "start": 13.78,
+      "end": 14.14
+    },
+    {
+      "idx": 31,
+      "sceneId": 2,
+      "word": "say",
+      "upper": "SAY",
+      "emphasis": false,
+      "start": 14.18,
+      "end": 14.5
+    },
+    {
+      "idx": 32,
+      "sceneId": 2,
+      "word": "nothing!",
+      "upper": "NOTHING!",
+      "emphasis": true,
+      "start": 14.94,
+      "end": 15.46
+    },
+    {
+      "idx": 33,
+      "sceneId": 2,
+      "word": "Watch",
+      "upper": "WATCH",
+      "emphasis": false,
+      "start": 15.54,
+      "end": 15.62
+    },
+    {
+      "idx": 34,
+      "sceneId": 2,
+      "word": "how",
+      "upper": "HOW",
+      "emphasis": false,
+      "start": 15.7,
+      "end": 15.94
+    },
+    {
+      "idx": 35,
+      "sceneId": 2,
+      "word": "fast",
+      "upper": "FAST",
+      "emphasis": false,
+      "start": 16.1,
+      "end": 16.26
+    },
+    {
+      "idx": 36,
+      "sceneId": 2,
+      "word": "they",
+      "upper": "THEY",
+      "emphasis": false,
+      "start": 16.34,
+      "end": 16.42
+    },
+    {
+      "idx": 37,
+      "sceneId": 2,
+      "word": "expose",
+      "upper": "EXPOSE",
+      "emphasis": true,
+      "start": 16.54,
+      "end": 16.9
+    },
+    {
+      "idx": 38,
+      "sceneId": 2,
+      "word": "themselves!",
+      "upper": "THEMSELVES!",
+      "emphasis": false,
+      "start": 16.94,
+      "end": 18.18
+    },
+    {
+      "idx": 39,
+      "sceneId": 3,
+      "word": "Method",
+      "upper": "METHOD",
+      "emphasis": false,
+      "start": 18.742,
+      "end": 19.142
+    },
+    {
+      "idx": 40,
+      "sceneId": 3,
+      "word": "two:",
+      "upper": "TWO:",
+      "emphasis": false,
+      "start": 19.222,
+      "end": 19.742
+    },
+    {
+      "idx": 41,
+      "sceneId": 3,
+      "word": "repeat",
+      "upper": "REPEAT",
+      "emphasis": true,
+      "start": 19.942,
+      "end": 20.342
+    },
+    {
+      "idx": 42,
+      "sceneId": 3,
+      "word": "their",
+      "upper": "THEIR",
+      "emphasis": false,
+      "start": 20.462,
+      "end": 20.582
+    },
+    {
+      "idx": 43,
+      "sceneId": 3,
+      "word": "disrespect",
+      "upper": "DISRESPECT",
+      "emphasis": true,
+      "start": 20.662,
+      "end": 21.222
+    },
+    {
+      "idx": 44,
+      "sceneId": 3,
+      "word": "back",
+      "upper": "BACK",
+      "emphasis": false,
+      "start": 21.382,
+      "end": 21.622
+    },
+    {
+      "idx": 45,
+      "sceneId": 3,
+      "word": "as",
+      "upper": "AS",
+      "emphasis": false,
+      "start": 21.702,
+      "end": 21.782
+    },
+    {
+      "idx": 46,
+      "sceneId": 3,
+      "word": "a",
+      "upper": "A",
+      "emphasis": false,
+      "start": 21.942,
+      "end": 21.982
+    },
+    {
+      "idx": 47,
+      "sceneId": 3,
+      "word": "calm",
+      "upper": "CALM",
+      "emphasis": true,
+      "start": 22.022,
+      "end": 22.342
+    },
+    {
+      "idx": 48,
+      "sceneId": 3,
+      "word": "question!",
+      "upper": "QUESTION!",
+      "emphasis": false,
+      "start": 22.422,
+      "end": 23.435
+    },
+    {
+      "idx": 49,
+      "sceneId": 3,
+      "word": "When",
+      "upper": "WHEN",
+      "emphasis": false,
+      "start": 23.489,
+      "end": 23.542
+    },
+    {
+      "idx": 50,
+      "sceneId": 3,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 23.622,
+      "end": 23.702
+    },
+    {
+      "idx": 51,
+      "sceneId": 3,
+      "word": "stay",
+      "upper": "STAY",
+      "emphasis": false,
+      "start": 23.782,
+      "end": 24.022
+    },
+    {
+      "idx": 52,
+      "sceneId": 3,
+      "word": "ice",
+      "upper": "ICE",
+      "emphasis": true,
+      "start": 24.102,
+      "end": 24.342
+    },
+    {
+      "idx": 53,
+      "sceneId": 3,
+      "word": "cold,",
+      "upper": "COLD,",
+      "emphasis": true,
+      "start": 24.542,
+      "end": 24.822
+    },
+    {
+      "idx": 54,
+      "sceneId": 3,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 24.902,
+      "end": 25.062
+    },
+    {
+      "idx": 55,
+      "sceneId": 3,
+      "word": "strip",
+      "upper": "STRIP",
+      "emphasis": false,
+      "start": 25.142,
+      "end": 25.302
+    },
+    {
+      "idx": 56,
+      "sceneId": 3,
+      "word": "away",
+      "upper": "AWAY",
+      "emphasis": false,
+      "start": 25.382,
+      "end": 25.702
+    },
+    {
+      "idx": 57,
+      "sceneId": 3,
+      "word": "every",
+      "upper": "EVERY",
+      "emphasis": false,
+      "start": 25.782,
+      "end": 26.102
+    },
+    {
+      "idx": 58,
+      "sceneId": 3,
+      "word": "ounce",
+      "upper": "OUNCE",
+      "emphasis": false,
+      "start": 26.182,
+      "end": 26.422
+    },
+    {
+      "idx": 59,
+      "sceneId": 3,
+      "word": "of",
+      "upper": "OF",
+      "emphasis": false,
+      "start": 26.462,
+      "end": 26.502
+    },
+    {
+      "idx": 60,
+      "sceneId": 3,
+      "word": "their",
+      "upper": "THEIR",
+      "emphasis": false,
+      "start": 26.582,
+      "end": 26.742
+    },
+    {
+      "idx": 61,
+      "sceneId": 3,
+      "word": "power!",
+      "upper": "POWER!",
+      "emphasis": true,
+      "start": 26.942,
+      "end": 27.782
+    },
+    {
+      "idx": 62,
+      "sceneId": 4,
+      "word": "Method",
+      "upper": "METHOD",
+      "emphasis": false,
+      "start": 28.42,
+      "end": 28.74
+    },
+    {
+      "idx": 63,
+      "sceneId": 4,
+      "word": "three:",
+      "upper": "THREE:",
+      "emphasis": false,
+      "start": 28.9,
+      "end": 29.7
+    },
+    {
+      "idx": 64,
+      "sceneId": 4,
+      "word": "hold",
+      "upper": "HOLD",
+      "emphasis": false,
+      "start": 29.86,
+      "end": 30.02
+    },
+    {
+      "idx": 65,
+      "sceneId": 4,
+      "word": "steady",
+      "upper": "STEADY",
+      "emphasis": false,
+      "start": 30.18,
+      "end": 30.5
+    },
+    {
+      "idx": 66,
+      "sceneId": 4,
+      "word": "eye",
+      "upper": "EYE",
+      "emphasis": true,
+      "start": 30.58,
+      "end": 30.74
+    },
+    {
+      "idx": 67,
+      "sceneId": 4,
+      "word": "contact",
+      "upper": "CONTACT",
+      "emphasis": true,
+      "start": 30.82,
+      "end": 31.3
+    },
+    {
+      "idx": 68,
+      "sceneId": 4,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 31.38,
+      "end": 31.54
+    },
+    {
+      "idx": 69,
+      "sceneId": 4,
+      "word": "lower",
+      "upper": "LOWER",
+      "emphasis": true,
+      "start": 31.7,
+      "end": 32.02
+    },
+    {
+      "idx": 70,
+      "sceneId": 4,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 32.1,
+      "end": 32.26
+    },
+    {
+      "idx": 71,
+      "sceneId": 4,
+      "word": "voice!",
+      "upper": "VOICE!",
+      "emphasis": false,
+      "start": 32.5,
+      "end": 32.98
+    },
+    {
+      "idx": 72,
+      "sceneId": 4,
+      "word": "Loud",
+      "upper": "LOUD",
+      "emphasis": false,
+      "start": 33.22,
+      "end": 33.46
+    },
+    {
+      "idx": 73,
+      "sceneId": 4,
+      "word": "people",
+      "upper": "PEOPLE",
+      "emphasis": false,
+      "start": 33.54,
+      "end": 33.94
+    },
+    {
+      "idx": 74,
+      "sceneId": 4,
+      "word": "beg",
+      "upper": "BEG",
+      "emphasis": false,
+      "start": 34.02,
+      "end": 34.26
+    },
+    {
+      "idx": 75,
+      "sceneId": 4,
+      "word": "for",
+      "upper": "FOR",
+      "emphasis": false,
+      "start": 34.34,
+      "end": 34.42
+    },
+    {
+      "idx": 76,
+      "sceneId": 4,
+      "word": "dominance…",
+      "upper": "DOMINANCE…",
+      "emphasis": false,
+      "start": 34.5,
+      "end": 35.46
+    },
+    {
+      "idx": 77,
+      "sceneId": 4,
+      "word": "calm",
+      "upper": "CALM",
+      "emphasis": true,
+      "start": 35.54,
+      "end": 35.78
+    },
+    {
+      "idx": 78,
+      "sceneId": 4,
+      "word": "people",
+      "upper": "PEOPLE",
+      "emphasis": false,
+      "start": 35.86,
+      "end": 36.34
+    },
+    {
+      "idx": 79,
+      "sceneId": 4,
+      "word": "own",
+      "upper": "OWN",
+      "emphasis": true,
+      "start": 36.42,
+      "end": 36.58
+    },
+    {
+      "idx": 80,
+      "sceneId": 4,
+      "word": "the",
+      "upper": "THE",
+      "emphasis": false,
+      "start": 36.66,
+      "end": 36.74
+    },
+    {
+      "idx": 81,
+      "sceneId": 4,
+      "word": "entire",
+      "upper": "ENTIRE",
+      "emphasis": false,
+      "start": 36.94,
+      "end": 37.38
+    },
+    {
+      "idx": 82,
+      "sceneId": 4,
+      "word": "room!",
+      "upper": "ROOM!",
+      "emphasis": true,
+      "start": 37.46,
+      "end": 38.26
+    },
+    {
+      "idx": 83,
+      "sceneId": 5,
+      "word": "Control",
+      "upper": "CONTROL",
+      "emphasis": true,
+      "start": 39.19,
+      "end": 39.22
+    },
+    {
+      "idx": 84,
+      "sceneId": 5,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 39.3,
+      "end": 39.38
+    },
+    {
+      "idx": 85,
+      "sceneId": 5,
+      "word": "reaction!",
+      "upper": "REACTION!",
+      "emphasis": true,
+      "start": 39.46,
+      "end": 40.18
+    },
+    {
+      "idx": 86,
+      "sceneId": 5,
+      "word": "Control",
+      "upper": "CONTROL",
+      "emphasis": true,
+      "start": 40.34,
+      "end": 40.82
+    },
+    {
+      "idx": 87,
+      "sceneId": 5,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 40.9,
+      "end": 41.06
+    },
+    {
+      "idx": 88,
+      "sceneId": 5,
+      "word": "pace!",
+      "upper": "PACE!",
+      "emphasis": true,
+      "start": 41.3,
+      "end": 41.74
+    },
+    {
+      "idx": 89,
+      "sceneId": 5,
+      "word": "Because",
+      "upper": "BECAUSE",
+      "emphasis": false,
+      "start": 41.94,
+      "end": 42.18
+    },
+    {
+      "idx": 90,
+      "sceneId": 5,
+      "word": "the",
+      "upper": "THE",
+      "emphasis": false,
+      "start": 42.26,
+      "end": 42.34
+    },
+    {
+      "idx": 91,
+      "sceneId": 5,
+      "word": "moment",
+      "upper": "MOMENT",
+      "emphasis": false,
+      "start": 42.42,
+      "end": 42.74
+    },
+    {
+      "idx": 92,
+      "sceneId": 5,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 42.82,
+      "end": 42.9
+    },
+    {
+      "idx": 93,
+      "sceneId": 5,
+      "word": "stop",
+      "upper": "STOP",
+      "emphasis": true,
+      "start": 42.98,
+      "end": 43.14
+    },
+    {
+      "idx": 94,
+      "sceneId": 5,
+      "word": "reacting",
+      "upper": "REACTING",
+      "emphasis": false,
+      "start": 43.22,
+      "end": 43.62
+    },
+    {
+      "idx": 95,
+      "sceneId": 5,
+      "word": "emotionally,",
+      "upper": "EMOTIONALLY,",
+      "emphasis": false,
+      "start": 43.86,
+      "end": 44.66
+    },
+    {
+      "idx": 96,
+      "sceneId": 5,
+      "word": "their",
+      "upper": "THEIR",
+      "emphasis": false,
+      "start": 44.74,
+      "end": 44.9
+    },
+    {
+      "idx": 97,
+      "sceneId": 5,
+      "word": "manipulation",
+      "upper": "MANIPULATION",
+      "emphasis": true,
+      "start": 44.98,
+      "end": 45.7
+    },
+    {
+      "idx": 98,
+      "sceneId": 5,
+      "word": "dies",
+      "upper": "DIES",
+      "emphasis": true,
+      "start": 45.86,
+      "end": 46.34
+    },
+    {
+      "idx": 99,
+      "sceneId": 5,
+      "word": "instantly!",
+      "upper": "INSTANTLY!",
+      "emphasis": true,
+      "start": 46.5,
+      "end": 47.22
+    },
+    {
+      "idx": 100,
+      "sceneId": 6,
+      "word": "Remember",
+      "upper": "REMEMBER",
+      "emphasis": false,
+      "start": 47.78,
+      "end": 48.18
+    },
+    {
+      "idx": 101,
+      "sceneId": 6,
+      "word": "this:",
+      "upper": "THIS:",
+      "emphasis": false,
+      "start": 48.26,
+      "end": 48.78
+    },
+    {
+      "idx": 102,
+      "sceneId": 6,
+      "word": "whoever",
+      "upper": "WHOEVER",
+      "emphasis": false,
+      "start": 48.98,
+      "end": 49.3
+    },
+    {
+      "idx": 103,
+      "sceneId": 6,
+      "word": "triggers",
+      "upper": "TRIGGERS",
+      "emphasis": true,
+      "start": 49.46,
+      "end": 49.86
+    },
+    {
+      "idx": 104,
+      "sceneId": 6,
+      "word": "you,",
+      "upper": "YOU,",
+      "emphasis": false,
+      "start": 49.94,
+      "end": 50.26
+    },
+    {
+      "idx": 105,
+      "sceneId": 6,
+      "word": "owns",
+      "upper": "OWNS",
+      "emphasis": true,
+      "start": 50.42,
+      "end": 50.74
+    },
+    {
+      "idx": 106,
+      "sceneId": 6,
+      "word": "you!",
+      "upper": "YOU!",
+      "emphasis": false,
+      "start": 50.82,
+      "end": 51.34
+    },
+    {
+      "idx": 107,
+      "sceneId": 6,
+      "word": "Master",
+      "upper": "MASTER",
+      "emphasis": true,
+      "start": 51.62,
+      "end": 51.94
+    },
+    {
+      "idx": 108,
+      "sceneId": 6,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 52.02,
+      "end": 52.18
+    },
+    {
+      "idx": 109,
+      "sceneId": 6,
+      "word": "mind…",
+      "upper": "MIND…",
+      "emphasis": true,
+      "start": 52.38,
+      "end": 52.74
+    },
+    {
+      "idx": 110,
+      "sceneId": 6,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 52.9,
+      "end": 52.98
+    },
+    {
+      "idx": 111,
+      "sceneId": 6,
+      "word": "become",
+      "upper": "BECOME",
+      "emphasis": false,
+      "start": 53.1,
+      "end": 53.38
+    },
+    {
+      "idx": 112,
+      "sceneId": 6,
+      "word": "completely",
+      "upper": "COMPLETELY",
+      "emphasis": false,
+      "start": 53.5,
+      "end": 54.26
+    },
+    {
+      "idx": 113,
+      "sceneId": 6,
+      "word": "untouchable!",
+      "upper": "UNTOUCHABLE!",
+      "emphasis": true,
+      "start": 54.34,
+      "end": 55.3
+    }
+  ]
+}

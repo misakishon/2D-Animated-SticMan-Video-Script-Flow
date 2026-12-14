@@ -1,0 +1,1107 @@
+{
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "voiceName": "Sarah - Intense Angry Tough-Love (Female)",
+  "modelId": "eleven_v4",
+  "language_code": "en",
+  "scenes": [
+    {
+      "id": 1,
+      "file": "scene_01.mp3",
+      "text": "Be honest with yourself! Ever since you were a kid, you dreamed of becoming a millionaire! You pictured freedom! You pictured never checking a price tag again! So why are you still broke playing by rules built to keep you stuck?!",
+      "tag": "[intense, confrontational, sharp tough love]",
+      "speechEnd": 13.52,
+      "words": [
+        {
+          "word": "Be",
+          "start": 0.16,
+          "end": 0.32
+        },
+        {
+          "word": "honest",
+          "start": 0.48,
+          "end": 0.8
+        },
+        {
+          "word": "with",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "word": "yourself!",
+          "start": 1.04,
+          "end": 1.8
+        },
+        {
+          "word": "Ever",
+          "start": 2,
+          "end": 2.16
+        },
+        {
+          "word": "since",
+          "start": 2.24,
+          "end": 2.4
+        },
+        {
+          "word": "you",
+          "start": 2.48,
+          "end": 2.56
+        },
+        {
+          "word": "were",
+          "start": 2.6,
+          "end": 2.64
+        },
+        {
+          "word": "a",
+          "start": 2.72,
+          "end": 2.8
+        },
+        {
+          "word": "kid,",
+          "start": 2.88,
+          "end": 3.16
+        },
+        {
+          "word": "you",
+          "start": 3.2,
+          "end": 3.44
+        },
+        {
+          "word": "dreamed",
+          "start": 3.52,
+          "end": 3.84
+        },
+        {
+          "word": "of",
+          "start": 3.92,
+          "end": 4
+        },
+        {
+          "word": "becoming",
+          "start": 4.08,
+          "end": 4.32
+        },
+        {
+          "word": "a",
+          "start": 4.48,
+          "end": 4.613
+        },
+        {
+          "word": "millionaire!",
+          "start": 4.747,
+          "end": 5.493
+        },
+        {
+          "word": "You",
+          "start": 5.547,
+          "end": 5.6
+        },
+        {
+          "word": "pictured",
+          "start": 5.84,
+          "end": 6.08
+        },
+        {
+          "word": "freedom!",
+          "start": 6.16,
+          "end": 6.853
+        },
+        {
+          "word": "You",
+          "start": 6.907,
+          "end": 6.96
+        },
+        {
+          "word": "pictured",
+          "start": 7.16,
+          "end": 7.36
+        },
+        {
+          "word": "never",
+          "start": 7.44,
+          "end": 7.68
+        },
+        {
+          "word": "checking",
+          "start": 7.76,
+          "end": 8
+        },
+        {
+          "word": "a",
+          "start": 8.08,
+          "end": 8.16
+        },
+        {
+          "word": "price",
+          "start": 8.28,
+          "end": 8.4
+        },
+        {
+          "word": "tag",
+          "start": 8.52,
+          "end": 8.64
+        },
+        {
+          "word": "again!",
+          "start": 8.8,
+          "end": 9.64
+        },
+        {
+          "word": "So",
+          "start": 9.68,
+          "end": 9.84
+        },
+        {
+          "word": "why",
+          "start": 9.92,
+          "end": 10
+        },
+        {
+          "word": "are",
+          "start": 10.08,
+          "end": 10.16
+        },
+        {
+          "word": "you",
+          "start": 10.24,
+          "end": 10.4
+        },
+        {
+          "word": "still",
+          "start": 10.56,
+          "end": 10.72
+        },
+        {
+          "word": "broke",
+          "start": 10.76,
+          "end": 11.04
+        },
+        {
+          "word": "playing",
+          "start": 11.12,
+          "end": 11.36
+        },
+        {
+          "word": "by",
+          "start": 11.44,
+          "end": 11.52
+        },
+        {
+          "word": "rules",
+          "start": 11.6,
+          "end": 11.84
+        },
+        {
+          "word": "built",
+          "start": 11.92,
+          "end": 12.08
+        },
+        {
+          "word": "to",
+          "start": 12.12,
+          "end": 12.16
+        },
+        {
+          "word": "keep",
+          "start": 12.24,
+          "end": 12.32
+        },
+        {
+          "word": "you",
+          "start": 12.4,
+          "end": 12.56
+        },
+        {
+          "word": "stuck?!",
+          "start": 12.72,
+          "end": 13.52
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "file": "scene_02.mp3",
+      "text": "Wake up! You live in a world that does not hand out fortunes for being quiet, nice, or blindly obedient! Hard work alone won't save you! Intelligence alone won't save you — if you never learn how the game is actually played!",
+      "tag": "[firm, cold truth, commanding intensity]",
+      "speechEnd": 14.72,
+      "words": [
+        {
+          "word": "Wake",
+          "start": 0.16,
+          "end": 0.4
+        },
+        {
+          "word": "up!",
+          "start": 0.48,
+          "end": 0.96
+        },
+        {
+          "word": "You",
+          "start": 1.2,
+          "end": 1.36
+        },
+        {
+          "word": "live",
+          "start": 1.44,
+          "end": 1.52
+        },
+        {
+          "word": "in",
+          "start": 1.56,
+          "end": 1.6
+        },
+        {
+          "word": "a",
+          "start": 1.64,
+          "end": 1.68
+        },
+        {
+          "word": "world",
+          "start": 1.76,
+          "end": 2
+        },
+        {
+          "word": "that",
+          "start": 2.08,
+          "end": 2.16
+        },
+        {
+          "word": "does",
+          "start": 2.28,
+          "end": 2.4
+        },
+        {
+          "word": "not",
+          "start": 2.48,
+          "end": 2.72
+        },
+        {
+          "word": "hand",
+          "start": 2.8,
+          "end": 2.88
+        },
+        {
+          "word": "out",
+          "start": 2.96,
+          "end": 3.12
+        },
+        {
+          "word": "fortunes",
+          "start": 3.2,
+          "end": 3.6
+        },
+        {
+          "word": "for",
+          "start": 3.68,
+          "end": 3.76
+        },
+        {
+          "word": "being",
+          "start": 3.84,
+          "end": 4.08
+        },
+        {
+          "word": "quiet,",
+          "start": 4.16,
+          "end": 4.72
+        },
+        {
+          "word": "nice,",
+          "start": 4.88,
+          "end": 5.24
+        },
+        {
+          "word": "or",
+          "start": 5.28,
+          "end": 5.44
+        },
+        {
+          "word": "blindly",
+          "start": 5.52,
+          "end": 6
+        },
+        {
+          "word": "obedient!",
+          "start": 6.16,
+          "end": 6.92
+        },
+        {
+          "word": "Hard",
+          "start": 7.2,
+          "end": 7.36
+        },
+        {
+          "word": "work",
+          "start": 7.44,
+          "end": 7.6
+        },
+        {
+          "word": "alone",
+          "start": 7.76,
+          "end": 8.08
+        },
+        {
+          "word": "won't",
+          "start": 8.16,
+          "end": 8.4
+        },
+        {
+          "word": "save",
+          "start": 8.52,
+          "end": 8.64
+        },
+        {
+          "word": "you!",
+          "start": 8.72,
+          "end": 9.387
+        },
+        {
+          "word": "Intelligence",
+          "start": 9.493,
+          "end": 10
+        },
+        {
+          "word": "alone",
+          "start": 10.08,
+          "end": 10.32
+        },
+        {
+          "word": "won't",
+          "start": 10.36,
+          "end": 10.56
+        },
+        {
+          "word": "save",
+          "start": 10.64,
+          "end": 10.88
+        },
+        {
+          "word": "you",
+          "start": 11.12,
+          "end": 11.36
+        },
+        {
+          "word": "if",
+          "start": 11.48,
+          "end": 11.52
+        },
+        {
+          "word": "you",
+          "start": 11.64,
+          "end": 11.76
+        },
+        {
+          "word": "never",
+          "start": 11.84,
+          "end": 12.08
+        },
+        {
+          "word": "learn",
+          "start": 12.2,
+          "end": 12.32
+        },
+        {
+          "word": "how",
+          "start": 12.4,
+          "end": 12.48
+        },
+        {
+          "word": "the",
+          "start": 12.56,
+          "end": 12.64
+        },
+        {
+          "word": "game",
+          "start": 12.8,
+          "end": 12.96
+        },
+        {
+          "word": "is",
+          "start": 13.08,
+          "end": 13.2
+        },
+        {
+          "word": "actually",
+          "start": 13.28,
+          "end": 13.76
+        },
+        {
+          "word": "played!",
+          "start": 14.2,
+          "end": 14.72
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "file": "scene_03.mp3",
+      "text": "The system rewards people who move with strategy, leverage, and ruthless focus! Not the ones begging for fairness! Stop waiting for someone to notice your effort and promote you! Nobody rewards silence — they reward results!",
+      "tag": "[angry, sharp, ruthless focus]",
+      "speechEnd": 14.32,
+      "words": [
+        {
+          "word": "The",
+          "start": 0.15,
+          "end": 0.16
+        },
+        {
+          "word": "system",
+          "start": 0.24,
+          "end": 0.56
+        },
+        {
+          "word": "rewards",
+          "start": 0.64,
+          "end": 1.12
+        },
+        {
+          "word": "people",
+          "start": 1.2,
+          "end": 1.44
+        },
+        {
+          "word": "who",
+          "start": 1.52,
+          "end": 1.6
+        },
+        {
+          "word": "move",
+          "start": 1.68,
+          "end": 1.84
+        },
+        {
+          "word": "with",
+          "start": 1.96,
+          "end": 2.08
+        },
+        {
+          "word": "strategy,",
+          "start": 2.16,
+          "end": 2.88
+        },
+        {
+          "word": "leverage,",
+          "start": 3.04,
+          "end": 3.48
+        },
+        {
+          "word": "and",
+          "start": 3.52,
+          "end": 3.76
+        },
+        {
+          "word": "ruthless",
+          "start": 3.84,
+          "end": 4.24
+        },
+        {
+          "word": "focus!",
+          "start": 4.32,
+          "end": 5.04
+        },
+        {
+          "word": "Not",
+          "start": 5.28,
+          "end": 5.44
+        },
+        {
+          "word": "the",
+          "start": 5.52,
+          "end": 5.6
+        },
+        {
+          "word": "ones",
+          "start": 5.76,
+          "end": 5.92
+        },
+        {
+          "word": "begging",
+          "start": 6,
+          "end": 6.32
+        },
+        {
+          "word": "for",
+          "start": 6.4,
+          "end": 6.48
+        },
+        {
+          "word": "fairness!",
+          "start": 6.6,
+          "end": 7.32
+        },
+        {
+          "word": "Stop",
+          "start": 7.6,
+          "end": 7.84
+        },
+        {
+          "word": "waiting",
+          "start": 7.92,
+          "end": 8.24
+        },
+        {
+          "word": "for",
+          "start": 8.32,
+          "end": 8.4
+        },
+        {
+          "word": "someone",
+          "start": 8.52,
+          "end": 8.64
+        },
+        {
+          "word": "to",
+          "start": 8.72,
+          "end": 8.8
+        },
+        {
+          "word": "notice",
+          "start": 8.88,
+          "end": 9.12
+        },
+        {
+          "word": "your",
+          "start": 9.2,
+          "end": 9.36
+        },
+        {
+          "word": "effort",
+          "start": 9.44,
+          "end": 9.68
+        },
+        {
+          "word": "and",
+          "start": 9.76,
+          "end": 9.84
+        },
+        {
+          "word": "promote",
+          "start": 9.96,
+          "end": 10.24
+        },
+        {
+          "word": "you!",
+          "start": 10.32,
+          "end": 10.96
+        },
+        {
+          "word": "Nobody",
+          "start": 11.12,
+          "end": 11.52
+        },
+        {
+          "word": "rewards",
+          "start": 11.6,
+          "end": 12
+        },
+        {
+          "word": "silence",
+          "start": 12.08,
+          "end": 12.56
+        },
+        {
+          "word": "they",
+          "start": 12.88,
+          "end": 13.04
+        },
+        {
+          "word": "reward",
+          "start": 13.28,
+          "end": 13.52
+        },
+        {
+          "word": "results!",
+          "start": 13.6,
+          "end": 14.32
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "file": "scene_04.mp3",
+      "text": "People love asking, \"Money, money, money — is that all you care about?! What are you even going to do with all that money?!\" Simple! Reinvest it! Build assets! Make more money!",
+      "tag": "[sarcastic then fierce, punchy commanding]",
+      "speechEnd": 12.163,
+      "words": [
+        {
+          "word": "People",
+          "start": 0.083,
+          "end": 0.323
+        },
+        {
+          "word": "love",
+          "start": 0.563,
+          "end": 0.803
+        },
+        {
+          "word": "asking,",
+          "start": 0.963,
+          "end": 1.483
+        },
+        {
+          "word": "\"Money,",
+          "start": 1.603,
+          "end": 1.883
+        },
+        {
+          "word": "money,",
+          "start": 1.923,
+          "end": 2.243
+        },
+        {
+          "word": "money",
+          "start": 2.323,
+          "end": 2.563
+        },
+        {
+          "word": "is",
+          "start": 2.91,
+          "end": 2.963
+        },
+        {
+          "word": "that",
+          "start": 3.083,
+          "end": 3.203
+        },
+        {
+          "word": "all",
+          "start": 3.283,
+          "end": 3.523
+        },
+        {
+          "word": "you",
+          "start": 3.603,
+          "end": 3.683
+        },
+        {
+          "word": "care",
+          "start": 3.763,
+          "end": 3.843
+        },
+        {
+          "word": "about?!",
+          "start": 3.923,
+          "end": 4.643
+        },
+        {
+          "word": "What",
+          "start": 4.723,
+          "end": 4.803
+        },
+        {
+          "word": "are",
+          "start": 4.843,
+          "end": 4.883
+        },
+        {
+          "word": "you",
+          "start": 4.923,
+          "end": 4.963
+        },
+        {
+          "word": "even",
+          "start": 5.043,
+          "end": 5.203
+        },
+        {
+          "word": "going",
+          "start": 5.323,
+          "end": 5.443
+        },
+        {
+          "word": "to",
+          "start": 5.523,
+          "end": 5.603
+        },
+        {
+          "word": "do",
+          "start": 5.683,
+          "end": 5.843
+        },
+        {
+          "word": "with",
+          "start": 5.923,
+          "end": 6.003
+        },
+        {
+          "word": "all",
+          "start": 6.083,
+          "end": 6.163
+        },
+        {
+          "word": "that",
+          "start": 6.243,
+          "end": 6.403
+        },
+        {
+          "word": "money?!\"",
+          "start": 6.563,
+          "end": 7.363
+        },
+        {
+          "word": "Simple!",
+          "start": 7.443,
+          "end": 8.243
+        },
+        {
+          "word": "Reinvest",
+          "start": 8.323,
+          "end": 8.883
+        },
+        {
+          "word": "it!",
+          "start": 8.963,
+          "end": 9.363
+        },
+        {
+          "word": "Build",
+          "start": 9.523,
+          "end": 9.683
+        },
+        {
+          "word": "assets!",
+          "start": 9.843,
+          "end": 10.643
+        },
+        {
+          "word": "Make",
+          "start": 10.763,
+          "end": 10.883
+        },
+        {
+          "word": "more",
+          "start": 11.043,
+          "end": 11.283
+        },
+        {
+          "word": "money!",
+          "start": 11.363,
+          "end": 12.163
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "file": "scene_05.mp3",
+      "text": "\"And what are you going to do with that money?!\" Make more money! \"And after that?!\" Make even more money! Not to impress strangers — to buy back your time, protect your family, and own your freedom forever!",
+      "tag": "[fierce, escalating passion, unstoppable]",
+      "speechEnd": 13.52,
+      "words": [
+        {
+          "word": "\"And",
+          "start": 0.226,
+          "end": 0.24
+        },
+        {
+          "word": "what",
+          "start": 0.32,
+          "end": 0.4
+        },
+        {
+          "word": "are",
+          "start": 0.52,
+          "end": 0.64
+        },
+        {
+          "word": "you",
+          "start": 0.72,
+          "end": 0.88
+        },
+        {
+          "word": "going",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "word": "to",
+          "start": 1.24,
+          "end": 1.28
+        },
+        {
+          "word": "do",
+          "start": 1.36,
+          "end": 1.44
+        },
+        {
+          "word": "with",
+          "start": 1.48,
+          "end": 1.52
+        },
+        {
+          "word": "that",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "word": "money?!\"",
+          "start": 1.92,
+          "end": 2.56
+        },
+        {
+          "word": "Make",
+          "start": 2.64,
+          "end": 2.88
+        },
+        {
+          "word": "more",
+          "start": 2.96,
+          "end": 3.2
+        },
+        {
+          "word": "money!",
+          "start": 3.28,
+          "end": 3.973
+        },
+        {
+          "word": "\"And",
+          "start": 4.027,
+          "end": 4.08
+        },
+        {
+          "word": "after",
+          "start": 4.16,
+          "end": 4.4
+        },
+        {
+          "word": "that?!\"",
+          "start": 4.48,
+          "end": 5.2
+        },
+        {
+          "word": "Make",
+          "start": 5.28,
+          "end": 5.36
+        },
+        {
+          "word": "even",
+          "start": 5.44,
+          "end": 5.84
+        },
+        {
+          "word": "more",
+          "start": 5.92,
+          "end": 6.16
+        },
+        {
+          "word": "money!",
+          "start": 6.32,
+          "end": 6.88
+        },
+        {
+          "word": "Not",
+          "start": 6.96,
+          "end": 7.04
+        },
+        {
+          "word": "to",
+          "start": 7.12,
+          "end": 7.2
+        },
+        {
+          "word": "impress",
+          "start": 7.28,
+          "end": 7.6
+        },
+        {
+          "word": "strangers",
+          "start": 7.68,
+          "end": 8.56
+        },
+        {
+          "word": "to",
+          "start": 8.74,
+          "end": 8.8
+        },
+        {
+          "word": "buy",
+          "start": 8.92,
+          "end": 9.04
+        },
+        {
+          "word": "back",
+          "start": 9.12,
+          "end": 9.2
+        },
+        {
+          "word": "your",
+          "start": 9.28,
+          "end": 9.44
+        },
+        {
+          "word": "time,",
+          "start": 9.64,
+          "end": 10.08
+        },
+        {
+          "word": "protect",
+          "start": 10.16,
+          "end": 10.56
+        },
+        {
+          "word": "your",
+          "start": 10.64,
+          "end": 10.72
+        },
+        {
+          "word": "family,",
+          "start": 10.8,
+          "end": 11.36
+        },
+        {
+          "word": "and",
+          "start": 11.44,
+          "end": 11.52
+        },
+        {
+          "word": "own",
+          "start": 11.6,
+          "end": 11.84
+        },
+        {
+          "word": "your",
+          "start": 11.96,
+          "end": 12.08
+        },
+        {
+          "word": "freedom",
+          "start": 12.12,
+          "end": 12.48
+        },
+        {
+          "word": "forever!",
+          "start": 12.68,
+          "end": 13.52
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "file": "scene_06.mp3",
+      "text": "Let them call you obsessed! Let them judge your ambition! Learn the rules, master your leverage, and build an empire they can never ignore!",
+      "tag": "[intense, roaring power, commanding finale]",
+      "speechEnd": 9.6,
+      "words": [
+        {
+          "word": "Let",
+          "start": 0.16,
+          "end": 0.32
+        },
+        {
+          "word": "them",
+          "start": 0.4,
+          "end": 0.56
+        },
+        {
+          "word": "call",
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "word": "you",
+          "start": 0.88,
+          "end": 0.96
+        },
+        {
+          "word": "obsessed!",
+          "start": 1.04,
+          "end": 1.96
+        },
+        {
+          "word": "Let",
+          "start": 2.16,
+          "end": 2.32
+        },
+        {
+          "word": "them",
+          "start": 2.4,
+          "end": 2.48
+        },
+        {
+          "word": "judge",
+          "start": 2.72,
+          "end": 2.96
+        },
+        {
+          "word": "your",
+          "start": 3.04,
+          "end": 3.12
+        },
+        {
+          "word": "ambition!",
+          "start": 3.2,
+          "end": 4
+        },
+        {
+          "word": "Learn",
+          "start": 4.24,
+          "end": 4.48
+        },
+        {
+          "word": "the",
+          "start": 4.52,
+          "end": 4.56
+        },
+        {
+          "word": "rules,",
+          "start": 4.64,
+          "end": 5.24
+        },
+        {
+          "word": "master",
+          "start": 5.36,
+          "end": 5.76
+        },
+        {
+          "word": "your",
+          "start": 5.84,
+          "end": 5.92
+        },
+        {
+          "word": "leverage,",
+          "start": 6,
+          "end": 6.56
+        },
+        {
+          "word": "and",
+          "start": 6.72,
+          "end": 6.88
+        },
+        {
+          "word": "build",
+          "start": 6.96,
+          "end": 7.12
+        },
+        {
+          "word": "an",
+          "start": 7.2,
+          "end": 7.36
+        },
+        {
+          "word": "empire",
+          "start": 7.44,
+          "end": 7.92
+        },
+        {
+          "word": "they",
+          "start": 8,
+          "end": 8.16
+        },
+        {
+          "word": "can",
+          "start": 8.32,
+          "end": 8.48
+        },
+        {
+          "word": "never",
+          "start": 8.56,
+          "end": 8.88
+        },
+        {
+          "word": "ignore!",
+          "start": 9.12,
+          "end": 9.6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4114 @@
+{
+  "title": "Story #2: Stop Waiting. Start Today.",
+  "voice": "Sarah - Intense Angry Tough-Love (Female) (eleven_v4, en)",
+  "duration": 83,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": 1,
+      "pill": "MILLIONAIRE",
+      "title": "Stop Playing Stuck",
+      "clipStart": 0.42,
+      "clipEnd": 13.94,
+      "start": 0,
+      "end": 14.2,
+      "duration": 14.2,
+      "text": "Be honest with yourself! Ever since you were a kid, you dreamed of becoming a millionaire! You pictured freedom! You pictured never checking a price tag again! So why are you still broke playing by rules built to keep you stuck?!",
+      "wordStartIdx": 0,
+      "wordEndIdx": 40
+    },
+    {
+      "id": 2,
+      "pill": "HARD TRUTH",
+      "title": "Learn The Real Game",
+      "clipStart": 14.42,
+      "clipEnd": 29.06,
+      "start": 14.2,
+      "end": 29.32,
+      "duration": 15.12,
+      "text": "Wake up! You live in a world that does not hand out fortunes for being quiet, nice, or blindly obedient! Hard work alone won't save you! Intelligence alone won't save you — if you never learn how the game is actually played!",
+      "wordStartIdx": 41,
+      "wordEndIdx": 81
+    },
+    {
+      "id": 3,
+      "pill": "LEVERAGE",
+      "title": "Results Over Silence",
+      "clipStart": 29.54,
+      "clipEnd": 43.78,
+      "start": 29.32,
+      "end": 44.04,
+      "duration": 14.72,
+      "text": "The system rewards people who move with strategy, leverage, and ruthless focus! Not the ones begging for fairness! Stop waiting for someone to notice your effort and promote you! Nobody rewards silence — they reward results!",
+      "wordStartIdx": 82,
+      "wordEndIdx": 116
+    },
+    {
+      "id": 4,
+      "pill": "COMPOUND IT",
+      "title": "Make More Money",
+      "clipStart": 44.26,
+      "clipEnd": 56.42,
+      "start": 44.04,
+      "end": 56.68,
+      "duration": 12.64,
+      "text": "People love asking, \"Money, money, money — is that all you care about?! What are you even going to do with all that money?!\" Simple! Reinvest it! Build assets! Make more money!",
+      "wordStartIdx": 117,
+      "wordEndIdx": 147
+    },
+    {
+      "id": 5,
+      "pill": "MULTIPLY",
+      "title": "Buy Back Your Freedom",
+      "clipStart": 56.9,
+      "clipEnd": 70.42,
+      "start": 56.68,
+      "end": 70.68,
+      "duration": 14,
+      "text": "\"And what are you going to do with that money?!\" Make more money! \"And after that?!\" Make even more money! Not to impress strangers — to buy back your time, protect your family, and own your freedom forever!",
+      "wordStartIdx": 148,
+      "wordEndIdx": 184
+    },
+    {
+      "id": 6,
+      "pill": "OWN YOUR LIFE",
+      "title": "Build An Empire",
+      "clipStart": 70.9,
+      "clipEnd": 80.42,
+      "start": 70.68,
+      "end": 83,
+      "duration": 12.32,
+      "text": "Let them call you obsessed! Let them judge your ambition! Learn the rules, master your leverage, and build an empire they can never ignore!",
+      "wordStartIdx": 185,
+      "wordEndIdx": 208
+    }
+  ],
+  "phrases": [
+    {
+      "sceneId": 1,
+      "text": "BE HONEST WITH YOURSELF!",
+      "start": 0.58,
+      "end": 2.22,
+      "words": [
+        {
+          "idx": 0,
+          "sceneId": 1,
+          "word": "Be",
+          "upper": "BE",
+          "emphasis": false,
+          "start": 0.58,
+          "end": 0.74
+        },
+        {
+          "idx": 1,
+          "sceneId": 1,
+          "word": "honest",
+          "upper": "HONEST",
+          "emphasis": false,
+          "start": 0.9,
+          "end": 1.22
+        },
+        {
+          "idx": 2,
+          "sceneId": 1,
+          "word": "with",
+          "upper": "WITH",
+          "emphasis": false,
+          "start": 1.3,
+          "end": 1.38
+        },
+        {
+          "idx": 3,
+          "sceneId": 1,
+          "word": "yourself!",
+          "upper": "YOURSELF!",
+          "emphasis": false,
+          "start": 1.46,
+          "end": 2.22
+        }
+      ],
+      "displayStart": 0.5,
+      "displayEnd": 2.37
+    },
+    {
+      "sceneId": 1,
+      "text": "EVER SINCE YOU WERE A KID, YOU DREAMED OF BECOMING A MILLIONAIRE!",
+      "start": 2.42,
+      "end": 5.913,
+      "words": [
+        {
+          "idx": 4,
+          "sceneId": 1,
+          "word": "Ever",
+          "upper": "EVER",
+          "emphasis": false,
+          "start": 2.42,
+          "end": 2.58
+        },
+        {
+          "idx": 5,
+          "sceneId": 1,
+          "word": "since",
+          "upper": "SINCE",
+          "emphasis": false,
+          "start": 2.66,
+          "end": 2.82
+        },
+        {
+          "idx": 6,
+          "sceneId": 1,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 2.9,
+          "end": 2.98
+        },
+        {
+          "idx": 7,
+          "sceneId": 1,
+          "word": "were",
+          "upper": "WERE",
+          "emphasis": false,
+          "start": 3.02,
+          "end": 3.06
+        },
+        {
+          "idx": 8,
+          "sceneId": 1,
+          "word": "a",
+          "upper": "A",
+          "emphasis": false,
+          "start": 3.14,
+          "end": 3.22
+        },
+        {
+          "idx": 9,
+          "sceneId": 1,
+          "word": "kid,",
+          "upper": "KID,",
+          "emphasis": false,
+          "start": 3.3,
+          "end": 3.58
+        },
+        {
+          "idx": 10,
+          "sceneId": 1,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 3.62,
+          "end": 3.86
+        },
+        {
+          "idx": 11,
+          "sceneId": 1,
+          "word": "dreamed",
+          "upper": "DREAMED",
+          "emphasis": false,
+          "start": 3.94,
+          "end": 4.26
+        },
+        {
+          "idx": 12,
+          "sceneId": 1,
+          "word": "of",
+          "upper": "OF",
+          "emphasis": false,
+          "start": 4.34,
+          "end": 4.42
+        },
+        {
+          "idx": 13,
+          "sceneId": 1,
+          "word": "becoming",
+          "upper": "BECOMING",
+          "emphasis": false,
+          "start": 4.5,
+          "end": 4.74
+        },
+        {
+          "idx": 14,
+          "sceneId": 1,
+          "word": "a",
+          "upper": "A",
+          "emphasis": false,
+          "start": 4.9,
+          "end": 5.033
+        },
+        {
+          "idx": 15,
+          "sceneId": 1,
+          "word": "millionaire!",
+          "upper": "MILLIONAIRE!",
+          "emphasis": true,
+          "start": 5.167,
+          "end": 5.913
+        }
+      ],
+      "displayStart": 2.34,
+      "displayEnd": 5.917
+    },
+    {
+      "sceneId": 1,
+      "text": "YOU PICTURED FREEDOM!",
+      "start": 5.967,
+      "end": 7.273,
+      "words": [
+        {
+          "idx": 16,
+          "sceneId": 1,
+          "word": "You",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 5.967,
+          "end": 6.02
+        },
+        {
+          "idx": 17,
+          "sceneId": 1,
+          "word": "pictured",
+          "upper": "PICTURED",
+          "emphasis": false,
+          "start": 6.26,
+          "end": 6.5
+        },
+        {
+          "idx": 18,
+          "sceneId": 1,
+          "word": "freedom!",
+          "upper": "FREEDOM!",
+          "emphasis": true,
+          "start": 6.58,
+          "end": 7.273
+        }
+      ],
+      "displayStart": 5.887,
+      "displayEnd": 7.277
+    },
+    {
+      "sceneId": 1,
+      "text": "YOU PICTURED NEVER CHECKING A PRICE TAG AGAIN!",
+      "start": 7.327,
+      "end": 10.06,
+      "words": [
+        {
+          "idx": 19,
+          "sceneId": 1,
+          "word": "You",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 7.327,
+          "end": 7.38
+        },
+        {
+          "idx": 20,
+          "sceneId": 1,
+          "word": "pictured",
+          "upper": "PICTURED",
+          "emphasis": false,
+          "start": 7.58,
+          "end": 7.78
+        },
+        {
+          "idx": 21,
+          "sceneId": 1,
+          "word": "never",
+          "upper": "NEVER",
+          "emphasis": false,
+          "start": 7.86,
+          "end": 8.1
+        },
+        {
+          "idx": 22,
+          "sceneId": 1,
+          "word": "checking",
+          "upper": "CHECKING",
+          "emphasis": false,
+          "start": 8.18,
+          "end": 8.42
+        },
+        {
+          "idx": 23,
+          "sceneId": 1,
+          "word": "a",
+          "upper": "A",
+          "emphasis": false,
+          "start": 8.5,
+          "end": 8.58
+        },
+        {
+          "idx": 24,
+          "sceneId": 1,
+          "word": "price",
+          "upper": "PRICE",
+          "emphasis": false,
+          "start": 8.7,
+          "end": 8.82
+        },
+        {
+          "idx": 25,
+          "sceneId": 1,
+          "word": "tag",
+          "upper": "TAG",
+          "emphasis": false,
+          "start": 8.94,
+          "end": 9.06
+        },
+        {
+          "idx": 26,
+          "sceneId": 1,
+          "word": "again!",
+          "upper": "AGAIN!",
+          "emphasis": false,
+          "start": 9.22,
+          "end": 10.06
+        }
+      ],
+      "displayStart": 7.247,
+      "displayEnd": 10.05
+    },
+    {
+      "sceneId": 1,
+      "text": "SO WHY ARE YOU STILL BROKE PLAYING BY RULES BUILT TO KEEP YOU STUCK?!",
+      "start": 10.1,
+      "end": 13.94,
+      "words": [
+        {
+          "idx": 27,
+          "sceneId": 1,
+          "word": "So",
+          "upper": "SO",
+          "emphasis": false,
+          "start": 10.1,
+          "end": 10.26
+        },
+        {
+          "idx": 28,
+          "sceneId": 1,
+          "word": "why",
+          "upper": "WHY",
+          "emphasis": false,
+          "start": 10.34,
+          "end": 10.42
+        },
+        {
+          "idx": 29,
+          "sceneId": 1,
+          "word": "are",
+          "upper": "ARE",
+          "emphasis": false,
+          "start": 10.5,
+          "end": 10.58
+        },
+        {
+          "idx": 30,
+          "sceneId": 1,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 10.66,
+          "end": 10.82
+        },
+        {
+          "idx": 31,
+          "sceneId": 1,
+          "word": "still",
+          "upper": "STILL",
+          "emphasis": false,
+          "start": 10.98,
+          "end": 11.14
+        },
+        {
+          "idx": 32,
+          "sceneId": 1,
+          "word": "broke",
+          "upper": "BROKE",
+          "emphasis": true,
+          "start": 11.18,
+          "end": 11.46
+        },
+        {
+          "idx": 33,
+          "sceneId": 1,
+          "word": "playing",
+          "upper": "PLAYING",
+          "emphasis": false,
+          "start": 11.54,
+          "end": 11.78
+        },
+        {
+          "idx": 34,
+          "sceneId": 1,
+          "word": "by",
+          "upper": "BY",
+          "emphasis": false,
+          "start": 11.86,
+          "end": 11.94
+        },
+        {
+          "idx": 35,
+          "sceneId": 1,
+          "word": "rules",
+          "upper": "RULES",
+          "emphasis": false,
+          "start": 12.02,
+          "end": 12.26
+        },
+        {
+          "idx": 36,
+          "sceneId": 1,
+          "word": "built",
+          "upper": "BUILT",
+          "emphasis": false,
+          "start": 12.34,
+          "end": 12.5
+        },
+        {
+          "idx": 37,
+          "sceneId": 1,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 12.54,
+          "end": 12.58
+        },
+        {
+          "idx": 38,
+          "sceneId": 1,
+          "word": "keep",
+          "upper": "KEEP",
+          "emphasis": false,
+          "start": 12.66,
+          "end": 12.74
+        },
+        {
+          "idx": 39,
+          "sceneId": 1,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 12.82,
+          "end": 12.98
+        },
+        {
+          "idx": 40,
+          "sceneId": 1,
+          "word": "stuck?!",
+          "upper": "STUCK?!",
+          "emphasis": true,
+          "start": 13.14,
+          "end": 13.94
+        }
+      ],
+      "displayStart": 10.02,
+      "displayEnd": 14.1
+    },
+    {
+      "sceneId": 2,
+      "text": "WAKE UP!",
+      "start": 14.58,
+      "end": 15.38,
+      "words": [
+        {
+          "idx": 41,
+          "sceneId": 2,
+          "word": "Wake",
+          "upper": "WAKE",
+          "emphasis": true,
+          "start": 14.58,
+          "end": 14.82
+        },
+        {
+          "idx": 42,
+          "sceneId": 2,
+          "word": "up!",
+          "upper": "UP!",
+          "emphasis": true,
+          "start": 14.9,
+          "end": 15.38
+        }
+      ],
+      "displayStart": 14.5,
+      "displayEnd": 15.57
+    },
+    {
+      "sceneId": 2,
+      "text": "YOU LIVE IN A WORLD THAT DOES NOT HAND OUT FORTUNES FOR BEING",
+      "start": 15.62,
+      "end": 18.5,
+      "words": [
+        {
+          "idx": 43,
+          "sceneId": 2,
+          "word": "You",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 15.62,
+          "end": 15.78
+        },
+        {
+          "idx": 44,
+          "sceneId": 2,
+          "word": "live",
+          "upper": "LIVE",
+          "emphasis": false,
+          "start": 15.86,
+          "end": 15.94
+        },
+        {
+          "idx": 45,
+          "sceneId": 2,
+          "word": "in",
+          "upper": "IN",
+          "emphasis": false,
+          "start": 15.98,
+          "end": 16.02
+        },
+        {
+          "idx": 46,
+          "sceneId": 2,
+          "word": "a",
+          "upper": "A",
+          "emphasis": false,
+          "start": 16.06,
+          "end": 16.1
+        },
+        {
+          "idx": 47,
+          "sceneId": 2,
+          "word": "world",
+          "upper": "WORLD",
+          "emphasis": false,
+          "start": 16.18,
+          "end": 16.42
+        },
+        {
+          "idx": 48,
+          "sceneId": 2,
+          "word": "that",
+          "upper": "THAT",
+          "emphasis": false,
+          "start": 16.5,
+          "end": 16.58
+        },
+        {
+          "idx": 49,
+          "sceneId": 2,
+          "word": "does",
+          "upper": "DOES",
+          "emphasis": false,
+          "start": 16.7,
+          "end": 16.82
+        },
+        {
+          "idx": 50,
+          "sceneId": 2,
+          "word": "not",
+          "upper": "NOT",
+          "emphasis": false,
+          "start": 16.9,
+          "end": 17.14
+        },
+        {
+          "idx": 51,
+          "sceneId": 2,
+          "word": "hand",
+          "upper": "HAND",
+          "emphasis": false,
+          "start": 17.22,
+          "end": 17.3
+        },
+        {
+          "idx": 52,
+          "sceneId": 2,
+          "word": "out",
+          "upper": "OUT",
+          "emphasis": false,
+          "start": 17.38,
+          "end": 17.54
+        },
+        {
+          "idx": 53,
+          "sceneId": 2,
+          "word": "fortunes",
+          "upper": "FORTUNES",
+          "emphasis": true,
+          "start": 17.62,
+          "end": 18.02
+        },
+        {
+          "idx": 54,
+          "sceneId": 2,
+          "word": "for",
+          "upper": "FOR",
+          "emphasis": false,
+          "start": 18.1,
+          "end": 18.18
+        },
+        {
+          "idx": 55,
+          "sceneId": 2,
+          "word": "being",
+          "upper": "BEING",
+          "emphasis": false,
+          "start": 18.26,
+          "end": 18.5
+        }
+      ],
+      "displayStart": 15.54,
+      "displayEnd": 18.53
+    },
+    {
+      "sceneId": 2,
+      "text": "QUIET, NICE, OR BLINDLY OBEDIENT!",
+      "start": 18.58,
+      "end": 21.34,
+      "words": [
+        {
+          "idx": 56,
+          "sceneId": 2,
+          "word": "quiet,",
+          "upper": "QUIET,",
+          "emphasis": false,
+          "start": 18.58,
+          "end": 19.14
+        },
+        {
+          "idx": 57,
+          "sceneId": 2,
+          "word": "nice,",
+          "upper": "NICE,",
+          "emphasis": false,
+          "start": 19.3,
+          "end": 19.66
+        },
+        {
+          "idx": 58,
+          "sceneId": 2,
+          "word": "or",
+          "upper": "OR",
+          "emphasis": false,
+          "start": 19.7,
+          "end": 19.86
+        },
+        {
+          "idx": 59,
+          "sceneId": 2,
+          "word": "blindly",
+          "upper": "BLINDLY",
+          "emphasis": false,
+          "start": 19.94,
+          "end": 20.42
+        },
+        {
+          "idx": 60,
+          "sceneId": 2,
+          "word": "obedient!",
+          "upper": "OBEDIENT!",
+          "emphasis": true,
+          "start": 20.58,
+          "end": 21.34
+        }
+      ],
+      "displayStart": 18.5,
+      "displayEnd": 21.57
+    },
+    {
+      "sceneId": 2,
+      "text": "HARD WORK ALONE WON'T SAVE YOU!",
+      "start": 21.62,
+      "end": 23.807,
+      "words": [
+        {
+          "idx": 61,
+          "sceneId": 2,
+          "word": "Hard",
+          "upper": "HARD",
+          "emphasis": false,
+          "start": 21.62,
+          "end": 21.78
+        },
+        {
+          "idx": 62,
+          "sceneId": 2,
+          "word": "work",
+          "upper": "WORK",
+          "emphasis": false,
+          "start": 21.86,
+          "end": 22.02
+        },
+        {
+          "idx": 63,
+          "sceneId": 2,
+          "word": "alone",
+          "upper": "ALONE",
+          "emphasis": false,
+          "start": 22.18,
+          "end": 22.5
+        },
+        {
+          "idx": 64,
+          "sceneId": 2,
+          "word": "won't",
+          "upper": "WON'T",
+          "emphasis": false,
+          "start": 22.58,
+          "end": 22.82
+        },
+        {
+          "idx": 65,
+          "sceneId": 2,
+          "word": "save",
+          "upper": "SAVE",
+          "emphasis": true,
+          "start": 22.94,
+          "end": 23.06
+        },
+        {
+          "idx": 66,
+          "sceneId": 2,
+          "word": "you!",
+          "upper": "YOU!",
+          "emphasis": false,
+          "start": 23.14,
+          "end": 23.807
+        }
+      ],
+      "displayStart": 21.54,
+      "displayEnd": 23.863
+    },
+    {
+      "sceneId": 2,
+      "text": "INTELLIGENCE ALONE WON'T SAVE YOU IF YOU NEVER LEARN HOW THE GAME IS ACTUALLY PLAYED!",
+      "start": 23.913,
+      "end": 29.14,
+      "words": [
+        {
+          "idx": 67,
+          "sceneId": 2,
+          "word": "Intelligence",
+          "upper": "INTELLIGENCE",
+          "emphasis": false,
+          "start": 23.913,
+          "end": 24.42
+        },
+        {
+          "idx": 68,
+          "sceneId": 2,
+          "word": "alone",
+          "upper": "ALONE",
+          "emphasis": false,
+          "start": 24.5,
+          "end": 24.74
+        },
+        {
+          "idx": 69,
+          "sceneId": 2,
+          "word": "won't",
+          "upper": "WON'T",
+          "emphasis": false,
+          "start": 24.78,
+          "end": 24.98
+        },
+        {
+          "idx": 70,
+          "sceneId": 2,
+          "word": "save",
+          "upper": "SAVE",
+          "emphasis": true,
+          "start": 25.06,
+          "end": 25.3
+        },
+        {
+          "idx": 71,
+          "sceneId": 2,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 25.54,
+          "end": 25.78
+        },
+        {
+          "idx": 72,
+          "sceneId": 2,
+          "word": "if",
+          "upper": "IF",
+          "emphasis": false,
+          "start": 25.9,
+          "end": 25.94
+        },
+        {
+          "idx": 73,
+          "sceneId": 2,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 26.06,
+          "end": 26.18
+        },
+        {
+          "idx": 74,
+          "sceneId": 2,
+          "word": "never",
+          "upper": "NEVER",
+          "emphasis": false,
+          "start": 26.26,
+          "end": 26.5
+        },
+        {
+          "idx": 75,
+          "sceneId": 2,
+          "word": "learn",
+          "upper": "LEARN",
+          "emphasis": false,
+          "start": 26.62,
+          "end": 26.74
+        },
+        {
+          "idx": 76,
+          "sceneId": 2,
+          "word": "how",
+          "upper": "HOW",
+          "emphasis": false,
+          "start": 26.82,
+          "end": 26.9
+        },
+        {
+          "idx": 77,
+          "sceneId": 2,
+          "word": "the",
+          "upper": "THE",
+          "emphasis": false,
+          "start": 26.98,
+          "end": 27.06
+        },
+        {
+          "idx": 78,
+          "sceneId": 2,
+          "word": "game",
+          "upper": "GAME",
+          "emphasis": true,
+          "start": 27.22,
+          "end": 27.38
+        },
+        {
+          "idx": 79,
+          "sceneId": 2,
+          "word": "is",
+          "upper": "IS",
+          "emphasis": false,
+          "start": 27.5,
+          "end": 27.62
+        },
+        {
+          "idx": 80,
+          "sceneId": 2,
+          "word": "actually",
+          "upper": "ACTUALLY",
+          "emphasis": false,
+          "start": 27.7,
+          "end": 28.18
+        },
+        {
+          "idx": 81,
+          "sceneId": 2,
+          "word": "played!",
+          "upper": "PLAYED!",
+          "emphasis": true,
+          "start": 28.62,
+          "end": 29.14
+        }
+      ],
+      "displayStart": 23.833,
+      "displayEnd": 29.22
+    },
+    {
+      "sceneId": 3,
+      "text": "THE SYSTEM REWARDS PEOPLE WHO MOVE WITH STRATEGY, LEVERAGE, AND RUTHLESS FOCUS!",
+      "start": 29.69,
+      "end": 34.58,
+      "words": [
+        {
+          "idx": 82,
+          "sceneId": 3,
+          "word": "The",
+          "upper": "THE",
+          "emphasis": false,
+          "start": 29.69,
+          "end": 29.7
+        },
+        {
+          "idx": 83,
+          "sceneId": 3,
+          "word": "system",
+          "upper": "SYSTEM",
+          "emphasis": false,
+          "start": 29.78,
+          "end": 30.1
+        },
+        {
+          "idx": 84,
+          "sceneId": 3,
+          "word": "rewards",
+          "upper": "REWARDS",
+          "emphasis": false,
+          "start": 30.18,
+          "end": 30.66
+        },
+        {
+          "idx": 85,
+          "sceneId": 3,
+          "word": "people",
+          "upper": "PEOPLE",
+          "emphasis": false,
+          "start": 30.74,
+          "end": 30.98
+        },
+        {
+          "idx": 86,
+          "sceneId": 3,
+          "word": "who",
+          "upper": "WHO",
+          "emphasis": false,
+          "start": 31.06,
+          "end": 31.14
+        },
+        {
+          "idx": 87,
+          "sceneId": 3,
+          "word": "move",
+          "upper": "MOVE",
+          "emphasis": false,
+          "start": 31.22,
+          "end": 31.38
+        },
+        {
+          "idx": 88,
+          "sceneId": 3,
+          "word": "with",
+          "upper": "WITH",
+          "emphasis": false,
+          "start": 31.5,
+          "end": 31.62
+        },
+        {
+          "idx": 89,
+          "sceneId": 3,
+          "word": "strategy,",
+          "upper": "STRATEGY,",
+          "emphasis": true,
+          "start": 31.7,
+          "end": 32.42
+        },
+        {
+          "idx": 90,
+          "sceneId": 3,
+          "word": "leverage,",
+          "upper": "LEVERAGE,",
+          "emphasis": true,
+          "start": 32.58,
+          "end": 33.02
+        },
+        {
+          "idx": 91,
+          "sceneId": 3,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 33.06,
+          "end": 33.3
+        },
+        {
+          "idx": 92,
+          "sceneId": 3,
+          "word": "ruthless",
+          "upper": "RUTHLESS",
+          "emphasis": false,
+          "start": 33.38,
+          "end": 33.78
+        },
+        {
+          "idx": 93,
+          "sceneId": 3,
+          "word": "focus!",
+          "upper": "FOCUS!",
+          "emphasis": true,
+          "start": 33.86,
+          "end": 34.58
+        }
+      ],
+      "displayStart": 29.61,
+      "displayEnd": 34.77
+    },
+    {
+      "sceneId": 3,
+      "text": "NOT THE ONES BEGGING FOR FAIRNESS!",
+      "start": 34.82,
+      "end": 36.86,
+      "words": [
+        {
+          "idx": 94,
+          "sceneId": 3,
+          "word": "Not",
+          "upper": "NOT",
+          "emphasis": false,
+          "start": 34.82,
+          "end": 34.98
+        },
+        {
+          "idx": 95,
+          "sceneId": 3,
+          "word": "the",
+          "upper": "THE",
+          "emphasis": false,
+          "start": 35.06,
+          "end": 35.14
+        },
+        {
+          "idx": 96,
+          "sceneId": 3,
+          "word": "ones",
+          "upper": "ONES",
+          "emphasis": false,
+          "start": 35.3,
+          "end": 35.46
+        },
+        {
+          "idx": 97,
+          "sceneId": 3,
+          "word": "begging",
+          "upper": "BEGGING",
+          "emphasis": false,
+          "start": 35.54,
+          "end": 35.86
+        },
+        {
+          "idx": 98,
+          "sceneId": 3,
+          "word": "for",
+          "upper": "FOR",
+          "emphasis": false,
+          "start": 35.94,
+          "end": 36.02
+        },
+        {
+          "idx": 99,
+          "sceneId": 3,
+          "word": "fairness!",
+          "upper": "FAIRNESS!",
+          "emphasis": true,
+          "start": 36.14,
+          "end": 36.86
+        }
+      ],
+      "displayStart": 34.74,
+      "displayEnd": 37.09
+    },
+    {
+      "sceneId": 3,
+      "text": "STOP WAITING FOR SOMEONE TO NOTICE YOUR EFFORT AND PROMOTE YOU!",
+      "start": 37.14,
+      "end": 40.5,
+      "words": [
+        {
+          "idx": 100,
+          "sceneId": 3,
+          "word": "Stop",
+          "upper": "STOP",
+          "emphasis": false,
+          "start": 37.14,
+          "end": 37.38
+        },
+        {
+          "idx": 101,
+          "sceneId": 3,
+          "word": "waiting",
+          "upper": "WAITING",
+          "emphasis": false,
+          "start": 37.46,
+          "end": 37.78
+        },
+        {
+          "idx": 102,
+          "sceneId": 3,
+          "word": "for",
+          "upper": "FOR",
+          "emphasis": false,
+          "start": 37.86,
+          "end": 37.94
+        },
+        {
+          "idx": 103,
+          "sceneId": 3,
+          "word": "someone",
+          "upper": "SOMEONE",
+          "emphasis": false,
+          "start": 38.06,
+          "end": 38.18
+        },
+        {
+          "idx": 104,
+          "sceneId": 3,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 38.26,
+          "end": 38.34
+        },
+        {
+          "idx": 105,
+          "sceneId": 3,
+          "word": "notice",
+          "upper": "NOTICE",
+          "emphasis": false,
+          "start": 38.42,
+          "end": 38.66
+        },
+        {
+          "idx": 106,
+          "sceneId": 3,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 38.74,
+          "end": 38.9
+        },
+        {
+          "idx": 107,
+          "sceneId": 3,
+          "word": "effort",
+          "upper": "EFFORT",
+          "emphasis": false,
+          "start": 38.98,
+          "end": 39.22
+        },
+        {
+          "idx": 108,
+          "sceneId": 3,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 39.3,
+          "end": 39.38
+        },
+        {
+          "idx": 109,
+          "sceneId": 3,
+          "word": "promote",
+          "upper": "PROMOTE",
+          "emphasis": false,
+          "start": 39.5,
+          "end": 39.78
+        },
+        {
+          "idx": 110,
+          "sceneId": 3,
+          "word": "you!",
+          "upper": "YOU!",
+          "emphasis": false,
+          "start": 39.86,
+          "end": 40.5
+        }
+      ],
+      "displayStart": 37.06,
+      "displayEnd": 40.61
+    },
+    {
+      "sceneId": 3,
+      "text": "NOBODY REWARDS SILENCE THEY REWARD RESULTS!",
+      "start": 40.66,
+      "end": 43.86,
+      "words": [
+        {
+          "idx": 111,
+          "sceneId": 3,
+          "word": "Nobody",
+          "upper": "NOBODY",
+          "emphasis": false,
+          "start": 40.66,
+          "end": 41.06
+        },
+        {
+          "idx": 112,
+          "sceneId": 3,
+          "word": "rewards",
+          "upper": "REWARDS",
+          "emphasis": false,
+          "start": 41.14,
+          "end": 41.54
+        },
+        {
+          "idx": 113,
+          "sceneId": 3,
+          "word": "silence",
+          "upper": "SILENCE",
+          "emphasis": true,
+          "start": 41.62,
+          "end": 42.1
+        },
+        {
+          "idx": 114,
+          "sceneId": 3,
+          "word": "they",
+          "upper": "THEY",
+          "emphasis": false,
+          "start": 42.42,
+          "end": 42.58
+        },
+        {
+          "idx": 115,
+          "sceneId": 3,
+          "word": "reward",
+          "upper": "REWARD",
+          "emphasis": false,
+          "start": 42.82,
+          "end": 43.06
+        },
+        {
+          "idx": 116,
+          "sceneId": 3,
+          "word": "results!",
+          "upper": "RESULTS!",
+          "emphasis": true,
+          "start": 43.14,
+          "end": 43.86
+        }
+      ],
+      "displayStart": 40.58,
+      "displayEnd": 43.94
+    },
+    {
+      "sceneId": 4,
+      "text": "PEOPLE LOVE ASKING, \"MONEY, MONEY, MONEY IS THAT ALL YOU CARE ABOUT?!",
+      "start": 44.343,
+      "end": 48.903,
+      "words": [
+        {
+          "idx": 117,
+          "sceneId": 4,
+          "word": "People",
+          "upper": "PEOPLE",
+          "emphasis": false,
+          "start": 44.343,
+          "end": 44.583
+        },
+        {
+          "idx": 118,
+          "sceneId": 4,
+          "word": "love",
+          "upper": "LOVE",
+          "emphasis": false,
+          "start": 44.823,
+          "end": 45.063
+        },
+        {
+          "idx": 119,
+          "sceneId": 4,
+          "word": "asking,",
+          "upper": "ASKING,",
+          "emphasis": false,
+          "start": 45.223,
+          "end": 45.743
+        },
+        {
+          "idx": 120,
+          "sceneId": 4,
+          "word": "\"Money,",
+          "upper": "\"MONEY,",
+          "emphasis": false,
+          "start": 45.863,
+          "end": 46.143
+        },
+        {
+          "idx": 121,
+          "sceneId": 4,
+          "word": "money,",
+          "upper": "MONEY,",
+          "emphasis": false,
+          "start": 46.183,
+          "end": 46.503
+        },
+        {
+          "idx": 122,
+          "sceneId": 4,
+          "word": "money",
+          "upper": "MONEY",
+          "emphasis": false,
+          "start": 46.583,
+          "end": 46.823
+        },
+        {
+          "idx": 123,
+          "sceneId": 4,
+          "word": "is",
+          "upper": "IS",
+          "emphasis": false,
+          "start": 47.17,
+          "end": 47.223
+        },
+        {
+          "idx": 124,
+          "sceneId": 4,
+          "word": "that",
+          "upper": "THAT",
+          "emphasis": false,
+          "start": 47.343,
+          "end": 47.463
+        },
+        {
+          "idx": 125,
+          "sceneId": 4,
+          "word": "all",
+          "upper": "ALL",
+          "emphasis": false,
+          "start": 47.543,
+          "end": 47.783
+        },
+        {
+          "idx": 126,
+          "sceneId": 4,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 47.863,
+          "end": 47.943
+        },
+        {
+          "idx": 127,
+          "sceneId": 4,
+          "word": "care",
+          "upper": "CARE",
+          "emphasis": false,
+          "start": 48.023,
+          "end": 48.103
+        },
+        {
+          "idx": 128,
+          "sceneId": 4,
+          "word": "about?!",
+          "upper": "ABOUT?!",
+          "emphasis": false,
+          "start": 48.183,
+          "end": 48.903
+        }
+      ],
+      "displayStart": 44.263,
+      "displayEnd": 48.933
+    },
+    {
+      "sceneId": 4,
+      "text": "WHAT ARE YOU EVEN GOING TO DO WITH ALL THAT MONEY?!\" SIMPLE!",
+      "start": 48.983,
+      "end": 52.503,
+      "words": [
+        {
+          "idx": 129,
+          "sceneId": 4,
+          "word": "What",
+          "upper": "WHAT",
+          "emphasis": false,
+          "start": 48.983,
+          "end": 49.063
+        },
+        {
+          "idx": 130,
+          "sceneId": 4,
+          "word": "are",
+          "upper": "ARE",
+          "emphasis": false,
+          "start": 49.103,
+          "end": 49.143
+        },
+        {
+          "idx": 131,
+          "sceneId": 4,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 49.183,
+          "end": 49.223
+        },
+        {
+          "idx": 132,
+          "sceneId": 4,
+          "word": "even",
+          "upper": "EVEN",
+          "emphasis": false,
+          "start": 49.303,
+          "end": 49.463
+        },
+        {
+          "idx": 133,
+          "sceneId": 4,
+          "word": "going",
+          "upper": "GOING",
+          "emphasis": false,
+          "start": 49.583,
+          "end": 49.703
+        },
+        {
+          "idx": 134,
+          "sceneId": 4,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 49.783,
+          "end": 49.863
+        },
+        {
+          "idx": 135,
+          "sceneId": 4,
+          "word": "do",
+          "upper": "DO",
+          "emphasis": false,
+          "start": 49.943,
+          "end": 50.103
+        },
+        {
+          "idx": 136,
+          "sceneId": 4,
+          "word": "with",
+          "upper": "WITH",
+          "emphasis": false,
+          "start": 50.183,
+          "end": 50.263
+        },
+        {
+          "idx": 137,
+          "sceneId": 4,
+          "word": "all",
+          "upper": "ALL",
+          "emphasis": false,
+          "start": 50.343,
+          "end": 50.423
+        },
+        {
+          "idx": 138,
+          "sceneId": 4,
+          "word": "that",
+          "upper": "THAT",
+          "emphasis": false,
+          "start": 50.503,
+          "end": 50.663
+        },
+        {
+          "idx": 139,
+          "sceneId": 4,
+          "word": "money?!\"",
+          "upper": "MONEY?!\"",
+          "emphasis": false,
+          "start": 50.823,
+          "end": 51.623
+        },
+        {
+          "idx": 140,
+          "sceneId": 4,
+          "word": "Simple!",
+          "upper": "SIMPLE!",
+          "emphasis": false,
+          "start": 51.703,
+          "end": 52.503
+        }
+      ],
+      "displayStart": 48.903,
+      "displayEnd": 52.533
+    },
+    {
+      "sceneId": 4,
+      "text": "REINVEST IT!",
+      "start": 52.583,
+      "end": 53.623,
+      "words": [
+        {
+          "idx": 141,
+          "sceneId": 4,
+          "word": "Reinvest",
+          "upper": "REINVEST",
+          "emphasis": true,
+          "start": 52.583,
+          "end": 53.143
+        },
+        {
+          "idx": 142,
+          "sceneId": 4,
+          "word": "it!",
+          "upper": "IT!",
+          "emphasis": false,
+          "start": 53.223,
+          "end": 53.623
+        }
+      ],
+      "displayStart": 52.503,
+      "displayEnd": 53.733
+    },
+    {
+      "sceneId": 4,
+      "text": "BUILD ASSETS!",
+      "start": 53.783,
+      "end": 54.903,
+      "words": [
+        {
+          "idx": 143,
+          "sceneId": 4,
+          "word": "Build",
+          "upper": "BUILD",
+          "emphasis": false,
+          "start": 53.783,
+          "end": 53.943
+        },
+        {
+          "idx": 144,
+          "sceneId": 4,
+          "word": "assets!",
+          "upper": "ASSETS!",
+          "emphasis": true,
+          "start": 54.103,
+          "end": 54.903
+        }
+      ],
+      "displayStart": 53.703,
+      "displayEnd": 54.973
+    },
+    {
+      "sceneId": 4,
+      "text": "MAKE MORE MONEY!",
+      "start": 55.023,
+      "end": 56.423,
+      "words": [
+        {
+          "idx": 145,
+          "sceneId": 4,
+          "word": "Make",
+          "upper": "MAKE",
+          "emphasis": false,
+          "start": 55.023,
+          "end": 55.143
+        },
+        {
+          "idx": 146,
+          "sceneId": 4,
+          "word": "more",
+          "upper": "MORE",
+          "emphasis": true,
+          "start": 55.303,
+          "end": 55.543
+        },
+        {
+          "idx": 147,
+          "sceneId": 4,
+          "word": "money!",
+          "upper": "MONEY!",
+          "emphasis": true,
+          "start": 55.623,
+          "end": 56.423
+        }
+      ],
+      "displayStart": 54.943,
+      "displayEnd": 56.58
+    },
+    {
+      "sceneId": 5,
+      "text": "\"AND WHAT ARE YOU GOING TO DO WITH THAT MONEY?!\" MAKE MORE MONEY!",
+      "start": 57.126,
+      "end": 60.873,
+      "words": [
+        {
+          "idx": 148,
+          "sceneId": 5,
+          "word": "\"And",
+          "upper": "\"AND",
+          "emphasis": false,
+          "start": 57.126,
+          "end": 57.14
+        },
+        {
+          "idx": 149,
+          "sceneId": 5,
+          "word": "what",
+          "upper": "WHAT",
+          "emphasis": false,
+          "start": 57.22,
+          "end": 57.3
+        },
+        {
+          "idx": 150,
+          "sceneId": 5,
+          "word": "are",
+          "upper": "ARE",
+          "emphasis": false,
+          "start": 57.42,
+          "end": 57.54
+        },
+        {
+          "idx": 151,
+          "sceneId": 5,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 57.62,
+          "end": 57.78
+        },
+        {
+          "idx": 152,
+          "sceneId": 5,
+          "word": "going",
+          "upper": "GOING",
+          "emphasis": false,
+          "start": 57.86,
+          "end": 58.1
+        },
+        {
+          "idx": 153,
+          "sceneId": 5,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 58.14,
+          "end": 58.18
+        },
+        {
+          "idx": 154,
+          "sceneId": 5,
+          "word": "do",
+          "upper": "DO",
+          "emphasis": false,
+          "start": 58.26,
+          "end": 58.34
+        },
+        {
+          "idx": 155,
+          "sceneId": 5,
+          "word": "with",
+          "upper": "WITH",
+          "emphasis": false,
+          "start": 58.38,
+          "end": 58.42
+        },
+        {
+          "idx": 156,
+          "sceneId": 5,
+          "word": "that",
+          "upper": "THAT",
+          "emphasis": false,
+          "start": 58.5,
+          "end": 58.66
+        },
+        {
+          "idx": 157,
+          "sceneId": 5,
+          "word": "money?!\"",
+          "upper": "MONEY?!\"",
+          "emphasis": false,
+          "start": 58.82,
+          "end": 59.46
+        },
+        {
+          "idx": 158,
+          "sceneId": 5,
+          "word": "Make",
+          "upper": "MAKE",
+          "emphasis": false,
+          "start": 59.54,
+          "end": 59.78
+        },
+        {
+          "idx": 159,
+          "sceneId": 5,
+          "word": "more",
+          "upper": "MORE",
+          "emphasis": true,
+          "start": 59.86,
+          "end": 60.1
+        },
+        {
+          "idx": 160,
+          "sceneId": 5,
+          "word": "money!",
+          "upper": "MONEY!",
+          "emphasis": true,
+          "start": 60.18,
+          "end": 60.873
+        }
+      ],
+      "displayStart": 57.046,
+      "displayEnd": 60.877
+    },
+    {
+      "sceneId": 5,
+      "text": "\"AND AFTER THAT?!\" MAKE EVEN MORE MONEY!",
+      "start": 60.927,
+      "end": 63.78,
+      "words": [
+        {
+          "idx": 161,
+          "sceneId": 5,
+          "word": "\"And",
+          "upper": "\"AND",
+          "emphasis": false,
+          "start": 60.927,
+          "end": 60.98
+        },
+        {
+          "idx": 162,
+          "sceneId": 5,
+          "word": "after",
+          "upper": "AFTER",
+          "emphasis": false,
+          "start": 61.06,
+          "end": 61.3
+        },
+        {
+          "idx": 163,
+          "sceneId": 5,
+          "word": "that?!\"",
+          "upper": "THAT?!\"",
+          "emphasis": false,
+          "start": 61.38,
+          "end": 62.1
+        },
+        {
+          "idx": 164,
+          "sceneId": 5,
+          "word": "Make",
+          "upper": "MAKE",
+          "emphasis": false,
+          "start": 62.18,
+          "end": 62.26
+        },
+        {
+          "idx": 165,
+          "sceneId": 5,
+          "word": "even",
+          "upper": "EVEN",
+          "emphasis": false,
+          "start": 62.34,
+          "end": 62.74
+        },
+        {
+          "idx": 166,
+          "sceneId": 5,
+          "word": "more",
+          "upper": "MORE",
+          "emphasis": true,
+          "start": 62.82,
+          "end": 63.06
+        },
+        {
+          "idx": 167,
+          "sceneId": 5,
+          "word": "money!",
+          "upper": "MONEY!",
+          "emphasis": true,
+          "start": 63.22,
+          "end": 63.78
+        }
+      ],
+      "displayStart": 60.847,
+      "displayEnd": 63.81
+    },
+    {
+      "sceneId": 5,
+      "text": "NOT TO IMPRESS STRANGERS TO BUY BACK YOUR TIME, PROTECT YOUR FAMILY,",
+      "start": 63.86,
+      "end": 68.26,
+      "words": [
+        {
+          "idx": 168,
+          "sceneId": 5,
+          "word": "Not",
+          "upper": "NOT",
+          "emphasis": false,
+          "start": 63.86,
+          "end": 63.94
+        },
+        {
+          "idx": 169,
+          "sceneId": 5,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 64.02,
+          "end": 64.1
+        },
+        {
+          "idx": 170,
+          "sceneId": 5,
+          "word": "impress",
+          "upper": "IMPRESS",
+          "emphasis": false,
+          "start": 64.18,
+          "end": 64.5
+        },
+        {
+          "idx": 171,
+          "sceneId": 5,
+          "word": "strangers",
+          "upper": "STRANGERS",
+          "emphasis": false,
+          "start": 64.58,
+          "end": 65.46
+        },
+        {
+          "idx": 172,
+          "sceneId": 5,
+          "word": "to",
+          "upper": "TO",
+          "emphasis": false,
+          "start": 65.64,
+          "end": 65.7
+        },
+        {
+          "idx": 173,
+          "sceneId": 5,
+          "word": "buy",
+          "upper": "BUY",
+          "emphasis": false,
+          "start": 65.82,
+          "end": 65.94
+        },
+        {
+          "idx": 174,
+          "sceneId": 5,
+          "word": "back",
+          "upper": "BACK",
+          "emphasis": false,
+          "start": 66.02,
+          "end": 66.1
+        },
+        {
+          "idx": 175,
+          "sceneId": 5,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 66.18,
+          "end": 66.34
+        },
+        {
+          "idx": 176,
+          "sceneId": 5,
+          "word": "time,",
+          "upper": "TIME,",
+          "emphasis": true,
+          "start": 66.54,
+          "end": 66.98
+        },
+        {
+          "idx": 177,
+          "sceneId": 5,
+          "word": "protect",
+          "upper": "PROTECT",
+          "emphasis": false,
+          "start": 67.06,
+          "end": 67.46
+        },
+        {
+          "idx": 178,
+          "sceneId": 5,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 67.54,
+          "end": 67.62
+        },
+        {
+          "idx": 179,
+          "sceneId": 5,
+          "word": "family,",
+          "upper": "FAMILY,",
+          "emphasis": true,
+          "start": 67.7,
+          "end": 68.26
+        }
+      ],
+      "displayStart": 63.78,
+      "displayEnd": 68.29
+    },
+    {
+      "sceneId": 5,
+      "text": "AND OWN YOUR FREEDOM FOREVER!",
+      "start": 68.34,
+      "end": 70.42,
+      "words": [
+        {
+          "idx": 180,
+          "sceneId": 5,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 68.34,
+          "end": 68.42
+        },
+        {
+          "idx": 181,
+          "sceneId": 5,
+          "word": "own",
+          "upper": "OWN",
+          "emphasis": false,
+          "start": 68.5,
+          "end": 68.74
+        },
+        {
+          "idx": 182,
+          "sceneId": 5,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 68.86,
+          "end": 68.98
+        },
+        {
+          "idx": 183,
+          "sceneId": 5,
+          "word": "freedom",
+          "upper": "FREEDOM",
+          "emphasis": true,
+          "start": 69.02,
+          "end": 69.38
+        },
+        {
+          "idx": 184,
+          "sceneId": 5,
+          "word": "forever!",
+          "upper": "FOREVER!",
+          "emphasis": true,
+          "start": 69.58,
+          "end": 70.42
+        }
+      ],
+      "displayStart": 68.26,
+      "displayEnd": 70.58
+    },
+    {
+      "sceneId": 6,
+      "text": "LET THEM CALL YOU OBSESSED!",
+      "start": 71.06,
+      "end": 72.86,
+      "words": [
+        {
+          "idx": 185,
+          "sceneId": 6,
+          "word": "Let",
+          "upper": "LET",
+          "emphasis": false,
+          "start": 71.06,
+          "end": 71.22
+        },
+        {
+          "idx": 186,
+          "sceneId": 6,
+          "word": "them",
+          "upper": "THEM",
+          "emphasis": false,
+          "start": 71.3,
+          "end": 71.46
+        },
+        {
+          "idx": 187,
+          "sceneId": 6,
+          "word": "call",
+          "upper": "CALL",
+          "emphasis": false,
+          "start": 71.54,
+          "end": 71.7
+        },
+        {
+          "idx": 188,
+          "sceneId": 6,
+          "word": "you",
+          "upper": "YOU",
+          "emphasis": false,
+          "start": 71.78,
+          "end": 71.86
+        },
+        {
+          "idx": 189,
+          "sceneId": 6,
+          "word": "obsessed!",
+          "upper": "OBSESSED!",
+          "emphasis": true,
+          "start": 71.94,
+          "end": 72.86
+        }
+      ],
+      "displayStart": 70.98,
+      "displayEnd": 73.01
+    },
+    {
+      "sceneId": 6,
+      "text": "LET THEM JUDGE YOUR AMBITION!",
+      "start": 73.06,
+      "end": 74.9,
+      "words": [
+        {
+          "idx": 190,
+          "sceneId": 6,
+          "word": "Let",
+          "upper": "LET",
+          "emphasis": false,
+          "start": 73.06,
+          "end": 73.22
+        },
+        {
+          "idx": 191,
+          "sceneId": 6,
+          "word": "them",
+          "upper": "THEM",
+          "emphasis": false,
+          "start": 73.3,
+          "end": 73.38
+        },
+        {
+          "idx": 192,
+          "sceneId": 6,
+          "word": "judge",
+          "upper": "JUDGE",
+          "emphasis": false,
+          "start": 73.62,
+          "end": 73.86
+        },
+        {
+          "idx": 193,
+          "sceneId": 6,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 73.94,
+          "end": 74.02
+        },
+        {
+          "idx": 194,
+          "sceneId": 6,
+          "word": "ambition!",
+          "upper": "AMBITION!",
+          "emphasis": true,
+          "start": 74.1,
+          "end": 74.9
+        }
+      ],
+      "displayStart": 72.98,
+      "displayEnd": 75.09
+    },
+    {
+      "sceneId": 6,
+      "text": "LEARN THE RULES, MASTER YOUR LEVERAGE, AND BUILD AN EMPIRE THEY CAN NEVER IGNORE!",
+      "start": 75.14,
+      "end": 80.5,
+      "words": [
+        {
+          "idx": 195,
+          "sceneId": 6,
+          "word": "Learn",
+          "upper": "LEARN",
+          "emphasis": false,
+          "start": 75.14,
+          "end": 75.38
+        },
+        {
+          "idx": 196,
+          "sceneId": 6,
+          "word": "the",
+          "upper": "THE",
+          "emphasis": false,
+          "start": 75.42,
+          "end": 75.46
+        },
+        {
+          "idx": 197,
+          "sceneId": 6,
+          "word": "rules,",
+          "upper": "RULES,",
+          "emphasis": false,
+          "start": 75.54,
+          "end": 76.14
+        },
+        {
+          "idx": 198,
+          "sceneId": 6,
+          "word": "master",
+          "upper": "MASTER",
+          "emphasis": false,
+          "start": 76.26,
+          "end": 76.66
+        },
+        {
+          "idx": 199,
+          "sceneId": 6,
+          "word": "your",
+          "upper": "YOUR",
+          "emphasis": false,
+          "start": 76.74,
+          "end": 76.82
+        },
+        {
+          "idx": 200,
+          "sceneId": 6,
+          "word": "leverage,",
+          "upper": "LEVERAGE,",
+          "emphasis": true,
+          "start": 76.9,
+          "end": 77.46
+        },
+        {
+          "idx": 201,
+          "sceneId": 6,
+          "word": "and",
+          "upper": "AND",
+          "emphasis": false,
+          "start": 77.62,
+          "end": 77.78
+        },
+        {
+          "idx": 202,
+          "sceneId": 6,
+          "word": "build",
+          "upper": "BUILD",
+          "emphasis": false,
+          "start": 77.86,
+          "end": 78.02
+        },
+        {
+          "idx": 203,
+          "sceneId": 6,
+          "word": "an",
+          "upper": "AN",
+          "emphasis": false,
+          "start": 78.1,
+          "end": 78.26
+        },
+        {
+          "idx": 204,
+          "sceneId": 6,
+          "word": "empire",
+          "upper": "EMPIRE",
+          "emphasis": true,
+          "start": 78.34,
+          "end": 78.82
+        },
+        {
+          "idx": 205,
+          "sceneId": 6,
+          "word": "they",
+          "upper": "THEY",
+          "emphasis": false,
+          "start": 78.9,
+          "end": 79.06
+        },
+        {
+          "idx": 206,
+          "sceneId": 6,
+          "word": "can",
+          "upper": "CAN",
+          "emphasis": false,
+          "start": 79.22,
+          "end": 79.38
+        },
+        {
+          "idx": 207,
+          "sceneId": 6,
+          "word": "never",
+          "upper": "NEVER",
+          "emphasis": false,
+          "start": 79.46,
+          "end": 79.78
+        },
+        {
+          "idx": 208,
+          "sceneId": 6,
+          "word": "ignore!",
+          "upper": "IGNORE!",
+          "emphasis": true,
+          "start": 80.02,
+          "end": 80.5
+        }
+      ],
+      "displayStart": 75.06,
+      "displayEnd": 82.58
+    }
+  ],
+  "words": [
+    {
+      "idx": 0,
+      "sceneId": 1,
+      "word": "Be",
+      "upper": "BE",
+      "emphasis": false,
+      "start": 0.58,
+      "end": 0.74
+    },
+    {
+      "idx": 1,
+      "sceneId": 1,
+      "word": "honest",
+      "upper": "HONEST",
+      "emphasis": false,
+      "start": 0.9,
+      "end": 1.22
+    },
+    {
+      "idx": 2,
+      "sceneId": 1,
+      "word": "with",
+      "upper": "WITH",
+      "emphasis": false,
+      "start": 1.3,
+      "end": 1.38
+    },
+    {
+      "idx": 3,
+      "sceneId": 1,
+      "word": "yourself!",
+      "upper": "YOURSELF!",
+      "emphasis": false,
+      "start": 1.46,
+      "end": 2.22
+    },
+    {
+      "idx": 4,
+      "sceneId": 1,
+      "word": "Ever",
+      "upper": "EVER",
+      "emphasis": false,
+      "start": 2.42,
+      "end": 2.58
+    },
+    {
+      "idx": 5,
+      "sceneId": 1,
+      "word": "since",
+      "upper": "SINCE",
+      "emphasis": false,
+      "start": 2.66,
+      "end": 2.82
+    },
+    {
+      "idx": 6,
+      "sceneId": 1,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 2.9,
+      "end": 2.98
+    },
+    {
+      "idx": 7,
+      "sceneId": 1,
+      "word": "were",
+      "upper": "WERE",
+      "emphasis": false,
+      "start": 3.02,
+      "end": 3.06
+    },
+    {
+      "idx": 8,
+      "sceneId": 1,
+      "word": "a",
+      "upper": "A",
+      "emphasis": false,
+      "start": 3.14,
+      "end": 3.22
+    },
+    {
+      "idx": 9,
+      "sceneId": 1,
+      "word": "kid,",
+      "upper": "KID,",
+      "emphasis": false,
+      "start": 3.3,
+      "end": 3.58
+    },
+    {
+      "idx": 10,
+      "sceneId": 1,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 3.62,
+      "end": 3.86
+    },
+    {
+      "idx": 11,
+      "sceneId": 1,
+      "word": "dreamed",
+      "upper": "DREAMED",
+      "emphasis": false,
+      "start": 3.94,
+      "end": 4.26
+    },
+    {
+      "idx": 12,
+      "sceneId": 1,
+      "word": "of",
+      "upper": "OF",
+      "emphasis": false,
+      "start": 4.34,
+      "end": 4.42
+    },
+    {
+      "idx": 13,
+      "sceneId": 1,
+      "word": "becoming",
+      "upper": "BECOMING",
+      "emphasis": false,
+      "start": 4.5,
+      "end": 4.74
+    },
+    {
+      "idx": 14,
+      "sceneId": 1,
+      "word": "a",
+      "upper": "A",
+      "emphasis": false,
+      "start": 4.9,
+      "end": 5.033
+    },
+    {
+      "idx": 15,
+      "sceneId": 1,
+      "word": "millionaire!",
+      "upper": "MILLIONAIRE!",
+      "emphasis": true,
+      "start": 5.167,
+      "end": 5.913
+    },
+    {
+      "idx": 16,
+      "sceneId": 1,
+      "word": "You",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 5.967,
+      "end": 6.02
+    },
+    {
+      "idx": 17,
+      "sceneId": 1,
+      "word": "pictured",
+      "upper": "PICTURED",
+      "emphasis": false,
+      "start": 6.26,
+      "end": 6.5
+    },
+    {
+      "idx": 18,
+      "sceneId": 1,
+      "word": "freedom!",
+      "upper": "FREEDOM!",
+      "emphasis": true,
+      "start": 6.58,
+      "end": 7.273
+    },
+    {
+      "idx": 19,
+      "sceneId": 1,
+      "word": "You",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 7.327,
+      "end": 7.38
+    },
+    {
+      "idx": 20,
+      "sceneId": 1,
+      "word": "pictured",
+      "upper": "PICTURED",
+      "emphasis": false,
+      "start": 7.58,
+      "end": 7.78
+    },
+    {
+      "idx": 21,
+      "sceneId": 1,
+      "word": "never",
+      "upper": "NEVER",
+      "emphasis": false,
+      "start": 7.86,
+      "end": 8.1
+    },
+    {
+      "idx": 22,
+      "sceneId": 1,
+      "word": "checking",
+      "upper": "CHECKING",
+      "emphasis": false,
+      "start": 8.18,
+      "end": 8.42
+    },
+    {
+      "idx": 23,
+      "sceneId": 1,
+      "word": "a",
+      "upper": "A",
+      "emphasis": false,
+      "start": 8.5,
+      "end": 8.58
+    },
+    {
+      "idx": 24,
+      "sceneId": 1,
+      "word": "price",
+      "upper": "PRICE",
+      "emphasis": false,
+      "start": 8.7,
+      "end": 8.82
+    },
+    {
+      "idx": 25,
+      "sceneId": 1,
+      "word": "tag",
+      "upper": "TAG",
+      "emphasis": false,
+      "start": 8.94,
+      "end": 9.06
+    },
+    {
+      "idx": 26,
+      "sceneId": 1,
+      "word": "again!",
+      "upper": "AGAIN!",
+      "emphasis": false,
+      "start": 9.22,
+      "end": 10.06
+    },
+    {
+      "idx": 27,
+      "sceneId": 1,
+      "word": "So",
+      "upper": "SO",
+      "emphasis": false,
+      "start": 10.1,
+      "end": 10.26
+    },
+    {
+      "idx": 28,
+      "sceneId": 1,
+      "word": "why",
+      "upper": "WHY",
+      "emphasis": false,
+      "start": 10.34,
+      "end": 10.42
+    },
+    {
+      "idx": 29,
+      "sceneId": 1,
+      "word": "are",
+      "upper": "ARE",
+      "emphasis": false,
+      "start": 10.5,
+      "end": 10.58
+    },
+    {
+      "idx": 30,
+      "sceneId": 1,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 10.66,
+      "end": 10.82
+    },
+    {
+      "idx": 31,
+      "sceneId": 1,
+      "word": "still",
+      "upper": "STILL",
+      "emphasis": false,
+      "start": 10.98,
+      "end": 11.14
+    },
+    {
+      "idx": 32,
+      "sceneId": 1,
+      "word": "broke",
+      "upper": "BROKE",
+      "emphasis": true,
+      "start": 11.18,
+      "end": 11.46
+    },
+    {
+      "idx": 33,
+      "sceneId": 1,
+      "word": "playing",
+      "upper": "PLAYING",
+      "emphasis": false,
+      "start": 11.54,
+      "end": 11.78
+    },
+    {
+      "idx": 34,
+      "sceneId": 1,
+      "word": "by",
+      "upper": "BY",
+      "emphasis": false,
+      "start": 11.86,
+      "end": 11.94
+    },
+    {
+      "idx": 35,
+      "sceneId": 1,
+      "word": "rules",
+      "upper": "RULES",
+      "emphasis": false,
+      "start": 12.02,
+      "end": 12.26
+    },
+    {
+      "idx": 36,
+      "sceneId": 1,
+      "word": "built",
+      "upper": "BUILT",
+      "emphasis": false,
+      "start": 12.34,
+      "end": 12.5
+    },
+    {
+      "idx": 37,
+      "sceneId": 1,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 12.54,
+      "end": 12.58
+    },
+    {
+      "idx": 38,
+      "sceneId": 1,
+      "word": "keep",
+      "upper": "KEEP",
+      "emphasis": false,
+      "start": 12.66,
+      "end": 12.74
+    },
+    {
+      "idx": 39,
+      "sceneId": 1,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 12.82,
+      "end": 12.98
+    },
+    {
+      "idx": 40,
+      "sceneId": 1,
+      "word": "stuck?!",
+      "upper": "STUCK?!",
+      "emphasis": true,
+      "start": 13.14,
+      "end": 13.94
+    },
+    {
+      "idx": 41,
+      "sceneId": 2,
+      "word": "Wake",
+      "upper": "WAKE",
+      "emphasis": true,
+      "start": 14.58,
+      "end": 14.82
+    },
+    {
+      "idx": 42,
+      "sceneId": 2,
+      "word": "up!",
+      "upper": "UP!",
+      "emphasis": true,
+      "start": 14.9,
+      "end": 15.38
+    },
+    {
+      "idx": 43,
+      "sceneId": 2,
+      "word": "You",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 15.62,
+      "end": 15.78
+    },
+    {
+      "idx": 44,
+      "sceneId": 2,
+      "word": "live",
+      "upper": "LIVE",
+      "emphasis": false,
+      "start": 15.86,
+      "end": 15.94
+    },
+    {
+      "idx": 45,
+      "sceneId": 2,
+      "word": "in",
+      "upper": "IN",
+      "emphasis": false,
+      "start": 15.98,
+      "end": 16.02
+    },
+    {
+      "idx": 46,
+      "sceneId": 2,
+      "word": "a",
+      "upper": "A",
+      "emphasis": false,
+      "start": 16.06,
+      "end": 16.1
+    },
+    {
+      "idx": 47,
+      "sceneId": 2,
+      "word": "world",
+      "upper": "WORLD",
+      "emphasis": false,
+      "start": 16.18,
+      "end": 16.42
+    },
+    {
+      "idx": 48,
+      "sceneId": 2,
+      "word": "that",
+      "upper": "THAT",
+      "emphasis": false,
+      "start": 16.5,
+      "end": 16.58
+    },
+    {
+      "idx": 49,
+      "sceneId": 2,
+      "word": "does",
+      "upper": "DOES",
+      "emphasis": false,
+      "start": 16.7,
+      "end": 16.82
+    },
+    {
+      "idx": 50,
+      "sceneId": 2,
+      "word": "not",
+      "upper": "NOT",
+      "emphasis": false,
+      "start": 16.9,
+      "end": 17.14
+    },
+    {
+      "idx": 51,
+      "sceneId": 2,
+      "word": "hand",
+      "upper": "HAND",
+      "emphasis": false,
+      "start": 17.22,
+      "end": 17.3
+    },
+    {
+      "idx": 52,
+      "sceneId": 2,
+      "word": "out",
+      "upper": "OUT",
+      "emphasis": false,
+      "start": 17.38,
+      "end": 17.54
+    },
+    {
+      "idx": 53,
+      "sceneId": 2,
+      "word": "fortunes",
+      "upper": "FORTUNES",
+      "emphasis": true,
+      "start": 17.62,
+      "end": 18.02
+    },
+    {
+      "idx": 54,
+      "sceneId": 2,
+      "word": "for",
+      "upper": "FOR",
+      "emphasis": false,
+      "start": 18.1,
+      "end": 18.18
+    },
+    {
+      "idx": 55,
+      "sceneId": 2,
+      "word": "being",
+      "upper": "BEING",
+      "emphasis": false,
+      "start": 18.26,
+      "end": 18.5
+    },
+    {
+      "idx": 56,
+      "sceneId": 2,
+      "word": "quiet,",
+      "upper": "QUIET,",
+      "emphasis": false,
+      "start": 18.58,
+      "end": 19.14
+    },
+    {
+      "idx": 57,
+      "sceneId": 2,
+      "word": "nice,",
+      "upper": "NICE,",
+      "emphasis": false,
+      "start": 19.3,
+      "end": 19.66
+    },
+    {
+      "idx": 58,
+      "sceneId": 2,
+      "word": "or",
+      "upper": "OR",
+      "emphasis": false,
+      "start": 19.7,
+      "end": 19.86
+    },
+    {
+      "idx": 59,
+      "sceneId": 2,
+      "word": "blindly",
+      "upper": "BLINDLY",
+      "emphasis": false,
+      "start": 19.94,
+      "end": 20.42
+    },
+    {
+      "idx": 60,
+      "sceneId": 2,
+      "word": "obedient!",
+      "upper": "OBEDIENT!",
+      "emphasis": true,
+      "start": 20.58,
+      "end": 21.34
+    },
+    {
+      "idx": 61,
+      "sceneId": 2,
+      "word": "Hard",
+      "upper": "HARD",
+      "emphasis": false,
+      "start": 21.62,
+      "end": 21.78
+    },
+    {
+      "idx": 62,
+      "sceneId": 2,
+      "word": "work",
+      "upper": "WORK",
+      "emphasis": false,
+      "start": 21.86,
+      "end": 22.02
+    },
+    {
+      "idx": 63,
+      "sceneId": 2,
+      "word": "alone",
+      "upper": "ALONE",
+      "emphasis": false,
+      "start": 22.18,
+      "end": 22.5
+    },
+    {
+      "idx": 64,
+      "sceneId": 2,
+      "word": "won't",
+      "upper": "WON'T",
+      "emphasis": false,
+      "start": 22.58,
+      "end": 22.82
+    },
+    {
+      "idx": 65,
+      "sceneId": 2,
+      "word": "save",
+      "upper": "SAVE",
+      "emphasis": true,
+      "start": 22.94,
+      "end": 23.06
+    },
+    {
+      "idx": 66,
+      "sceneId": 2,
+      "word": "you!",
+      "upper": "YOU!",
+      "emphasis": false,
+      "start": 23.14,
+      "end": 23.807
+    },
+    {
+      "idx": 67,
+      "sceneId": 2,
+      "word": "Intelligence",
+      "upper": "INTELLIGENCE",
+      "emphasis": false,
+      "start": 23.913,
+      "end": 24.42
+    },
+    {
+      "idx": 68,
+      "sceneId": 2,
+      "word": "alone",
+      "upper": "ALONE",
+      "emphasis": false,
+      "start": 24.5,
+      "end": 24.74
+    },
+    {
+      "idx": 69,
+      "sceneId": 2,
+      "word": "won't",
+      "upper": "WON'T",
+      "emphasis": false,
+      "start": 24.78,
+      "end": 24.98
+    },
+    {
+      "idx": 70,
+      "sceneId": 2,
+      "word": "save",
+      "upper": "SAVE",
+      "emphasis": true,
+      "start": 25.06,
+      "end": 25.3
+    },
+    {
+      "idx": 71,
+      "sceneId": 2,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 25.54,
+      "end": 25.78
+    },
+    {
+      "idx": 72,
+      "sceneId": 2,
+      "word": "if",
+      "upper": "IF",
+      "emphasis": false,
+      "start": 25.9,
+      "end": 25.94
+    },
+    {
+      "idx": 73,
+      "sceneId": 2,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 26.06,
+      "end": 26.18
+    },
+    {
+      "idx": 74,
+      "sceneId": 2,
+      "word": "never",
+      "upper": "NEVER",
+      "emphasis": false,
+      "start": 26.26,
+      "end": 26.5
+    },
+    {
+      "idx": 75,
+      "sceneId": 2,
+      "word": "learn",
+      "upper": "LEARN",
+      "emphasis": false,
+      "start": 26.62,
+      "end": 26.74
+    },
+    {
+      "idx": 76,
+      "sceneId": 2,
+      "word": "how",
+      "upper": "HOW",
+      "emphasis": false,
+      "start": 26.82,
+      "end": 26.9
+    },
+    {
+      "idx": 77,
+      "sceneId": 2,
+      "word": "the",
+      "upper": "THE",
+      "emphasis": false,
+      "start": 26.98,
+      "end": 27.06
+    },
+    {
+      "idx": 78,
+      "sceneId": 2,
+      "word": "game",
+      "upper": "GAME",
+      "emphasis": true,
+      "start": 27.22,
+      "end": 27.38
+    },
+    {
+      "idx": 79,
+      "sceneId": 2,
+      "word": "is",
+      "upper": "IS",
+      "emphasis": false,
+      "start": 27.5,
+      "end": 27.62
+    },
+    {
+      "idx": 80,
+      "sceneId": 2,
+      "word": "actually",
+      "upper": "ACTUALLY",
+      "emphasis": false,
+      "start": 27.7,
+      "end": 28.18
+    },
+    {
+      "idx": 81,
+      "sceneId": 2,
+      "word": "played!",
+      "upper": "PLAYED!",
+      "emphasis": true,
+      "start": 28.62,
+      "end": 29.14
+    },
+    {
+      "idx": 82,
+      "sceneId": 3,
+      "word": "The",
+      "upper": "THE",
+      "emphasis": false,
+      "start": 29.69,
+      "end": 29.7
+    },
+    {
+      "idx": 83,
+      "sceneId": 3,
+      "word": "system",
+      "upper": "SYSTEM",
+      "emphasis": false,
+      "start": 29.78,
+      "end": 30.1
+    },
+    {
+      "idx": 84,
+      "sceneId": 3,
+      "word": "rewards",
+      "upper": "REWARDS",
+      "emphasis": false,
+      "start": 30.18,
+      "end": 30.66
+    },
+    {
+      "idx": 85,
+      "sceneId": 3,
+      "word": "people",
+      "upper": "PEOPLE",
+      "emphasis": false,
+      "start": 30.74,
+      "end": 30.98
+    },
+    {
+      "idx": 86,
+      "sceneId": 3,
+      "word": "who",
+      "upper": "WHO",
+      "emphasis": false,
+      "start": 31.06,
+      "end": 31.14
+    },
+    {
+      "idx": 87,
+      "sceneId": 3,
+      "word": "move",
+      "upper": "MOVE",
+      "emphasis": false,
+      "start": 31.22,
+      "end": 31.38
+    },
+    {
+      "idx": 88,
+      "sceneId": 3,
+      "word": "with",
+      "upper": "WITH",
+      "emphasis": false,
+      "start": 31.5,
+      "end": 31.62
+    },
+    {
+      "idx": 89,
+      "sceneId": 3,
+      "word": "strategy,",
+      "upper": "STRATEGY,",
+      "emphasis": true,
+      "start": 31.7,
+      "end": 32.42
+    },
+    {
+      "idx": 90,
+      "sceneId": 3,
+      "word": "leverage,",
+      "upper": "LEVERAGE,",
+      "emphasis": true,
+      "start": 32.58,
+      "end": 33.02
+    },
+    {
+      "idx": 91,
+      "sceneId": 3,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 33.06,
+      "end": 33.3
+    },
+    {
+      "idx": 92,
+      "sceneId": 3,
+      "word": "ruthless",
+      "upper": "RUTHLESS",
+      "emphasis": false,
+      "start": 33.38,
+      "end": 33.78
+    },
+    {
+      "idx": 93,
+      "sceneId": 3,
+      "word": "focus!",
+      "upper": "FOCUS!",
+      "emphasis": true,
+      "start": 33.86,
+      "end": 34.58
+    },
+    {
+      "idx": 94,
+      "sceneId": 3,
+      "word": "Not",
+      "upper": "NOT",
+      "emphasis": false,
+      "start": 34.82,
+      "end": 34.98
+    },
+    {
+      "idx": 95,
+      "sceneId": 3,
+      "word": "the",
+      "upper": "THE",
+      "emphasis": false,
+      "start": 35.06,
+      "end": 35.14
+    },
+    {
+      "idx": 96,
+      "sceneId": 3,
+      "word": "ones",
+      "upper": "ONES",
+      "emphasis": false,
+      "start": 35.3,
+      "end": 35.46
+    },
+    {
+      "idx": 97,
+      "sceneId": 3,
+      "word": "begging",
+      "upper": "BEGGING",
+      "emphasis": false,
+      "start": 35.54,
+      "end": 35.86
+    },
+    {
+      "idx": 98,
+      "sceneId": 3,
+      "word": "for",
+      "upper": "FOR",
+      "emphasis": false,
+      "start": 35.94,
+      "end": 36.02
+    },
+    {
+      "idx": 99,
+      "sceneId": 3,
+      "word": "fairness!",
+      "upper": "FAIRNESS!",
+      "emphasis": true,
+      "start": 36.14,
+      "end": 36.86
+    },
+    {
+      "idx": 100,
+      "sceneId": 3,
+      "word": "Stop",
+      "upper": "STOP",
+      "emphasis": false,
+      "start": 37.14,
+      "end": 37.38
+    },
+    {
+      "idx": 101,
+      "sceneId": 3,
+      "word": "waiting",
+      "upper": "WAITING",
+      "emphasis": false,
+      "start": 37.46,
+      "end": 37.78
+    },
+    {
+      "idx": 102,
+      "sceneId": 3,
+      "word": "for",
+      "upper": "FOR",
+      "emphasis": false,
+      "start": 37.86,
+      "end": 37.94
+    },
+    {
+      "idx": 103,
+      "sceneId": 3,
+      "word": "someone",
+      "upper": "SOMEONE",
+      "emphasis": false,
+      "start": 38.06,
+      "end": 38.18
+    },
+    {
+      "idx": 104,
+      "sceneId": 3,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 38.26,
+      "end": 38.34
+    },
+    {
+      "idx": 105,
+      "sceneId": 3,
+      "word": "notice",
+      "upper": "NOTICE",
+      "emphasis": false,
+      "start": 38.42,
+      "end": 38.66
+    },
+    {
+      "idx": 106,
+      "sceneId": 3,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 38.74,
+      "end": 38.9
+    },
+    {
+      "idx": 107,
+      "sceneId": 3,
+      "word": "effort",
+      "upper": "EFFORT",
+      "emphasis": false,
+      "start": 38.98,
+      "end": 39.22
+    },
+    {
+      "idx": 108,
+      "sceneId": 3,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 39.3,
+      "end": 39.38
+    },
+    {
+      "idx": 109,
+      "sceneId": 3,
+      "word": "promote",
+      "upper": "PROMOTE",
+      "emphasis": false,
+      "start": 39.5,
+      "end": 39.78
+    },
+    {
+      "idx": 110,
+      "sceneId": 3,
+      "word": "you!",
+      "upper": "YOU!",
+      "emphasis": false,
+      "start": 39.86,
+      "end": 40.5
+    },
+    {
+      "idx": 111,
+      "sceneId": 3,
+      "word": "Nobody",
+      "upper": "NOBODY",
+      "emphasis": false,
+      "start": 40.66,
+      "end": 41.06
+    },
+    {
+      "idx": 112,
+      "sceneId": 3,
+      "word": "rewards",
+      "upper": "REWARDS",
+      "emphasis": false,
+      "start": 41.14,
+      "end": 41.54
+    },
+    {
+      "idx": 113,
+      "sceneId": 3,
+      "word": "silence",
+      "upper": "SILENCE",
+      "emphasis": true,
+      "start": 41.62,
+      "end": 42.1
+    },
+    {
+      "idx": 114,
+      "sceneId": 3,
+      "word": "they",
+      "upper": "THEY",
+      "emphasis": false,
+      "start": 42.42,
+      "end": 42.58
+    },
+    {
+      "idx": 115,
+      "sceneId": 3,
+      "word": "reward",
+      "upper": "REWARD",
+      "emphasis": false,
+      "start": 42.82,
+      "end": 43.06
+    },
+    {
+      "idx": 116,
+      "sceneId": 3,
+      "word": "results!",
+      "upper": "RESULTS!",
+      "emphasis": true,
+      "start": 43.14,
+      "end": 43.86
+    },
+    {
+      "idx": 117,
+      "sceneId": 4,
+      "word": "People",
+      "upper": "PEOPLE",
+      "emphasis": false,
+      "start": 44.343,
+      "end": 44.583
+    },
+    {
+      "idx": 118,
+      "sceneId": 4,
+      "word": "love",
+      "upper": "LOVE",
+      "emphasis": false,
+      "start": 44.823,
+      "end": 45.063
+    },
+    {
+      "idx": 119,
+      "sceneId": 4,
+      "word": "asking,",
+      "upper": "ASKING,",
+      "emphasis": false,
+      "start": 45.223,
+      "end": 45.743
+    },
+    {
+      "idx": 120,
+      "sceneId": 4,
+      "word": "\"Money,",
+      "upper": "\"MONEY,",
+      "emphasis": false,
+      "start": 45.863,
+      "end": 46.143
+    },
+    {
+      "idx": 121,
+      "sceneId": 4,
+      "word": "money,",
+      "upper": "MONEY,",
+      "emphasis": false,
+      "start": 46.183,
+      "end": 46.503
+    },
+    {
+      "idx": 122,
+      "sceneId": 4,
+      "word": "money",
+      "upper": "MONEY",
+      "emphasis": false,
+      "start": 46.583,
+      "end": 46.823
+    },
+    {
+      "idx": 123,
+      "sceneId": 4,
+      "word": "is",
+      "upper": "IS",
+      "emphasis": false,
+      "start": 47.17,
+      "end": 47.223
+    },
+    {
+      "idx": 124,
+      "sceneId": 4,
+      "word": "that",
+      "upper": "THAT",
+      "emphasis": false,
+      "start": 47.343,
+      "end": 47.463
+    },
+    {
+      "idx": 125,
+      "sceneId": 4,
+      "word": "all",
+      "upper": "ALL",
+      "emphasis": false,
+      "start": 47.543,
+      "end": 47.783
+    },
+    {
+      "idx": 126,
+      "sceneId": 4,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 47.863,
+      "end": 47.943
+    },
+    {
+      "idx": 127,
+      "sceneId": 4,
+      "word": "care",
+      "upper": "CARE",
+      "emphasis": false,
+      "start": 48.023,
+      "end": 48.103
+    },
+    {
+      "idx": 128,
+      "sceneId": 4,
+      "word": "about?!",
+      "upper": "ABOUT?!",
+      "emphasis": false,
+      "start": 48.183,
+      "end": 48.903
+    },
+    {
+      "idx": 129,
+      "sceneId": 4,
+      "word": "What",
+      "upper": "WHAT",
+      "emphasis": false,
+      "start": 48.983,
+      "end": 49.063
+    },
+    {
+      "idx": 130,
+      "sceneId": 4,
+      "word": "are",
+      "upper": "ARE",
+      "emphasis": false,
+      "start": 49.103,
+      "end": 49.143
+    },
+    {
+      "idx": 131,
+      "sceneId": 4,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 49.183,
+      "end": 49.223
+    },
+    {
+      "idx": 132,
+      "sceneId": 4,
+      "word": "even",
+      "upper": "EVEN",
+      "emphasis": false,
+      "start": 49.303,
+      "end": 49.463
+    },
+    {
+      "idx": 133,
+      "sceneId": 4,
+      "word": "going",
+      "upper": "GOING",
+      "emphasis": false,
+      "start": 49.583,
+      "end": 49.703
+    },
+    {
+      "idx": 134,
+      "sceneId": 4,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 49.783,
+      "end": 49.863
+    },
+    {
+      "idx": 135,
+      "sceneId": 4,
+      "word": "do",
+      "upper": "DO",
+      "emphasis": false,
+      "start": 49.943,
+      "end": 50.103
+    },
+    {
+      "idx": 136,
+      "sceneId": 4,
+      "word": "with",
+      "upper": "WITH",
+      "emphasis": false,
+      "start": 50.183,
+      "end": 50.263
+    },
+    {
+      "idx": 137,
+      "sceneId": 4,
+      "word": "all",
+      "upper": "ALL",
+      "emphasis": false,
+      "start": 50.343,
+      "end": 50.423
+    },
+    {
+      "idx": 138,
+      "sceneId": 4,
+      "word": "that",
+      "upper": "THAT",
+      "emphasis": false,
+      "start": 50.503,
+      "end": 50.663
+    },
+    {
+      "idx": 139,
+      "sceneId": 4,
+      "word": "money?!\"",
+      "upper": "MONEY?!\"",
+      "emphasis": false,
+      "start": 50.823,
+      "end": 51.623
+    },
+    {
+      "idx": 140,
+      "sceneId": 4,
+      "word": "Simple!",
+      "upper": "SIMPLE!",
+      "emphasis": false,
+      "start": 51.703,
+      "end": 52.503
+    },
+    {
+      "idx": 141,
+      "sceneId": 4,
+      "word": "Reinvest",
+      "upper": "REINVEST",
+      "emphasis": true,
+      "start": 52.583,
+      "end": 53.143
+    },
+    {
+      "idx": 142,
+      "sceneId": 4,
+      "word": "it!",
+      "upper": "IT!",
+      "emphasis": false,
+      "start": 53.223,
+      "end": 53.623
+    },
+    {
+      "idx": 143,
+      "sceneId": 4,
+      "word": "Build",
+      "upper": "BUILD",
+      "emphasis": false,
+      "start": 53.783,
+      "end": 53.943
+    },
+    {
+      "idx": 144,
+      "sceneId": 4,
+      "word": "assets!",
+      "upper": "ASSETS!",
+      "emphasis": true,
+      "start": 54.103,
+      "end": 54.903
+    },
+    {
+      "idx": 145,
+      "sceneId": 4,
+      "word": "Make",
+      "upper": "MAKE",
+      "emphasis": false,
+      "start": 55.023,
+      "end": 55.143
+    },
+    {
+      "idx": 146,
+      "sceneId": 4,
+      "word": "more",
+      "upper": "MORE",
+      "emphasis": true,
+      "start": 55.303,
+      "end": 55.543
+    },
+    {
+      "idx": 147,
+      "sceneId": 4,
+      "word": "money!",
+      "upper": "MONEY!",
+      "emphasis": true,
+      "start": 55.623,
+      "end": 56.423
+    },
+    {
+      "idx": 148,
+      "sceneId": 5,
+      "word": "\"And",
+      "upper": "\"AND",
+      "emphasis": false,
+      "start": 57.126,
+      "end": 57.14
+    },
+    {
+      "idx": 149,
+      "sceneId": 5,
+      "word": "what",
+      "upper": "WHAT",
+      "emphasis": false,
+      "start": 57.22,
+      "end": 57.3
+    },
+    {
+      "idx": 150,
+      "sceneId": 5,
+      "word": "are",
+      "upper": "ARE",
+      "emphasis": false,
+      "start": 57.42,
+      "end": 57.54
+    },
+    {
+      "idx": 151,
+      "sceneId": 5,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 57.62,
+      "end": 57.78
+    },
+    {
+      "idx": 152,
+      "sceneId": 5,
+      "word": "going",
+      "upper": "GOING",
+      "emphasis": false,
+      "start": 57.86,
+      "end": 58.1
+    },
+    {
+      "idx": 153,
+      "sceneId": 5,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 58.14,
+      "end": 58.18
+    },
+    {
+      "idx": 154,
+      "sceneId": 5,
+      "word": "do",
+      "upper": "DO",
+      "emphasis": false,
+      "start": 58.26,
+      "end": 58.34
+    },
+    {
+      "idx": 155,
+      "sceneId": 5,
+      "word": "with",
+      "upper": "WITH",
+      "emphasis": false,
+      "start": 58.38,
+      "end": 58.42
+    },
+    {
+      "idx": 156,
+      "sceneId": 5,
+      "word": "that",
+      "upper": "THAT",
+      "emphasis": false,
+      "start": 58.5,
+      "end": 58.66
+    },
+    {
+      "idx": 157,
+      "sceneId": 5,
+      "word": "money?!\"",
+      "upper": "MONEY?!\"",
+      "emphasis": false,
+      "start": 58.82,
+      "end": 59.46
+    },
+    {
+      "idx": 158,
+      "sceneId": 5,
+      "word": "Make",
+      "upper": "MAKE",
+      "emphasis": false,
+      "start": 59.54,
+      "end": 59.78
+    },
+    {
+      "idx": 159,
+      "sceneId": 5,
+      "word": "more",
+      "upper": "MORE",
+      "emphasis": true,
+      "start": 59.86,
+      "end": 60.1
+    },
+    {
+      "idx": 160,
+      "sceneId": 5,
+      "word": "money!",
+      "upper": "MONEY!",
+      "emphasis": true,
+      "start": 60.18,
+      "end": 60.873
+    },
+    {
+      "idx": 161,
+      "sceneId": 5,
+      "word": "\"And",
+      "upper": "\"AND",
+      "emphasis": false,
+      "start": 60.927,
+      "end": 60.98
+    },
+    {
+      "idx": 162,
+      "sceneId": 5,
+      "word": "after",
+      "upper": "AFTER",
+      "emphasis": false,
+      "start": 61.06,
+      "end": 61.3
+    },
+    {
+      "idx": 163,
+      "sceneId": 5,
+      "word": "that?!\"",
+      "upper": "THAT?!\"",
+      "emphasis": false,
+      "start": 61.38,
+      "end": 62.1
+    },
+    {
+      "idx": 164,
+      "sceneId": 5,
+      "word": "Make",
+      "upper": "MAKE",
+      "emphasis": false,
+      "start": 62.18,
+      "end": 62.26
+    },
+    {
+      "idx": 165,
+      "sceneId": 5,
+      "word": "even",
+      "upper": "EVEN",
+      "emphasis": false,
+      "start": 62.34,
+      "end": 62.74
+    },
+    {
+      "idx": 166,
+      "sceneId": 5,
+      "word": "more",
+      "upper": "MORE",
+      "emphasis": true,
+      "start": 62.82,
+      "end": 63.06
+    },
+    {
+      "idx": 167,
+      "sceneId": 5,
+      "word": "money!",
+      "upper": "MONEY!",
+      "emphasis": true,
+      "start": 63.22,
+      "end": 63.78
+    },
+    {
+      "idx": 168,
+      "sceneId": 5,
+      "word": "Not",
+      "upper": "NOT",
+      "emphasis": false,
+      "start": 63.86,
+      "end": 63.94
+    },
+    {
+      "idx": 169,
+      "sceneId": 5,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 64.02,
+      "end": 64.1
+    },
+    {
+      "idx": 170,
+      "sceneId": 5,
+      "word": "impress",
+      "upper": "IMPRESS",
+      "emphasis": false,
+      "start": 64.18,
+      "end": 64.5
+    },
+    {
+      "idx": 171,
+      "sceneId": 5,
+      "word": "strangers",
+      "upper": "STRANGERS",
+      "emphasis": false,
+      "start": 64.58,
+      "end": 65.46
+    },
+    {
+      "idx": 172,
+      "sceneId": 5,
+      "word": "to",
+      "upper": "TO",
+      "emphasis": false,
+      "start": 65.64,
+      "end": 65.7
+    },
+    {
+      "idx": 173,
+      "sceneId": 5,
+      "word": "buy",
+      "upper": "BUY",
+      "emphasis": false,
+      "start": 65.82,
+      "end": 65.94
+    },
+    {
+      "idx": 174,
+      "sceneId": 5,
+      "word": "back",
+      "upper": "BACK",
+      "emphasis": false,
+      "start": 66.02,
+      "end": 66.1
+    },
+    {
+      "idx": 175,
+      "sceneId": 5,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 66.18,
+      "end": 66.34
+    },
+    {
+      "idx": 176,
+      "sceneId": 5,
+      "word": "time,",
+      "upper": "TIME,",
+      "emphasis": true,
+      "start": 66.54,
+      "end": 66.98
+    },
+    {
+      "idx": 177,
+      "sceneId": 5,
+      "word": "protect",
+      "upper": "PROTECT",
+      "emphasis": false,
+      "start": 67.06,
+      "end": 67.46
+    },
+    {
+      "idx": 178,
+      "sceneId": 5,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 67.54,
+      "end": 67.62
+    },
+    {
+      "idx": 179,
+      "sceneId": 5,
+      "word": "family,",
+      "upper": "FAMILY,",
+      "emphasis": true,
+      "start": 67.7,
+      "end": 68.26
+    },
+    {
+      "idx": 180,
+      "sceneId": 5,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 68.34,
+      "end": 68.42
+    },
+    {
+      "idx": 181,
+      "sceneId": 5,
+      "word": "own",
+      "upper": "OWN",
+      "emphasis": false,
+      "start": 68.5,
+      "end": 68.74
+    },
+    {
+      "idx": 182,
+      "sceneId": 5,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 68.86,
+      "end": 68.98
+    },
+    {
+      "idx": 183,
+      "sceneId": 5,
+      "word": "freedom",
+      "upper": "FREEDOM",
+      "emphasis": true,
+      "start": 69.02,
+      "end": 69.38
+    },
+    {
+      "idx": 184,
+      "sceneId": 5,
+      "word": "forever!",
+      "upper": "FOREVER!",
+      "emphasis": true,
+      "start": 69.58,
+      "end": 70.42
+    },
+    {
+      "idx": 185,
+      "sceneId": 6,
+      "word": "Let",
+      "upper": "LET",
+      "emphasis": false,
+      "start": 71.06,
+      "end": 71.22
+    },
+    {
+      "idx": 186,
+      "sceneId": 6,
+      "word": "them",
+      "upper": "THEM",
+      "emphasis": false,
+      "start": 71.3,
+      "end": 71.46
+    },
+    {
+      "idx": 187,
+      "sceneId": 6,
+      "word": "call",
+      "upper": "CALL",
+      "emphasis": false,
+      "start": 71.54,
+      "end": 71.7
+    },
+    {
+      "idx": 188,
+      "sceneId": 6,
+      "word": "you",
+      "upper": "YOU",
+      "emphasis": false,
+      "start": 71.78,
+      "end": 71.86
+    },
+    {
+      "idx": 189,
+      "sceneId": 6,
+      "word": "obsessed!",
+      "upper": "OBSESSED!",
+      "emphasis": true,
+      "start": 71.94,
+      "end": 72.86
+    },
+    {
+      "idx": 190,
+      "sceneId": 6,
+      "word": "Let",
+      "upper": "LET",
+      "emphasis": false,
+      "start": 73.06,
+      "end": 73.22
+    },
+    {
+      "idx": 191,
+      "sceneId": 6,
+      "word": "them",
+      "upper": "THEM",
+      "emphasis": false,
+      "start": 73.3,
+      "end": 73.38
+    },
+    {
+      "idx": 192,
+      "sceneId": 6,
+      "word": "judge",
+      "upper": "JUDGE",
+      "emphasis": false,
+      "start": 73.62,
+      "end": 73.86
+    },
+    {
+      "idx": 193,
+      "sceneId": 6,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 73.94,
+      "end": 74.02
+    },
+    {
+      "idx": 194,
+      "sceneId": 6,
+      "word": "ambition!",
+      "upper": "AMBITION!",
+      "emphasis": true,
+      "start": 74.1,
+      "end": 74.9
+    },
+    {
+      "idx": 195,
+      "sceneId": 6,
+      "word": "Learn",
+      "upper": "LEARN",
+      "emphasis": false,
+      "start": 75.14,
+      "end": 75.38
+    },
+    {
+      "idx": 196,
+      "sceneId": 6,
+      "word": "the",
+      "upper": "THE",
+      "emphasis": false,
+      "start": 75.42,
+      "end": 75.46
+    },
+    {
+      "idx": 197,
+      "sceneId": 6,
+      "word": "rules,",
+      "upper": "RULES,",
+      "emphasis": false,
+      "start": 75.54,
+      "end": 76.14
+    },
+    {
+      "idx": 198,
+      "sceneId": 6,
+      "word": "master",
+      "upper": "MASTER",
+      "emphasis": false,
+      "start": 76.26,
+      "end": 76.66
+    },
+    {
+      "idx": 199,
+      "sceneId": 6,
+      "word": "your",
+      "upper": "YOUR",
+      "emphasis": false,
+      "start": 76.74,
+      "end": 76.82
+    },
+    {
+      "idx": 200,
+      "sceneId": 6,
+      "word": "leverage,",
+      "upper": "LEVERAGE,",
+      "emphasis": true,
+      "start": 76.9,
+      "end": 77.46
+    },
+    {
+      "idx": 201,
+      "sceneId": 6,
+      "word": "and",
+      "upper": "AND",
+      "emphasis": false,
+      "start": 77.62,
+      "end": 77.78
+    },
+    {
+      "idx": 202,
+      "sceneId": 6,
+      "word": "build",
+      "upper": "BUILD",
+      "emphasis": false,
+      "start": 77.86,
+      "end": 78.02
+    },
+    {
+      "idx": 203,
+      "sceneId": 6,
+      "word": "an",
+      "upper": "AN",
+      "emphasis": false,
+      "start": 78.1,
+      "end": 78.26
+    },
+    {
+      "idx": 204,
+      "sceneId": 6,
+      "word": "empire",
+      "upper": "EMPIRE",
+      "emphasis": true,
+      "start": 78.34,
+      "end": 78.82
+    },
+    {
+      "idx": 205,
+      "sceneId": 6,
+      "word": "they",
+      "upper": "THEY",
+      "emphasis": false,
+      "start": 78.9,
+      "end": 79.06
+    },
+    {
+      "idx": 206,
+      "sceneId": 6,
+      "word": "can",
+      "upper": "CAN",
+      "emphasis": false,
+      "start": 79.22,
+      "end": 79.38
+    },
+    {
+      "idx": 207,
+      "sceneId": 6,
+      "word": "never",
+      "upper": "NEVER",
+      "emphasis": false,
+      "start": 79.46,
+      "end": 79.78
+    },
+    {
+      "idx": 208,
+      "sceneId": 6,
+      "word": "ignore!",
+      "upper": "IGNORE!",
+      "emphasis": true,
+      "start": 80.02,
+      "end": 80.5
+    }
+  ]
+}

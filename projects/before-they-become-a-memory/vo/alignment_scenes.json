@@ -1,0 +1,1217 @@
+{
+  "voiceId": "EXAVITQu4vr4xnSDxMaL",
+  "voiceName": "Sarah - Intense Angry Tough-Love (Female)",
+  "modelId": "eleven_v4",
+  "language_code": "en",
+  "scenes": [
+    {
+      "id": 1,
+      "file": "scene_01.mp3",
+      "text": "You always think you have forever! You walk past the people who love you like they will always be waiting there tomorrow! You don't understand what they gave you back then — until years later when all you can say is thank you to an empty room!",
+      "tag": "[intense, raw, aching urgency]",
+      "speechEnd": 14.001,
+      "words": [
+        {
+          "word": "You",
+          "start": 0.081,
+          "end": 0.321
+        },
+        {
+          "word": "always",
+          "start": 0.401,
+          "end": 0.801
+        },
+        {
+          "word": "think",
+          "start": 0.961,
+          "end": 1.201
+        },
+        {
+          "word": "you",
+          "start": 1.281,
+          "end": 1.361
+        },
+        {
+          "word": "have",
+          "start": 1.441,
+          "end": 1.601
+        },
+        {
+          "word": "forever!",
+          "start": 1.801,
+          "end": 2.521
+        },
+        {
+          "word": "You",
+          "start": 2.801,
+          "end": 2.881
+        },
+        {
+          "word": "walk",
+          "start": 3.001,
+          "end": 3.121
+        },
+        {
+          "word": "past",
+          "start": 3.201,
+          "end": 3.361
+        },
+        {
+          "word": "the",
+          "start": 3.441,
+          "end": 3.521
+        },
+        {
+          "word": "people",
+          "start": 3.641,
+          "end": 3.761
+        },
+        {
+          "word": "who",
+          "start": 3.841,
+          "end": 4.001
+        },
+        {
+          "word": "love",
+          "start": 4.081,
+          "end": 4.161
+        },
+        {
+          "word": "you",
+          "start": 4.241,
+          "end": 4.321
+        },
+        {
+          "word": "like",
+          "start": 4.401,
+          "end": 4.481
+        },
+        {
+          "word": "they",
+          "start": 4.561,
+          "end": 4.641
+        },
+        {
+          "word": "will",
+          "start": 4.761,
+          "end": 4.881
+        },
+        {
+          "word": "always",
+          "start": 4.961,
+          "end": 5.281
+        },
+        {
+          "word": "be",
+          "start": 5.361,
+          "end": 5.441
+        },
+        {
+          "word": "waiting",
+          "start": 5.521,
+          "end": 5.761
+        },
+        {
+          "word": "there",
+          "start": 5.841,
+          "end": 6.001
+        },
+        {
+          "word": "tomorrow!",
+          "start": 6.121,
+          "end": 6.881
+        },
+        {
+          "word": "You",
+          "start": 7.121,
+          "end": 7.281
+        },
+        {
+          "word": "don't",
+          "start": 7.361,
+          "end": 7.521
+        },
+        {
+          "word": "understand",
+          "start": 7.681,
+          "end": 8.161
+        },
+        {
+          "word": "what",
+          "start": 8.241,
+          "end": 8.321
+        },
+        {
+          "word": "they",
+          "start": 8.401,
+          "end": 8.481
+        },
+        {
+          "word": "gave",
+          "start": 8.561,
+          "end": 8.801
+        },
+        {
+          "word": "you",
+          "start": 8.881,
+          "end": 8.961
+        },
+        {
+          "word": "back",
+          "start": 9.081,
+          "end": 9.201
+        },
+        {
+          "word": "then",
+          "start": 9.321,
+          "end": 9.441
+        },
+        {
+          "word": "until",
+          "start": 10.054,
+          "end": 10.161
+        },
+        {
+          "word": "years",
+          "start": 10.241,
+          "end": 10.561
+        },
+        {
+          "word": "later",
+          "start": 10.641,
+          "end": 10.961
+        },
+        {
+          "word": "when",
+          "start": 11.081,
+          "end": 11.201
+        },
+        {
+          "word": "all",
+          "start": 11.281,
+          "end": 11.441
+        },
+        {
+          "word": "you",
+          "start": 11.481,
+          "end": 11.521
+        },
+        {
+          "word": "can",
+          "start": 11.601,
+          "end": 11.761
+        },
+        {
+          "word": "say",
+          "start": 11.841,
+          "end": 11.921
+        },
+        {
+          "word": "is",
+          "start": 12.001,
+          "end": 12.241
+        },
+        {
+          "word": "thank",
+          "start": 12.321,
+          "end": 12.561
+        },
+        {
+          "word": "you",
+          "start": 12.641,
+          "end": 12.801
+        },
+        {
+          "word": "to",
+          "start": 12.881,
+          "end": 12.961
+        },
+        {
+          "word": "an",
+          "start": 13.041,
+          "end": 13.121
+        },
+        {
+          "word": "empty",
+          "start": 13.201,
+          "end": 13.521
+        },
+        {
+          "word": "room!",
+          "start": 13.601,
+          "end": 14.001
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "file": "scene_02.mp3",
+      "text": "People ask you, \"Do you still remember their face? Do you still remember the sound of their voice?\" And you get defensive! You swear, \"Of course I do! How could I ever forget?! I remember everything!\"",
+      "tag": "[defensive, fierce, emotional conviction]",
+      "speechEnd": 13.124,
+      "words": [
+        {
+          "word": "People",
+          "start": 0.084,
+          "end": 0.404
+        },
+        {
+          "word": "ask",
+          "start": 0.564,
+          "end": 0.724
+        },
+        {
+          "word": "you,",
+          "start": 0.804,
+          "end": 1.164
+        },
+        {
+          "word": "\"Do",
+          "start": 1.364,
+          "end": 1.444
+        },
+        {
+          "word": "you",
+          "start": 1.524,
+          "end": 1.684
+        },
+        {
+          "word": "still",
+          "start": 1.764,
+          "end": 1.924
+        },
+        {
+          "word": "remember",
+          "start": 2.004,
+          "end": 2.324
+        },
+        {
+          "word": "their",
+          "start": 2.404,
+          "end": 2.564
+        },
+        {
+          "word": "face?",
+          "start": 2.644,
+          "end": 3.244
+        },
+        {
+          "word": "Do",
+          "start": 3.444,
+          "end": 3.524
+        },
+        {
+          "word": "you",
+          "start": 3.604,
+          "end": 3.684
+        },
+        {
+          "word": "still",
+          "start": 3.764,
+          "end": 3.924
+        },
+        {
+          "word": "remember",
+          "start": 4.004,
+          "end": 4.324
+        },
+        {
+          "word": "the",
+          "start": 4.404,
+          "end": 4.484
+        },
+        {
+          "word": "sound",
+          "start": 4.564,
+          "end": 4.804
+        },
+        {
+          "word": "of",
+          "start": 4.844,
+          "end": 4.884
+        },
+        {
+          "word": "their",
+          "start": 5.004,
+          "end": 5.124
+        },
+        {
+          "word": "voice?\"",
+          "start": 5.324,
+          "end": 6.004
+        },
+        {
+          "word": "And",
+          "start": 6.084,
+          "end": 6.164
+        },
+        {
+          "word": "you",
+          "start": 6.204,
+          "end": 6.244
+        },
+        {
+          "word": "get",
+          "start": 6.324,
+          "end": 6.404
+        },
+        {
+          "word": "defensive!",
+          "start": 6.484,
+          "end": 7.604
+        },
+        {
+          "word": "You",
+          "start": 7.684,
+          "end": 7.764
+        },
+        {
+          "word": "swear,",
+          "start": 7.804,
+          "end": 8.324
+        },
+        {
+          "word": "\"Of",
+          "start": 8.377,
+          "end": 8.484
+        },
+        {
+          "word": "course",
+          "start": 8.644,
+          "end": 8.804
+        },
+        {
+          "word": "I",
+          "start": 8.964,
+          "end": 9.004
+        },
+        {
+          "word": "do!",
+          "start": 9.044,
+          "end": 9.524
+        },
+        {
+          "word": "How",
+          "start": 9.604,
+          "end": 9.684
+        },
+        {
+          "word": "could",
+          "start": 9.724,
+          "end": 9.764
+        },
+        {
+          "word": "I",
+          "start": 10.004,
+          "end": 10.044
+        },
+        {
+          "word": "ever",
+          "start": 10.084,
+          "end": 10.324
+        },
+        {
+          "word": "forget?!",
+          "start": 10.564,
+          "end": 11.204
+        },
+        {
+          "word": "I",
+          "start": 11.364,
+          "end": 11.524
+        },
+        {
+          "word": "remember",
+          "start": 11.684,
+          "end": 11.844
+        },
+        {
+          "word": "everything!\"",
+          "start": 11.924,
+          "end": 13.124
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "file": "scene_03.mp3",
+      "text": "Until one quiet morning, it hits you! You try to picture their smile — and the edges start to blur! You try to replay their laugh in your head — and the silence grows louder than the memory! Time does not ask permission before it steals the details!",
+      "tag": "[quiet, haunting, rising emotional weight]",
+      "speechEnd": 17.92,
+      "words": [
+        {
+          "word": "Until",
+          "start": 0.376,
+          "end": 0.4
+        },
+        {
+          "word": "one",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "word": "quiet",
+          "start": 0.88,
+          "end": 1.2
+        },
+        {
+          "word": "morning,",
+          "start": 1.36,
+          "end": 1.96
+        },
+        {
+          "word": "it",
+          "start": 2.16,
+          "end": 2.24
+        },
+        {
+          "word": "hits",
+          "start": 2.4,
+          "end": 2.64
+        },
+        {
+          "word": "you!",
+          "start": 2.72,
+          "end": 3.32
+        },
+        {
+          "word": "You",
+          "start": 3.68,
+          "end": 3.76
+        },
+        {
+          "word": "try",
+          "start": 3.84,
+          "end": 4
+        },
+        {
+          "word": "to",
+          "start": 4.08,
+          "end": 4.16
+        },
+        {
+          "word": "picture",
+          "start": 4.32,
+          "end": 4.48
+        },
+        {
+          "word": "their",
+          "start": 4.6,
+          "end": 4.72
+        },
+        {
+          "word": "smile",
+          "start": 4.84,
+          "end": 5.2
+        },
+        {
+          "word": "and",
+          "start": 5.76,
+          "end": 5.84
+        },
+        {
+          "word": "the",
+          "start": 5.96,
+          "end": 6.08
+        },
+        {
+          "word": "edges",
+          "start": 6.16,
+          "end": 6.48
+        },
+        {
+          "word": "start",
+          "start": 6.56,
+          "end": 6.8
+        },
+        {
+          "word": "to",
+          "start": 6.88,
+          "end": 6.96
+        },
+        {
+          "word": "blur!",
+          "start": 7.04,
+          "end": 7.76
+        },
+        {
+          "word": "You",
+          "start": 8.08,
+          "end": 8.16
+        },
+        {
+          "word": "try",
+          "start": 8.24,
+          "end": 8.4
+        },
+        {
+          "word": "to",
+          "start": 8.48,
+          "end": 8.56
+        },
+        {
+          "word": "replay",
+          "start": 8.68,
+          "end": 8.96
+        },
+        {
+          "word": "their",
+          "start": 9.08,
+          "end": 9.2
+        },
+        {
+          "word": "laugh",
+          "start": 9.28,
+          "end": 9.52
+        },
+        {
+          "word": "in",
+          "start": 9.56,
+          "end": 9.6
+        },
+        {
+          "word": "your",
+          "start": 9.68,
+          "end": 9.84
+        },
+        {
+          "word": "head",
+          "start": 9.92,
+          "end": 10.56
+        },
+        {
+          "word": "and",
+          "start": 10.64,
+          "end": 10.72
+        },
+        {
+          "word": "the",
+          "start": 10.8,
+          "end": 10.88
+        },
+        {
+          "word": "silence",
+          "start": 10.96,
+          "end": 11.44
+        },
+        {
+          "word": "grows",
+          "start": 11.52,
+          "end": 11.84
+        },
+        {
+          "word": "louder",
+          "start": 11.88,
+          "end": 12.24
+        },
+        {
+          "word": "than",
+          "start": 12.32,
+          "end": 12.4
+        },
+        {
+          "word": "the",
+          "start": 12.48,
+          "end": 12.56
+        },
+        {
+          "word": "memory!",
+          "start": 12.64,
+          "end": 13.48
+        },
+        {
+          "word": "Time",
+          "start": 13.84,
+          "end": 14.16
+        },
+        {
+          "word": "does",
+          "start": 14.24,
+          "end": 14.48
+        },
+        {
+          "word": "not",
+          "start": 14.56,
+          "end": 14.8
+        },
+        {
+          "word": "ask",
+          "start": 14.88,
+          "end": 15.04
+        },
+        {
+          "word": "permission",
+          "start": 15.12,
+          "end": 15.6
+        },
+        {
+          "word": "before",
+          "start": 15.76,
+          "end": 15.92
+        },
+        {
+          "word": "it",
+          "start": 16,
+          "end": 16.08
+        },
+        {
+          "word": "steals",
+          "start": 16.16,
+          "end": 16.56
+        },
+        {
+          "word": "the",
+          "start": 16.64,
+          "end": 16.72
+        },
+        {
+          "word": "details!",
+          "start": 17,
+          "end": 17.92
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "file": "scene_04.mp3",
+      "text": "Do you know what the heaviest regret on earth is?! Realizing how much someone mattered only after they are gone! Carrying a million unspoken \"thank yous\" for a person who can no longer hear them!",
+      "tag": "[passionate, raw pain, urgent truth]",
+      "speechEnd": 12.561,
+      "words": [
+        {
+          "word": "Do",
+          "start": 0.081,
+          "end": 0.161
+        },
+        {
+          "word": "you",
+          "start": 0.241,
+          "end": 0.401
+        },
+        {
+          "word": "know",
+          "start": 0.481,
+          "end": 0.641
+        },
+        {
+          "word": "what",
+          "start": 0.721,
+          "end": 0.801
+        },
+        {
+          "word": "the",
+          "start": 0.881,
+          "end": 1.041
+        },
+        {
+          "word": "heaviest",
+          "start": 1.081,
+          "end": 1.521
+        },
+        {
+          "word": "regret",
+          "start": 1.601,
+          "end": 1.921
+        },
+        {
+          "word": "on",
+          "start": 2.001,
+          "end": 2.161
+        },
+        {
+          "word": "earth",
+          "start": 2.241,
+          "end": 2.481
+        },
+        {
+          "word": "is?!",
+          "start": 2.561,
+          "end": 3.361
+        },
+        {
+          "word": "Realizing",
+          "start": 3.441,
+          "end": 4.001
+        },
+        {
+          "word": "how",
+          "start": 4.121,
+          "end": 4.241
+        },
+        {
+          "word": "much",
+          "start": 4.361,
+          "end": 4.481
+        },
+        {
+          "word": "someone",
+          "start": 4.681,
+          "end": 4.881
+        },
+        {
+          "word": "mattered",
+          "start": 4.961,
+          "end": 5.281
+        },
+        {
+          "word": "only",
+          "start": 5.361,
+          "end": 5.761
+        },
+        {
+          "word": "after",
+          "start": 5.921,
+          "end": 6.161
+        },
+        {
+          "word": "they",
+          "start": 6.241,
+          "end": 6.321
+        },
+        {
+          "word": "are",
+          "start": 6.401,
+          "end": 6.481
+        },
+        {
+          "word": "gone!",
+          "start": 6.961,
+          "end": 7.494
+        },
+        {
+          "word": "Carrying",
+          "start": 7.548,
+          "end": 7.841
+        },
+        {
+          "word": "a",
+          "start": 8.081,
+          "end": 8.121
+        },
+        {
+          "word": "million",
+          "start": 8.161,
+          "end": 8.561
+        },
+        {
+          "word": "unspoken",
+          "start": 8.641,
+          "end": 9.201
+        },
+        {
+          "word": "\"thank",
+          "start": 9.281,
+          "end": 9.521
+        },
+        {
+          "word": "yous\"",
+          "start": 9.601,
+          "end": 9.881
+        },
+        {
+          "word": "for",
+          "start": 9.921,
+          "end": 10.001
+        },
+        {
+          "word": "a",
+          "start": 10.081,
+          "end": 10.121
+        },
+        {
+          "word": "person",
+          "start": 10.161,
+          "end": 10.481
+        },
+        {
+          "word": "who",
+          "start": 10.561,
+          "end": 10.641
+        },
+        {
+          "word": "can",
+          "start": 10.761,
+          "end": 10.881
+        },
+        {
+          "word": "no",
+          "start": 10.961,
+          "end": 11.041
+        },
+        {
+          "word": "longer",
+          "start": 11.121,
+          "end": 11.441
+        },
+        {
+          "word": "hear",
+          "start": 11.521,
+          "end": 11.761
+        },
+        {
+          "word": "them!",
+          "start": 11.841,
+          "end": 12.561
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "file": "scene_05.mp3",
+      "text": "Put the phone down! Call the person who showed up for you! Look them in the eyes! Memorize their voice while it is still echoing in the room — not just inside your head!",
+      "tag": "[fierce, urgent tough love, commanding]",
+      "speechEnd": 10,
+      "words": [
+        {
+          "word": "Put",
+          "start": 0.151,
+          "end": 0.16
+        },
+        {
+          "word": "the",
+          "start": 0.24,
+          "end": 0.32
+        },
+        {
+          "word": "phone",
+          "start": 0.48,
+          "end": 0.72
+        },
+        {
+          "word": "down!",
+          "start": 0.88,
+          "end": 1.4
+        },
+        {
+          "word": "Call",
+          "start": 1.6,
+          "end": 1.76
+        },
+        {
+          "word": "the",
+          "start": 1.84,
+          "end": 1.92
+        },
+        {
+          "word": "person",
+          "start": 2.08,
+          "end": 2.24
+        },
+        {
+          "word": "who",
+          "start": 2.32,
+          "end": 2.48
+        },
+        {
+          "word": "showed",
+          "start": 2.56,
+          "end": 2.72
+        },
+        {
+          "word": "up",
+          "start": 2.8,
+          "end": 2.96
+        },
+        {
+          "word": "for",
+          "start": 3.04,
+          "end": 3.12
+        },
+        {
+          "word": "you!",
+          "start": 3.2,
+          "end": 3.6
+        },
+        {
+          "word": "Look",
+          "start": 3.84,
+          "end": 4
+        },
+        {
+          "word": "them",
+          "start": 4.08,
+          "end": 4.16
+        },
+        {
+          "word": "in",
+          "start": 4.24,
+          "end": 4.32
+        },
+        {
+          "word": "the",
+          "start": 4.4,
+          "end": 4.48
+        },
+        {
+          "word": "eyes!",
+          "start": 4.56,
+          "end": 5.12
+        },
+        {
+          "word": "Memorize",
+          "start": 5.36,
+          "end": 5.84
+        },
+        {
+          "word": "their",
+          "start": 5.96,
+          "end": 6.08
+        },
+        {
+          "word": "voice",
+          "start": 6.24,
+          "end": 6.4
+        },
+        {
+          "word": "while",
+          "start": 6.48,
+          "end": 6.56
+        },
+        {
+          "word": "it",
+          "start": 6.6,
+          "end": 6.64
+        },
+        {
+          "word": "is",
+          "start": 6.72,
+          "end": 6.8
+        },
+        {
+          "word": "still",
+          "start": 6.88,
+          "end": 7.2
+        },
+        {
+          "word": "echoing",
+          "start": 7.28,
+          "end": 7.6
+        },
+        {
+          "word": "in",
+          "start": 7.68,
+          "end": 7.76
+        },
+        {
+          "word": "the",
+          "start": 7.8,
+          "end": 7.84
+        },
+        {
+          "word": "room",
+          "start": 7.92,
+          "end": 8.16
+        },
+        {
+          "word": "not",
+          "start": 8.72,
+          "end": 8.8
+        },
+        {
+          "word": "just",
+          "start": 8.92,
+          "end": 9.04
+        },
+        {
+          "word": "inside",
+          "start": 9.24,
+          "end": 9.44
+        },
+        {
+          "word": "your",
+          "start": 9.52,
+          "end": 9.6
+        },
+        {
+          "word": "head!",
+          "start": 9.68,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "file": "scene_06.mp3",
+      "text": "Because one day, a quiet train ride or a morning light will remind you of them! Don't let your gratitude arrive ten years too late! Love them out loud — while you still have the chance!",
+      "tag": "[deeply emotional, heartfelt, powerful finale]",
+      "speechEnd": 13.363,
+      "words": [
+        {
+          "word": "Because",
+          "start": 0.083,
+          "end": 0.483
+        },
+        {
+          "word": "one",
+          "start": 0.563,
+          "end": 0.723
+        },
+        {
+          "word": "day,",
+          "start": 0.883,
+          "end": 1.403
+        },
+        {
+          "word": "a",
+          "start": 1.683,
+          "end": 1.763
+        },
+        {
+          "word": "quiet",
+          "start": 1.843,
+          "end": 2.243
+        },
+        {
+          "word": "train",
+          "start": 2.323,
+          "end": 2.643
+        },
+        {
+          "word": "ride",
+          "start": 2.723,
+          "end": 3.043
+        },
+        {
+          "word": "or",
+          "start": 3.123,
+          "end": 3.203
+        },
+        {
+          "word": "a",
+          "start": 3.283,
+          "end": 3.363
+        },
+        {
+          "word": "morning",
+          "start": 3.443,
+          "end": 3.763
+        },
+        {
+          "word": "light",
+          "start": 3.843,
+          "end": 4.163
+        },
+        {
+          "word": "will",
+          "start": 4.243,
+          "end": 4.403
+        },
+        {
+          "word": "remind",
+          "start": 4.523,
+          "end": 4.883
+        },
+        {
+          "word": "you",
+          "start": 4.963,
+          "end": 5.043
+        },
+        {
+          "word": "of",
+          "start": 5.123,
+          "end": 5.203
+        },
+        {
+          "word": "them!",
+          "start": 5.283,
+          "end": 5.843
+        },
+        {
+          "word": "Don't",
+          "start": 6.163,
+          "end": 6.403
+        },
+        {
+          "word": "let",
+          "start": 6.483,
+          "end": 6.563
+        },
+        {
+          "word": "your",
+          "start": 6.643,
+          "end": 6.723
+        },
+        {
+          "word": "gratitude",
+          "start": 6.803,
+          "end": 7.283
+        },
+        {
+          "word": "arrive",
+          "start": 7.363,
+          "end": 7.763
+        },
+        {
+          "word": "ten",
+          "start": 7.843,
+          "end": 8.083
+        },
+        {
+          "word": "years",
+          "start": 8.163,
+          "end": 8.483
+        },
+        {
+          "word": "too",
+          "start": 8.563,
+          "end": 8.723
+        },
+        {
+          "word": "late!",
+          "start": 8.803,
+          "end": 9.483
+        },
+        {
+          "word": "Love",
+          "start": 9.843,
+          "end": 10.003
+        },
+        {
+          "word": "them",
+          "start": 10.083,
+          "end": 10.323
+        },
+        {
+          "word": "out",
+          "start": 10.403,
+          "end": 10.563
+        },
+        {
+          "word": "loud",
+          "start": 10.643,
+          "end": 11.443
+        },
+        {
+          "word": "while",
+          "start": 11.563,
+          "end": 11.603
+        },
+        {
+          "word": "you",
+          "start": 11.683,
+          "end": 11.843
+        },
+        {
+          "word": "still",
+          "start": 11.923,
+          "end": 12.243
+        },
+        {
+          "word": "have",
+          "start": 12.323,
+          "end": 12.403
+        },
+        {
+          "word": "the",
+          "start": 12.483,
+          "end": 12.563
+        },
+        {
+          "word": "chance!",
+          "start": 12.643,
+          "end": 13.363
+        }
+      ]
+    }
+  ]
+}

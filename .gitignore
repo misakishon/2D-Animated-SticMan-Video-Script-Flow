@@ -26,6 +26,7 @@ __pycache__/
 **/tmp/
 **/anim/test*.mp4
 **/anim/stickman_75s.mp4
+**/anim/video*.mp4
 **/vo/*.wav
 **/final/tiktok_upload_status.json
 **/final/tiktok_*.png

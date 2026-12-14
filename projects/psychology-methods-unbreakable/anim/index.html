@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Don't Forget Yourself — Smooth Glowing Motion Graphics (1920x1080, 60fps)</title>
+<style>
+  html, body { margin: 0; background: #000000; color: #eee; font: 14px "Segoe UI", system-ui, sans-serif; height: 100%; }
+  body.capture { background: #000000; overflow: hidden; }
+  #wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 100vh; padding: 12px; box-sizing: border-box; }
+  canvas { display: block; background: #000000; width: min(96vw, calc((100vh - 72px) * 16 / 9)); aspect-ratio: 16 / 9; box-shadow: 0 10px 40px rgba(255,255,255,0.08); }
+  body.capture #wrap { padding: 0; display: block; }
+  body.capture canvas { width: 1920px; height: 1080px; box-shadow: none; }
+  body.capture #ui { display: none; }
+  #ui { display: flex; gap: 12px; align-items: center; width: min(1100px, 94vw); }
+  #scrub { flex: 1; accent-color: #ffffff; }
+  button { background: #18181b; color: #fff; border: 1px solid #3f3f46; border-radius: 6px; padding: 5px 14px; cursor: pointer; }
+  #tc { font-variant-numeric: tabular-nums; color: #a1a1aa; min-width: 62px; text-align: right; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <div id="ui">
+    <button id="play">Play</button>
+    <input id="scrub" type="range" min="0" max="54.5" step="0.01" value="0">
+    <span id="tc">0.00s</span>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="graphics.js"></script>
+<script src="scenes.js"></script>
+<script>
+  const capture = new URLSearchParams(location.search).has('capture');
+  if (capture) document.body.classList.add('capture');
+  else SQStory.ready.then(() => {
+    const scrub = document.getElementById('scrub'), tc = document.getElementById('tc'), btn = document.getElementById('play');
+    scrub.max = SQStory.duration;
+    let playing = false, t = 0, last = 0;
+    const show = () => { SQStory.renderAt(t); scrub.value = t; tc.textContent = t.toFixed(2) + 's'; };
+    scrub.oninput = () => { t = +scrub.value; show(); };
+    btn.onclick = () => { playing = !playing; btn.textContent = playing ? 'Pause' : 'Play'; last = performance.now(); if (playing) requestAnimationFrame(loop); };
+    document.addEventListener('keydown', e => { if (e.code === 'Space') { e.preventDefault(); btn.click(); } });
+    function loop(now) { if (!playing) return; t += (now - last) / 1000; last = now; if (t >= SQStory.duration) t = 0; show(); requestAnimationFrame(loop); }
+    show();
+  });
+</script>
+</body>
+</html>
